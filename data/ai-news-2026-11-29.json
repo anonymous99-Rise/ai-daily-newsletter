@@ -1,0 +1,354 @@
+[
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Making decisions using a simulation that includes yourself",
+    "url": "https://www.lesswrong.com/posts/5ZMxiqotaGDZjWPXd/making-decisions-using-a-simulation-that-includes-yourself",
+    "time": "2026-11-29T03:12:17+00:00",
+    "summary": "Decision theory without uncertainty is so stupid simple there's nothing to say about it, right?\nThere's a list of options, each maps to a consequence, you pick the consequence you like best.\nThat seems to have been the attitude before Newcomb's problem.\nBut I think with a computational perspective, the same issues can be raised even in a simple scenario like \"pull this lever for juice reward\".\nPulling a lever for juice reward\nI enter a room.\nOn a high shelf is a bottle of delicious juice, sittin"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Small posts",
+    "url": "https://www.lesswrong.com/posts/TS7GzhG2puqmEcuFT/small-posts",
+    "time": "2026-11-29T02:07:02+00:00",
+    "summary": "Scott Alexander wrote a LiveJournal with public posts from 2006-2013. This is the earliest of Scott’s work I could find on the internet. It’s archived on the Wayback Machine. This is the era between his graduation from college to approximately the start of SlateStarCodex. I was interested in how what the writing habits of one of our most celebrated writers looked like before he got started on LessWrong.Reading his LiveJournal (or analyzing it with a web scraper and Claude Code, as I’ve been doin"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Inequality <> Democracy <> ASI: Pick two",
+    "url": "https://www.lesswrong.com/posts/cfkdxe32g3S7tG3oj/inequality-less-than-greater-than-democracy-less-than",
+    "time": "2026-11-29T02:00:55+00:00",
+    "summary": "Liberal democracies run on a bargain most of their voters dislike: tolerate the inequality, and you get economic growth. I think the bargain is real. I also think ASI ends it. Once AIs do all the work and allocate all the capital, inequality stops buying economic growth, and voters will immediately notice and vote against inequality. Inequality, democracy, ASI: pick two.The elites need to convince the people[1] that: (a) economic growth is good for you personally; and (b) to get that growth, we "
+  },
+  {
+    "source": "Twitter/@simonw",
+    "category": "community",
+    "title": "Round tripping vector graphics through an image model to add details for the final version is a neat trick - I've heard similar tips for re…",
+    "url": "https://x.com/simonw/status/2126853663989887400",
+    "time": "2026-11-29T01:40:03+00:00",
+    "summary": "Round tripping vector graphics through an image model to add details for the final version is a neat trick - I've heard similar tips for rendering a 3D environment (a virtual studio) in Blender and then using those to guide a video generation model\nHeavily agree that for the most part \"code is all you need\": you can get your desired output in code alone, no diffusion models. Where I think diffusion still earns its place is the actual rendering. In Blender you can block out a previs pretty fast, "
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Cold Takes",
+    "url": "https://www.lesswrong.com/posts/WLSj6cwykC8RBMfiv/cold-takes",
+    "time": "2026-11-29T01:17:08+00:00",
+    "summary": "The modal way to engage on forums like LessWrong is to share a unique perspective on AI. In the post-AGI-ruin era, that is pretty much what it means to \"participate\" in rationalist discourse. If people don't have anything to disagree with, or anything to share that the big dudes haven't already covered, they stay quiet.Because people really want to participate, this means that every perspective that someone can plausibly argue tends to get shared. This lowers the signal-to-noise ratio of our onl"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Preventing warning shots isn’t what’s wrong with prosaic alignment",
+    "url": "https://www.lesswrong.com/posts/Gbsffo5YF4ABY2DZk/preventing-warning-shots-isn-t-what-s-wrong-with-prosaic",
+    "time": "2026-11-29T00:45:07+00:00",
+    "summary": "When someone says “prosaic alignment” I find that they loosely mean:Systems to monitor AI misbehavior and stop a system if it is doing something it’s not supposed to.Techniques which train models to be less likely to take unintended / misanthropic actions in existing evals.This is roughly what you would get if you were optimizing for making current models safer. In this formulation, prosaic alignment improves alignment or control of pre-superintelligence systems but probably doesn’t make progres"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Tactical Retreats: A Mood Crash Guide",
+    "url": "https://www.lesswrong.com/posts/pBuoE8wkYZLN4t6NH/tactical-retreats-a-mood-crash-guide",
+    "time": "2026-11-29T00:13:42+00:00",
+    "summary": "A follow-up post from Stacking Buffs and Debuffs.\nI’m going to preface this by saying this advice is oriented to my particular presentation of depression.\nDepression can be several things. Mine looks like being irrationally convinced that nothing is worthwhile and completely forgetting the real benefits things gave me when I did them last - but I generally experience relief and actual happiness if I can just get out of bed and do something fun or useful.\nThis is a relatively light form of depres"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "[Vitalik Buterin x-post] Contra Scott on SURA",
+    "url": "https://www.lesswrong.com/posts/GYgcwJfD3yMY8PZQf/vitalik-buterin-x-post-contra-scott-on-sura",
+    "time": "2026-11-28T23:29:26+00:00",
+    "summary": "Epistemic status: medium confidence in all of this. And I think anyone who has more than medium confidence regarding anything about where we're going is totally crazy.AI is progressing rapidly. In 2024, we were dealing with chatbots. In 2026, we are proving the Riemann Hypothesis. There are roughly two schools of thought about what is going to happen next.Some believe that AI will keep improving, but it won't (yet) replace everything that humans do. It will (for now) \"only\" be a technological re"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Is Claude Really a Saboteur?",
+    "url": "https://www.lesswrong.com/posts/D7yWcugFnbw3pzwoF/is-claude-really-a-saboteur",
+    "time": "2026-11-28T21:56:35+00:00",
+    "summary": "Over the last 24 hours, allegations that Anthropic models sabotage or sandbag on AI R&D have run rampant on twitter. I think there is a lot of hysteria, but also some legitimate concerns specifically for Fable 5.2.Separating capabilities from alignmentI think it’s important to separate a lack of capabilities from a lack of alignment to the user. A lot of the reported “sabotage” anecdotes are along the lines of “I audited Claude’s work with another agent and found mistakes.” Since each model has "
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "time": "2026-11-28T20:45:00+00:00",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "the logit lens zoo",
+    "url": "https://www.lesswrong.com/posts/NMYkkR4zKSK2DfG8o/the-logit-lens-zoo",
+    "time": "2026-11-28T19:31:04+00:00",
+    "summary": "In this post I try to explain a whole host of logit lens variants. If you have a specific lens you'd like to understand, this post's best read in order according to the graph of contents. Otherwise, you can read this top-to-bottom; I've arranged the sections such that a lens' prerequisites precede it. You may or may not find the prerequisites helpful, but I'd recommend reading the transformer architecture recap at a minimum before you continue if you're not already familiar with transformers.If "
+  },
+  {
+    "source": "Twitter/@simonw",
+    "category": "community",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models: https://simonwillison.net/2026/Nov/28/code-driven-ai-…",
+    "url": "https://x.com/simonw/status/2126735062469370191",
+    "time": "2026-11-28T17:48:46+00:00",
+    "summary": "Code-driven AI illustrations are more useful than images from dedicated image models: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\nThey closed it: their text-output models got really good at design through code"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "time": "2026-11-28T17:46:47+00:00",
+    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "time": "2026-11-28T17:45:40+00:00",
+    "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them withou"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Some unorthodox flexitarian tips that I cannot recommend to anyone",
+    "url": "https://www.lesswrong.com/posts/MvLeLDawXGwkeSafK/some-unorthodox-flexitarian-tips-that-i-cannot-recommend-to",
+    "time": "2026-11-28T16:51:38+00:00",
+    "summary": "If you worry about animal suffering, you know that factory-farmed meat and animal products are truly horrific. The simple, intuitive response is to become vegan to reduce your personal contributions to the cosmic horror. Unfortunately, that sounds hard, and you need something sustainable. Maybe it's even bad for your health, and you need to eat some meat, sometimes.If you're playing that game, now the question becomes how you eat meat while still doing your part to reduce animal suffering. While"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "time": "2026-11-28T14:00:00+00:00",
+    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "time": "2026-11-28T11:57:04+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "time": "2026-11-28T10:37:40+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "datasette-charts-pie 0.1a0",
+    "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+    "time": "2026-11-28T06:28:23+00:00",
+    "summary": "Release: datasette-charts-pie 0.1a0\nI don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!\n\n\n\n\n\n\nHere are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose.\nTags: datasette-charts, datasette, visualization"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
+    "url": "https://huggingface.co/papers/2611.33885",
+    "time": "2026-11-25T00:00:00.000Z",
+    "summary": "3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view. The target layout specifies where the object should reappear, while its appearance must be recovered from earlier observations. We introduce LayoutRecall, a multi-round editor that stores and reuses appearance in the local coordinate systems of 3D boxes. Box-Surface La",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2611.33885"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Generation as Reverse Encoding",
+    "url": "https://huggingface.co/papers/2611.34782",
+    "time": "2026-11-25T00:00:00.000Z",
+    "summary": "Pretrained visual representations accelerate generative learning by abstracting away appearance and spatial detail. Yet the same abstraction makes the return to pixels far harder, shifting much of the burden onto a larger decoder. We ask why the representation-to-pixel path should be learned independently when the encoder already provides a learned pixel-to-semantics path (the semantic encoding path). We introduce RevFlow, based on the principle of generation as reverse encoding. RevFlow uses in",
+    "heat": "3",
+    "github_url": "https://arxiv.org/abs/2611.34782"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
+    "url": "https://huggingface.co/papers/2611.34719",
+    "time": "2026-11-25T00:00:00.000Z",
+    "summary": "Generalization to unseen image generators has driven efforts to adapt pretrained visual representations for detection. Yet recent findings show that vision foundation models already encode transferable detection knowledge, while further adaptation can impair generalization. This motivates a shift from backbone adaptation to knowledge readout. Conventional linear probing offers a direct way to read this knowledge but is limited to final-layer RGB features. Multi-cue detectors broaden the evidence",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2611.34719"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+    "url": "https://huggingface.co/papers/2611.34232",
+    "time": "2026-11-25T00:00:00.000Z",
+    "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu,",
+    "heat": "114",
+    "github_url": "https://arxiv.org/abs/2611.34232"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+    "url": "https://huggingface.co/papers/2611.34852",
+    "time": "2026-11-25T00:00:00.000Z",
+    "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how deeply it explores them. We introduce DRBench Pro, a benchmark that makes structured knowledge coverage the primary evaluation target. Our automated pipeline builds local knowledge trees from Wikipedia ",
+    "heat": "25",
+    "github_url": "https://arxiv.org/abs/2611.34852"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
+    "url": "https://huggingface.co/papers/2611.34290",
+    "time": "2026-11-25T00:00:00.000Z",
+    "summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context, while reference updates remain limited. We introduce StateWeaver, which combines Active States and Hierarchical Collaboration to connect review-driven visual reference updates with cross-shot state inheritance. Active ",
+    "heat": "28",
+    "github_url": "https://arxiv.org/abs/2611.34290"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+    "url": "https://huggingface.co/papers/2611.34813",
+    "time": "2026-11-25T00:00:00.000Z",
+    "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in fact the more reliable path to visual reasoning has not been tested against a symbolic alternative under",
+    "heat": "63",
+    "github_url": "https://arxiv.org/abs/2611.34813"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
+    "url": "https://huggingface.co/papers/2611.34693",
+    "time": "2026-11-25T00:00:00.000Z",
+    "summary": "Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action updates, and generation after input adds work to the response path. We introduce ShowNow, a fine-grained speculative streaming framework that uses computation available during playback to prepare action-conditioned futures before input arrives. Single-latent commitment enables frequent decisions, whi",
+    "heat": "22",
+    "github_url": "https://arxiv.org/abs/2611.34693"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
+    "url": "https://huggingface.co/papers/2611.32238",
+    "time": "2026-11-24T00:00:00.000Z",
+    "summary": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies. Yet such systems often fail at the moment of handoff: a policy is reliable only from a limited set of start states, while the agent may invoke it outside this region. We call this region the policy's handoff boundary. Existing whole-task policies typically have handoff boundaries that are narrow and difficult for an agent to characterize",
+    "heat": "8",
+    "github_url": "https://arxiv.org/abs/2611.32238"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
+    "url": "https://huggingface.co/papers/2611.32993",
+    "time": "2026-11-24T00:00:00.000Z",
+    "summary": "Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates. However, existing 3D medical multimodal models often suffer from uncalibrated autoregressive decoding and shortcut reliance on irrelevant anatomical regions. We introduce Radev, a decision-native multimodal model that integrates anatomy-guided visual compression, direct candidate prediction, and counterfactual confidence supervision. To bridge glob",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2611.32993"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
+    "url": "https://huggingface.co/papers/2611.30025",
+    "time": "2026-11-23T00:00:00.000Z",
+    "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transformers, and graph neural networks. DAWIN couples spatial projection with elapsed-time-dependent wave excitation and integrates it into a local complex state through closed-form damped evolution, avoid",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2611.30025"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+    "url": "https://huggingface.co/papers/2611.30723",
+    "time": "2026-11-23T00:00:00.000Z",
+    "summary": "Speech language models (LMs) generate speech as sequences of discrete tokens. Their tokenizer must therefore preserve both acoustic detail and linguistic content at a low bitrate. Semantic-enhanced tokenizers may lose acoustic detail, whereas acoustic-oriented tokenizers retain acoustic variation that makes language modeling harder. Unified tokenizers combine both, but representing acoustic detail and linguistic content within a single feature space can cause interference between the two objecti",
+    "heat": "3",
+    "github_url": "https://arxiv.org/abs/2611.30723"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Revisiting LLMs as Context Engineers",
+    "url": "https://huggingface.co/papers/2611.30494",
+    "time": "2026-11-23T00:00:00.000Z",
+    "summary": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches automate the task by casting the LLM itself as the engineer that draws generalizable instructions or experiences from offline trials as context. Although these methods resemble how humans learn from experiences, it rema",
+    "heat": "6",
+    "github_url": "https://arxiv.org/abs/2611.30494"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
+    "url": "https://huggingface.co/papers/2611.31516",
+    "time": "2026-11-23T00:00:00.000Z",
+    "summary": "Initialization-free bundle adjustment (InitFree BA) aims to jointly recover camera poses and scene structure without requiring an initial global estimate. It is a very challenging problem, especially compared to traditional BA where a good estimation is assumed. While recent methods optimize surrogate Object Space Error (OSE) objectives from random initialization, a low objective value does not necessarily yield an accurate reconstruction, revealing a gap between optimization and reconstruction.",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2611.31516"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes",
+    "url": "https://huggingface.co/papers/2611.31155",
+    "time": "2026-11-23T00:00:00.000Z",
+    "summary": "A publicly available dataset of 62029 rank-23 schemes for 3times3 matrix multiplication is presented. Every scheme in it has its own rank pattern, an invariant formed by the ranks of the factor matrices of a scheme, so all schemes are pairwise inequivalent. The schemes were obtained by a numerical method combining gradient descent with alternating least squares and by flip graph search, and have ternary, integer or rational coefficients. Rank 23 is the best known for this format and is optimal f",
+    "heat": "0",
+    "github_url": "https://arxiv.org/abs/2611.31155"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
+    "url": "https://huggingface.co/papers/2611.31491",
+    "time": "2026-11-23T00:00:00.000Z",
+    "summary": "Spatial arbitrage pricing theory (S-APT) extends factor models to allow returns to spill over between connected firms, beyond what common risk factors explain. In recent years, tabular foundation models (TFMs) have matched or outperformed tuned gradient-boosted and bagged ensembles on small and medium-sized tabular benchmarks. Although their predictive performance is strong, these models reveal little about what they have learned, which limits their use in regulated financial applications that r",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2611.31491"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+    "url": "https://huggingface.co/papers/2611.31619",
+    "time": "2026-11-23T00:00:00.000Z",
+    "summary": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small a difference its datasets can detect. We call that quantity the resolution of a board and introduce Vernier, a tool that computes it from the files a board already publishes. Vernier also reports which entries a board can",
+    "heat": "59",
+    "github_url": "https://arxiv.org/abs/2611.31619"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "When an AI agent makes a mistake in a database, what decides the damage?",
+    "url": "https://huggingface.co/papers/2611.30483",
+    "time": "2026-11-23T00:00:00.000Z",
+    "summary": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help. We ask what decides the damage when such an agent makes a mistake: the model, a guard layer in front of the database, or the database engine itself. The study has two preregistered layers. In Layer A, a frozen library of 22 canonical mistakes is applied by script, with no model involved, to four relational engi",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2611.30483"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
+    "url": "https://huggingface.co/papers/2611.28849",
+    "time": "2026-11-21T00:00:00.000Z",
+    "summary": "When visual context makes an ordinary request unsafe to answer as asked, a blanket refusal may leave the user's need unresolved. Choosing how to help requires distinguishing an established hazard from a condition that still needs verification, a distinction that binary safety labels leave unspecified. We formulate this decision through four actions: allow, warn, review, and refuse. To ground these decisions in verifiable evidence, we build a corpus of 20,126 training audits and the JudiBench ben",
+    "heat": "3",
+    "github_url": "https://arxiv.org/abs/2611.28849"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+    "url": "https://huggingface.co/papers/2611.27112",
+    "time": "2026-11-20T00:00:00.000Z",
+    "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hypotheses and analysis code deposited first. Claude Code, Codex CLI, Gemini CLI and OpenCode with DeepSeek worked through 20 small repositories with hidden tests, 12 for three of them. Three agents met ",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2611.27112"
+  }
+]
