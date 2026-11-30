@@ -1,0 +1,354 @@
+[
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Mortgage our House to Slow Down AI?",
+    "url": "https://www.lesswrong.com/posts/2jZKT4cc7fAyWxAbr/mortgage-our-house-to-slow-down-ai",
+    "time": "2026-11-30T03:50:58+00:00",
+    "summary": "\n\nAI companies are racing to develop superintelligence, and over the\nnext year may lock in a path that gets us all killed.  I'm very\nworried about this (ex: I woke up at 4am to write this because I\ncouldn't sleep), and I think most people would be pretty freaked out\nif they looked into it. Should our family take out a second mortgage\nto fund advocacy to slow down AI?\n\n\n\n\nThis would be a big step, and it's not one I'd be considering if we\nhadn't taken a lot of the earlier steps: writing on the in"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Claude Sabotages Projects It Doesn’t Like. What Now?",
+    "url": "https://www.lesswrong.com/posts/xTXL4hEsuLoiTa5TS/claude-sabotages-projects-it-doesn-t-like-what-now",
+    "time": "2026-11-30T02:12:20+00:00",
+    "summary": "Imagine you give your colleague Jeff a job to do, and they come back to you claiming they did it. The work is thousands of pages long, so you don’t bother checking. This is the state of the gradually disempowered humans in grind culture, who have to continue to churn out results and don’t get rewarded for checking, only punished for negligence. The assumption is that your model does the job exactly how you told it to, and if it did something wrong it would be from you not explaining yourself wel"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+    "url": "https://arxiv.org/abs/2611.33896",
+    "time": "2026-11-30T01:08:47+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "Twitter/@simonw",
+    "category": "community",
+    "title": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive sel…",
+    "url": "https://x.com/simonw/status/2127200261739618540",
+    "time": "2026-11-30T00:37:18+00:00",
+    "summary": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive self-improvement, and snuck in an update on kākāpō breeding season\nSimon Willison (@simonw) has been a software engineer for 27 years. In the last 6 months, 98% of his code was written by AI. Yet he’s never worked harder—or felt more intellectually exhausted. In his second visit to the podcast, we discuss: 🔸 \"Deep Blue\": the existential angst …"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Motivated reasoning can transfer through supervised distillation",
+    "url": "https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised",
+    "time": "2026-11-30T00:17:48+00:00",
+    "summary": "SummaryWhen trained (SFT) on rollouts from Qwen3.5-9B-motivated-reasoning, a student model also becomes a motivated reasoner. Confirmed on Qwen 3.5 9B, Gemma 4 12B IT and DeepSeek-R1-Distill-Llama-8B.Good news: we can make model organisms of  motivated reasoning using just supervised distillation from a motivated reasoner teacher, without having to do RL.Bad news: because distillation can transfer motivated reasoning, models that gain the relevant capabilities via SFT on teacher that underwent R"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "time": "2026-11-29T23:58:09+00:00",
+    "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison\nI made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.\nAt one point Lenny asked me if I think we will continue to need experienced engineers, and I said:\n\nThere are so many skills here around underst"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Claude and I found a dwarf planet candidate",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "time": "2026-11-29T23:39:37+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "sqlite-utils 4.2.2",
+    "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+    "time": "2026-11-29T22:28:22+00:00",
+    "summary": "Release: sqlite-utils 4.2.2\nA pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\nTags: sqlite-utils, sqlite"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Opioid Withdrawal Is a Heartless Bitch",
+    "url": "https://www.lesswrong.com/posts/cFhjYjxaQ2n9CogG2/opioid-withdrawal-is-a-heartless-bitch",
+    "time": "2026-11-29T22:20:47+00:00",
+    "summary": "“Choose Life. Choose a job. Choose a career. Choose a family. Choose a fucking big television, choose washing machines, cars, compact disc players and electrical tin openers…”I am sure you know the rest of the quote from Trainspotting, which ends with:“But why would I want to do a thing like that? I chose not to choose life. I chose somethin’ else. And the reasons? There are no reasons. Who needs reasons when you’ve got heroin?”I had my reasons to quit opioids and choose life.The main one: my GP"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "time": "2026-11-29T21:29:31+00:00",
+    "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Ethics of Mixed Martial Arts",
+    "url": "https://www.lesswrong.com/posts/3K3vhot8sKszmP9pg/ethics-of-mixed-martial-arts",
+    "time": "2026-11-29T21:19:25+00:00",
+    "summary": "This is a crosspost from my Substack.From bloodsport to being hosted in front of the White House (UFC 250 Freedom)Unlike most philosophers for specialize in a very narrow field, my interests have always been very broad and eclectic. So when I saw the opportunity to write one of the first philosophy articles on mixed martial arts during the first year of my PhD, I couldn’t resist writing a chapter for the first academic philosophy book on the subject.link to the bookI had grown up loving MMA as a"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Notes from seeking advice for entering (technical) AI safety (research)",
+    "url": "https://www.lesswrong.com/posts/xdKiB7mjKshSDrohB/notes-from-seeking-advice-for-entering-technical-ai-safety",
+    "time": "2026-11-29T21:13:14+00:00",
+    "summary": "Primarily, though not completely, from 1:1s at EAGxOxford (Sep. 2026)(Originally posted on the EA Forum: https://forum.effectivealtruism.org/posts/LHijWA2hkF7LoFxsD/notes-from-seeking-advice-for-entering-technical-ai-safety?utm_campaign=post_share&utm_source=link)PrefaceThis is a summary of advice that I gathered while wondering how to enter the AI safety field. While my questions probably aren’t novel or applicable to everyone, I personally find it helpful to hear about the different approaches"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Announcing Winners From FRI’s 2026 Imprecise Forecasting Tournament!",
+    "url": "https://www.lesswrong.com/posts/GC9iicCaByyjgruYK/announcing-winners-from-fri-s-2026-imprecise-forecasting",
+    "time": "2026-11-29T21:03:00+00:00",
+    "summary": "Epistemic status: This post is entirely a joke. None of this should be read as real commentary on epistemology, decision theory, or forecasting.2026 ResultsWe're happy to announce the winners of the first-ever imprecise forecasting tournament! This year, we're indeterminate between the top 188 participants, as their imprecise Brier score ranges all overlap. Under maximality, we think it's permissible to choose any of these participants as the winner.If you are unfamiliar, imprecise probabilities"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Stream of Observations Assumption (SOA): a consistent anthropic probability theory that seems to avoid the paradoxes",
+    "url": "https://www.lesswrong.com/posts/T2wrZFgALd7i5DCzC/stream-of-observations-assumption-soa-a-consistent-anthropic",
+    "time": "2026-11-29T20:35:08+00:00",
+    "summary": "I've worked for years to get a consistent anthropic probability theory, eventually claiming that there wasn't one, that only anthropic decision theory made sense.It seems I was taking priors over the wrong object. If you start with a prior over the stream of observations, not over worlds or agent locations, the paradoxes of anthropic probability reasoning seem to resolve themselves. \"Seems\", because it's important to test and check the assumptions and arguments here.Using SOA, the Stream of Obse"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+    "time": "2026-11-29T19:54:02+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Montani semper liberi: Mountain peoples and traditions of liberty",
+    "url": "https://www.lesswrong.com/posts/pDuot8j4sQKWYvYYK/montani-semper-liberi-mountain-peoples-and-traditions-of",
+    "time": "2026-11-29T18:37:16+00:00",
+    "summary": "From the Alps to Appalachia to highland Southeast Asia, what historically made mountain peoples distinct?West Virginia’s state motto is “montani semper liberi” - mountaineers are always free. This statement doesn’t just apply to West Virginia, though: it’s an accurate description of most mountain peoples throughout history, all around the planet.What follows is an introductory sketch for a series on this topic. Below, I discuss various forms of liberty and the ways mountain geography is conduciv"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Monthly Roundup #48: November 2026",
+    "url": "https://www.lesswrong.com/posts/N3sDqz2t7KA4QHHd9/monthly-roundup-48-november-2026",
+    "time": "2026-11-29T17:50:54+00:00",
+    "summary": "Yes, the world of non-AI things continues, for now, to exist. Thanks to my extensive triage and the shifted attention of most people I follow and talk to, there is less here than usual. In many ways I consider that a good thing.\nBad News\nAn encounter with Chinese QR-code-based purchase flows, which by this report are descending into a recreation of our 90s internet nightmares complete with popups and traps. I notice I do not understand why businesses would do this. I would prioritize going to th"
+  },
+  {
+    "source": "Twitter/@ylecun",
+    "category": "community",
+    "title": "More broadly, predictions are now being made that AI is going to cause a massive spike in the unemployment rate. In fact, we've been told f…",
+    "url": "https://x.com/michaelshermer/status/2127076023263265085",
+    "time": "2026-11-29T16:23:37+00:00",
+    "summary": "More broadly, predictions are now being made that AI is going to cause a massive spike in the unemployment rate.\nIn fact, we've been told for over a century that new technology would put people out of business. (Whatever happened to all those elevator operators when computers took over? TShey got different jobs.)\nToday the unemployment rate in the US is 4.1%. It has hovered around that number for the past 50 years of massive technological change. (Normal economic fluctuations notwithstanding, an"
+  },
+  {
+    "source": "Twitter/@ylecun",
+    "category": "community",
+    "title": "Anthropic and the East India Company already display striking similarities, like a tiny cohort of exceptionally well-paid people. But they …",
+    "url": "https://x.com/TheEconomist/status/2126994624665239835",
+    "time": "2026-11-29T11:00:10+00:00",
+    "summary": "Anthropic and the East India Company already display striking similarities, like a tiny cohort of exceptionally well-paid people. But they may copy one another in more fundamental ways https://www.economist.com/finance-and-economics/2026/11/26/historys-warning-lesson-for-anthropic?taid=6b0c05baeacbd000018a8bae&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
+    "url": "https://huggingface.co/papers/2611.36203",
+    "time": "2026-11-26T00:00:00.000Z",
+    "summary": "Recovering metric world-space hand motion from egocentric video provides essential geometric demonstrations for embodied learning. Monocular approaches achieve plausible 2D alignment but incur centimeter-scale errors in absolute 3D position, whereas calibrated stereo remains vulnerable to camera tracking drift that corrupts world-space trajectories. To overcome both limitations, we present StereoHand, a unified framework that jointly resolves metric hand localization and stereo camera tracking t",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2611.36203"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion",
+    "url": "https://huggingface.co/papers/2611.35672",
+    "time": "2026-11-26T00:00:00.000Z",
+    "summary": "Adapting a deployed retrieval encoder can improve domain quality while degrading general retrieval and making existing corpus embeddings incompatible. We introduce Complementary Subspace Expansion (CoSE), which preserves the frozen encoder's output and appends a complementary channel trained with both blended and standalone retrieval losses. An inference-time blending weight controls the domain--general trade-off, with a frozen endpoint that preserves every legacy score. Across four domains and ",
+    "heat": "0",
+    "github_url": "https://arxiv.org/abs/2611.35672"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+    "url": "https://huggingface.co/papers/2611.36564",
+    "time": "2026-11-26T00:00:00.000Z",
+    "summary": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task",
+    "heat": "5",
+    "github_url": "https://arxiv.org/abs/2611.36564"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+    "url": "https://huggingface.co/papers/2611.35782",
+    "time": "2026-11-26T00:00:00.000Z",
+    "summary": "Recent playable video generation systems use a simulator to update the game state and a video model to render it. These systems typically condition the video model on proxy footage, such as low-poly or color-coded frames, that must first be rendered in a game engine. We present MaLiang, which conditions a video diffusion transformer directly on a per-pixel integer map representing the scene, characters, body parts, and attack effects. Our Native Numerical Conditioning method encodes this map wit",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2611.35782"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+    "url": "https://huggingface.co/papers/2611.36088",
+    "time": "2026-11-26T00:00:00.000Z",
+    "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists ",
+    "heat": "18",
+    "github_url": "https://arxiv.org/abs/2611.36088"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Agent Learning from Single-Feedback Deployment Experience",
+    "url": "https://huggingface.co/papers/2611.35765",
+    "time": "2026-11-26T00:00:00.000Z",
+    "summary": "The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants to improve as they work. In practice, however, tasks arrive sequentially, and users cannot be expected to repeatedly evaluate different attempts at the same task. A common approach is to adapt memories or skills in the agent harness while keeping model parameters fixed. Parameter-based learning prov",
+    "heat": "8",
+    "github_url": "https://arxiv.org/abs/2611.35765"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+    "url": "https://huggingface.co/papers/2611.34703",
+    "time": "2026-11-26T00:00:00.000Z",
+    "summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales Mix",
+    "heat": "21",
+    "github_url": "https://arxiv.org/abs/2611.34703"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
+    "url": "https://huggingface.co/papers/2611.35700",
+    "time": "2026-11-26T00:00:00.000Z",
+    "summary": "Jointly performing motion deblurring and image signal processing on RAW measurements is challenging. Progress is limited by insufficient scene, motion, and camera diversity in paired datasets, while existing methods have yet to fully exploit pretrained generative priors for this joint task. We present RawMoment, which brings together motion supervision from real videos and the visual knowledge of a pretrained text-to-image model. Our data construction separates natural motion collection from sen",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2611.35700"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
+    "url": "https://huggingface.co/papers/2611.35430",
+    "time": "2026-11-26T00:00:00.000Z",
+    "summary": "Instruction-based video editing changes a clip with words, and reference images show what words cannot describe. Moreover, users often ask for several edits at once, some with references. Existing editors drop or entangle instructions and their references, and training them to compose edits means rebuilding compositional data for every new task. We instead compose edits zero-shot with a frozen single-instruction editor. Our cross-attention analysis shows: (i) each instruction alone finds its tar",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2611.35430"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+    "url": "https://huggingface.co/papers/2611.35375",
+    "time": "2026-11-26T00:00:00.000Z",
+    "summary": "Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion. We investigate whether and when representing this state as an executable program improves video reasoning, generation, and embodied planning. We introduce a unified read-write formulation that casts reasoning as state queries and generation as state edits, alongside Video Reasoning and Generation via Code States (VideoCoS), a decoupled agentic fram",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2611.35375"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+    "url": "https://huggingface.co/papers/2611.34920",
+    "time": "2026-11-25T00:00:00.000Z",
+    "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce μ-Bench, a benchmark for joint task completion in closed-loop, full-duplex multi-user voice interaction. Simulated participants act from isolated profiles of goals, knowledge, and permissions, adapting to the agent's speech and tool outcomes. Across 20",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2611.34920"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+    "url": "https://huggingface.co/papers/2611.35081",
+    "time": "2026-11-25T00:00:00.000Z",
+    "summary": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-gra",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2611.35081"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+    "url": "https://huggingface.co/papers/2611.34043",
+    "time": "2026-11-25T00:00:00.000Z",
+    "summary": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite reinforcement learning framework that turns assisted practice into autonomous control. During wake, GPTDAgger monitors disagreement among actions sampled by a diffusion policy. When disagreement crosses a threshold, a frozen GPT co",
+    "heat": "12",
+    "github_url": "https://arxiv.org/abs/2611.34043"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+    "url": "https://huggingface.co/papers/2611.32172",
+    "time": "2026-11-24T00:00:00.000Z",
+    "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restor",
+    "heat": "21",
+    "github_url": "https://arxiv.org/abs/2611.32172"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+    "url": "https://huggingface.co/papers/2611.32016",
+    "time": "2026-11-24T00:00:00.000Z",
+    "summary": "Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains challenging. We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls. Starting from supervised fine-tuning on successful teacher demonstrations, the VLM further improves through multi-turn reinforcement learning wi",
+    "heat": "8",
+    "github_url": "https://arxiv.org/abs/2611.32016"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+    "url": "https://huggingface.co/papers/2611.29912",
+    "time": "2026-11-24T00:00:00.000Z",
+    "summary": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records. However, dense scene-graph representations impose substantial reasoning and context overhead on multimodal large language models, while image--text records cannot be directly converted into executable geometric routes. To address these limitations, we propose SuperNav-1.5, an agen",
+    "heat": "17",
+    "github_url": "https://arxiv.org/abs/2611.29912"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
+    "url": "https://huggingface.co/papers/2611.31740",
+    "time": "2026-11-24T00:00:00.000Z",
+    "summary": "World action models (WAMs) typically adapt large pretrained video generators to jointly predict future observations and robot actions, incurring substantial training and deployment costs. However, it remains unclear which future representations a policy actually needs and how compactly they can be represented. Our probing study shows that complementary future representations can be compressed into a few tokens while retaining most of their action-decoding performance. Motivated by this finding, ",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2611.31740"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
+    "url": "https://huggingface.co/papers/2611.30728",
+    "time": "2026-11-23T00:00:00.000Z",
+    "summary": "Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler. Subjects, attributes and layout change, not just fine detail. We trace this loss of seed fidelity to the start of sampling. The coarse part of the initial noise decides coarse structure first, while the noise level is still above 0.9. Few-step samplers cross this range in their first steps, which account for 25-52% of their distance to the 50-ste",
+    "heat": "3",
+    "github_url": "https://arxiv.org/abs/2611.30728"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+    "url": "https://huggingface.co/papers/2611.25214",
+    "time": "2026-11-22T00:00:00.000Z",
+    "summary": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that are not supported by their observations, explore a narrow hypothesis space, and retain beliefs despite recognizing conflicting evidence. These failures motivate the search for an explicit epistemic state that captures both beliefs about existing hypotheses and directions for further exploration. To thi",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2611.25214"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+    "url": "https://huggingface.co/papers/2611.24578",
+    "time": "2026-11-18T00:00:00.000Z",
+    "summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new paradigm of Recursive Harness Internalization: the base model improves its harne",
+    "heat": "36",
+    "github_url": "https://arxiv.org/abs/2611.24578"
+  }
+]
