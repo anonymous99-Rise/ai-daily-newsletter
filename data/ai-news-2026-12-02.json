@@ -1,0 +1,674 @@
+[
+  {
+    "source": "Twitter/@simonw",
+    "category": "community",
+    "title": "The emerging problem @simonw keeps hearing from the people who create benchmarks: \"It's really hard to find things the models can't somethi…",
+    "url": "https://x.com/lennysan/status/2128176713356169676",
+    "time": "2026-12-02T17:17:22+00:00",
+    "summary": "The emerging problem @simonw keeps hearing from the people who create benchmarks: \n\n\"It's really hard to find things the models can't something. That used to be super easy.\"\nMedia\nSimon Willison (@simonw) has been a software engineer for 27 years. In the last 6 months, 98% of his code was written by AI. Yet he’s never worked harder—or felt more intellectually exhausted. In his second visit to the podcast, we discuss: 🔸 \"Deep Blue\": the existential angst …"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Gemini 4 Live and Gemini 4 Live Translate",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "time": "2026-12-02T17:13:01+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "time": "2026-12-02T17:02:00+00:00",
+    "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Ways trying to make AI go well may make things worse",
+    "url": "https://www.lesswrong.com/posts/tGnjxmWjftWKbk9Yk/ways-trying-to-make-ai-go-well-may-make-things-worse",
+    "time": "2026-12-02T16:35:11+00:00",
+    "summary": "Building upon Schmied and many others, I came up with the following while working on this section of my latest EA Forum post. I thought this was worth copy-pasting here, without much more context, as many LW users may find this helpful. Curious if people think some important ones are missing or if some in the list are not really concerning.There are many ways interventions aimed at reducing a particular AI risk could end up increasing this very same risk, including the following:Many interventio"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Ablating Emergent Misalignment via Empirical Neural Tangent Kernels",
+    "url": "https://www.lesswrong.com/posts/bf9HcdTYsXCBbhY7w/ablating-emergent-misalignment-via-empirical-neural-tangent",
+    "time": "2026-12-02T16:34:37+00:00",
+    "summary": " This work has been done as part of PIRAMID, in collaboration with Andrew Mack and Jennifer Lin. All code, experimental results, and scripts to recreate the figures are published in this repositoryWe present the ability of eigenvectors of the empirical neural tangent kernel (eNTK) to modulate emergent misalignment (EM) during training. The eNTK has been proposed as a way to decompose gradients into interpretable components (Lin 2025). We show that when an LLM is trained on data that would lead t"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "SubQSavant: 4M Context Window LLM",
+    "url": "https://subq.ai/",
+    "time": "2026-12-02T16:21:27+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "A New “Grammar of Ornament”",
+    "url": "https://www.lesswrong.com/posts/brxk4E3CpLAdySgvN/a-new-grammar-of-ornament",
+    "time": "2026-12-02T16:20:57+00:00",
+    "summary": "New Aesthetics for the 21st CenturyWhat does “modern” look like? What does “futuristic” look like?Most people’s first association is clean, streamlined minimalism. But that’s basically the Bauhaus style, which is 100 years old! The Futura font, still widely used in “modern” design, dates back to 1927!We’re a quarter of the way into the 21st century, but our visual language for newness is still firmly based in the early 20th century. Recently Tyler Cowen and Patrick Collison have put out a call f"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "AI 'prepping' for the medium term",
+    "url": "https://anil.recoil.org/notes/ai-prepping",
+    "time": "2026-12-02T16:04:33+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "time": "2026-12-02T16:00:00+00:00",
+    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+  },
+  {
+    "source": "Hugging Face Blog",
+    "category": "tools",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "time": "2026-12-02T15:59:23+00:00",
+    "summary": ""
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "A 60-day waiting period would delay ASI by only 126 days",
+    "url": "https://www.lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
+    "time": "2026-12-02T15:52:53+00:00",
+    "summary": "Dario Amodei has proposed that AI companies should, after training a new frontier model, wait 60 to 90 days before deploying that model for internal AI R&D. Anthropic has committed to a shorter, 14-day version of this. He describes this as “a control rod that limits the speed of the AI automation loop and prevents it from accelerating out of control.” We find that, in the AI Futures Project’s most recent takeoff model, a 60-day wait delays superintelligence by about four months (126 days), and a"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "If Time is Short, Align It Harder",
+    "url": "https://www.lesswrong.com/posts/ePkJxyyq2D9QuK72j/if-time-is-short-align-it-harder",
+    "time": "2026-12-02T15:38:15+00:00",
+    "summary": "If a developer pursues RSI on short timelines, there will be insufficient theory and time to  assure alignment success. They should at least use More Dakka on alignment training. They should train for alignment more relative to other RL training, and use a wider range of alignment techniques. They should prioritize by alignment tax to maximize the breadth and amount of alignment training. Alignment could be fairly easy,[1] and we could fuck it up anyway. Playing to our outs includes preparing to"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "A closer look at the interview evidence in METR's AI R&D report",
+    "url": "https://www.lesswrong.com/posts/PdYyKPFYsZ3QJNnRm/a-closer-look-at-the-interview-evidence-in-metr-s-ai-r-and-d",
+    "time": "2026-12-02T15:16:54+00:00",
+    "summary": "NOTE: this post is narrow and methods-centric, focused specifically on exploring a different analysis approach to the published interview evidence in the METR AI R&D report. I'm not challenging METR's conclusions, which rest on much more evidence (including the full set of interviews) than the small set of excerpts available in the public report.SummaryMETR's report uses its analysis of interviews with Anthropic researchers to help make its case that AI usage is driving a doubling in the pace of"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Post-Training isn't (Just) Persona Selection",
+    "url": "https://www.lesswrong.com/posts/6EezzwqTFe2xro7Fq/post-training-isn-t-just-persona-selection",
+    "time": "2026-12-02T15:14:03+00:00",
+    "summary": "TL;DR I tried to make the Persona Selection Model (PSM) testable. The PSM predicts it should be possible to decompose the post-trained model as a mixture of personas from the base model. An assistant sampled from the base model is relatively well-described by this type of mixture, but the assistant in a post-trained model is not. Decompositions that 'mix' personas rather than 'selecting' them perform somewhat better.A freely optimised prompt on the base model performs significantly better. It cl"
+  },
+  {
+    "source": "Hugging Face Blog",
+    "category": "tools",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "time": "2026-12-02T15:06:47+00:00",
+    "summary": ""
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "time": "2026-12-02T14:48:05+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "time": "2026-12-02T14:35:00+00:00",
+    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "time": "2026-12-02T14:00:00+00:00",
+    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time."
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Releasing Gleipnir: open-weight monitors for agents that decide in one forward pass",
+    "url": "https://www.lesswrong.com/posts/EE8xJF89LdrTsg5c9/releasing-gleipnir-open-weight-monitors-for-agents-that",
+    "time": "2026-12-02T13:58:24+00:00",
+    "summary": "Paper: https://arxiv.org/abs/2611.35673Project Page: https://jazhyc.github.io/gleipnir-monitor/TL;DR: We're releasing Gleipnir, two small open-weight monitors (4B and 27B) that score an AI agent's trajectory in a single forward pass, along with an optimized serving stack, the code and the teacher probabilities, all under the MIT license (project page). On held-out monitoring benchmarks, Gleipnir 27B matches the strongest reasoning monitor we compared against at 229 times lower cost, and outperfo"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "time": "2026-12-02T13:01:50+00:00",
+    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "time": "2026-12-02T13:00:00+00:00",
+    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Can an agent learn from what it is not allowed to know?",
+    "url": "https://www.lesswrong.com/posts/bRPuMwjW8PBS5HvPw/can-an-agent-learn-from-what-it-is-not-allowed-to-know",
+    "time": "2026-12-02T12:57:40+00:00",
+    "summary": "Epistemic statusBased on practical experience, related research and a small security experiment. Learning across access boundaries has not been experimentally tested in this work. I have a commercial interest in Company Brain systems.  During public talks, conversations with the audience and with founders of companies which build Company Memory or Company Brain systems, I kept asking: can an agent learn from the experience of cases which, for security reasons, must not be visible to it? The cent"
+  },
+  {
+    "source": "Twitter/@TheHackersNews",
+    "category": "community",
+    "title": "Open source tools like ARTEX are automating exploit discovery for attackers while most teams still lack frontier model access to test what’…",
+    "url": "https://x.com/TheHackersNews/status/2128104400870953338",
+    "time": "2026-12-02T12:30:02+00:00",
+    "summary": "Open source tools like ARTEX are automating exploit discovery for attackers while most teams still lack frontier model access to test what’s actually exploitable in their own running apps.\n\nChainguard Harness builds your app from source in an isolated microVM with no credentials or network egress. Then, it uses frontier AI models from Anthropic, OpenAI, and Google to hunt for real exploits across your first- and third-party code. Each finding is validated, paired with a verified fix for your cod"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Final research agenda #4: \"Lean for philosophy\"",
+    "url": "https://www.lesswrong.com/posts/bMds2WPr9sk86nB58/final-research-agenda-4-lean-for-philosophy",
+    "time": "2026-12-02T12:21:22+00:00",
+    "summary": "(Previously: \"A research agenda for the final year\", \"Final research agenda #2: first sketch of a plan\"; \"Final research agenda #3: towards automated Husserlian CEV\".)I decided to go with this title since the phrase \"Lean for philosophy\" is still very rare (as of today, only 1 hit on either of Google search or X search), but the idea seems important. There is ample precedent for the general concept, at least as far back as Leibniz saying \"calculemus\", but apparently not in our current context of"
+  },
+  {
+    "source": "Twitter/@TheHackersNews",
+    "category": "community",
+    "title": "AI security audits should be repeated whenever the inference stack changes. CertiK recommends testing agents with their actual tool permiss…",
+    "url": "https://x.com/TheHackersNews/status/2128099172993978860",
+    "time": "2026-12-02T12:09:15+00:00",
+    "summary": "AI security audits should be repeated whenever the inference stack changes.\n\nCertiK recommends testing agents with their actual tool permissions and comparing generated tool requests against execution logs.\n\nSee the article for auditing recommendations."
+  },
+  {
+    "source": "Twitter/@TheHackersNews",
+    "category": "community",
+    "title": "A matching file hash does not guarantee an AI model will behave safely in production. CertiK warns that a model supplier could train a back…",
+    "url": "https://x.com/TheHackersNews/status/2128098834823970914",
+    "time": "2026-12-02T12:07:55+00:00",
+    "summary": "A matching file hash does not guarantee an AI model will behave safely in production.\n\nCertiK warns that a model supplier could train a backdoor to remain dormant during security reviews and activate after deployment.\n‼️ Same AI model. Same weights. Same prompt. >> One machine opens Calculator. >> Another replies with a greeting. New #Weight2Shell attack hides backdoors in AI models that can evade security audits and activate only on specific hardware. See how it works: https://thehackernews.…"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+    "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+    "time": "2026-12-02T12:00:58+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "The Bitter Lesson Ate Your AI Factory",
+    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "time": "2026-12-02T11:52:13+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "Twitter/@TheHackersNews",
+    "category": "community",
+    "title": "Companies are rushing to deploy AI without asking basic security questions. What can AI agents access? Who verifies their actions? Who is a…",
+    "url": "https://x.com/TheHackersNews/status/2128092803423195173",
+    "time": "2026-12-02T11:43:57+00:00",
+    "summary": "Companies are rushing to deploy AI without asking basic security questions.\n\nWhat can AI agents access? Who verifies their actions? Who is accountable when things go wrong?\n\nSANS expert explains what every business leader needs to ask before deploying AI.\n\nRead: https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html\n"
+  },
+  {
+    "source": "Stratechery",
+    "category": "industry",
+    "title": "AWS re:Invent, Structural Security, Containing Agents",
+    "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+    "time": "2026-12-02T11:00:00+00:00",
+    "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model."
+  },
+  {
+    "source": "BAIR Blog",
+    "category": "research",
+    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+    "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "time": "2026-12-02T09:00:00+00:00",
+    "summary": "\n\nWe took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other.\n\n\nPaper ·\nLeaderboard ·\nCode ·\nRuns on Hugging Face ·\nBlog correspondence: lihanc@berkeley.edu\n\n\n\nFrontierCS 2: 48 tasks in 13 domains, each built from a published paper.\n\nTL;DR FrontierCS 2 is a benchmark of 48 open-ended R&D tasks across 13"
+  },
+  {
+    "source": "Twitter/@TheHackersNews",
+    "category": "community",
+    "title": "🚨 Your next web browser could be a messenger. Web 4.0 envisions a future where AI agents browse, compare, build personalized apps, negotia…",
+    "url": "https://x.com/TheHackersNews/status/2128026259372552207",
+    "time": "2026-12-02T07:19:31+00:00",
+    "summary": "🚨 Your next web browser could be a messenger.\n\nWeb 4.0 envisions a future where AI agents browse, compare, build personalized apps, negotiate deals and make payments on your behalf — all inside a conversation.\n\nSee how it could reshape the internet: https://thehackernews.com/expert-insights/2026/11/web-40-next-browser-will-be-messenger.html\n"
+  },
+  {
+    "source": "Twitter/@TheHackersNews",
+    "category": "community",
+    "title": "🚨 3 servers compromised in just 13 minutes. Microsoft reveals an AI-assisted attack on an ISP where hackers accessed subscriber records wi…",
+    "url": "https://x.com/TheHackersNews/status/2128012192406790247",
+    "time": "2026-12-02T06:23:37+00:00",
+    "summary": "🚨 3 servers compromised in just 13 minutes.\n\nMicrosoft reveals an AI-assisted attack on an ISP where hackers accessed subscriber records within 7 minutes and rapidly adapted their tactics when blocked.\n\nThe operation was linked to CyberStrikeAI.\n\nRead: https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Wafflenote",
+    "url": "https://www.producthunt.com/products/wafflenote",
+    "time": "2026-12-02T04:23:44+00:00",
+    "summary": "\n            Meeting notes for any call, on your PC or in the cloud\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Willow for Android",
+    "url": "https://www.producthunt.com/products/willow-voice",
+    "time": "2026-12-02T02:02:47+00:00",
+    "summary": "\n            Turn your voice into ready-to-send text in any app\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "time": "2026-12-02T01:56:11+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Amazon Ergo",
+    "url": "https://www.producthunt.com/products/amazon-ergo",
+    "time": "2026-12-02T01:51:30+00:00",
+    "summary": "\n            Amazon's open-weight coding AI at 400+ tokens/sec\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Friday",
+    "url": "https://www.producthunt.com/products/friday-work",
+    "time": "2026-12-02T01:25:36+00:00",
+    "summary": "\n            Claude Code writes it. Codex reviews it. You ship it.\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "Twitter/@simonw",
+    "category": "community",
+    "title": "\"It used to be that everyone would be like, I've got a great idea, I just need a technical co-founder. Now the tables have turned. Now engi…",
+    "url": "https://x.com/lennysan/status/2127922368240894372",
+    "time": "2026-12-02T00:26:42+00:00",
+    "summary": "\"It used to be that everyone would be like, I've got a great idea, I just need a technical co-founder.\n\nNow the tables have turned. Now engineers are saying I need a marketing co-founder. I need a business and ideas person.\"\nMedia\nSimon Willison (@simonw) has been a software engineer for 27 years. In the last 6 months, 98% of his code was written by AI. Yet he’s never worked harder—or felt more intellectually exhausted. In his second visit to the podcast, we discuss: 🔸 \"Deep Blue\": the existenti"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Snuggly",
+    "url": "https://www.producthunt.com/products/snuggly",
+    "time": "2026-12-02T00:09:33+00:00",
+    "summary": "\n            Mac clipboard history that strips trackers & hidden prompts\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "Latent Space AINews",
+    "category": "industry",
+    "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+    "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+    "time": "2026-12-02T00:02:51+00:00",
+    "summary": "December 1, 2026 — Amazon, the open frontier lab?"
+  },
+  {
+    "source": "OpenAI Blog",
+    "category": "announcements",
+    "title": "Bringing dots to more people in ChatGPT",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "time": "2026-12-02T00:00:00+00:00",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+    "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+    "time": "2026-12-01T23:59:01+00:00",
+    "summary": "Large CSV imports in Datasette (Datasette Advent Day 1)\nMy open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem.\n \nToday's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports."
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "time": "2026-12-01T23:25:16+00:00",
+    "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "datasette 1.0a46",
+    "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+    "time": "2026-12-01T23:08:10+00:00",
+    "summary": "Release: datasette 1.0a46\nThe big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas.\nAlso in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature, e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez:\n\nTags: datasette"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Atelier Social MCP",
+    "url": "https://www.producthunt.com/products/atelier-social-mcp",
+    "time": "2026-12-01T23:03:56+00:00",
+    "summary": "\n            Let your AI agent run your social media\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Next Gen Zaps by Zapier",
+    "url": "https://www.producthunt.com/products/zapier",
+    "time": "2026-12-01T22:42:58+00:00",
+    "summary": "\n            Your agent builds the workflow. Zapier keeps it running.\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "REA Cloud",
+    "url": "https://www.producthunt.com/products/rea-cloud",
+    "time": "2026-12-01T22:32:14+00:00",
+    "summary": "\n            Reverse engineer software in your browser\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "ty 1.0",
+    "url": "https://simonwillison.net/2026/Dec/1/ty/",
+    "time": "2026-12-01T21:53:09+00:00",
+    "summary": "ty 1.0\nAstral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".\n\nty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage.\n\nIt has built-in support for Django provided the django-types package is also installed.\n\n    Via Hacker News\nTags: django, python, openai, astral, ty"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "AssemblyAI now on SageMaker",
+    "url": "https://www.producthunt.com/products/assemblyai",
+    "time": "2026-12-01T21:50:21+00:00",
+    "summary": "\n            Real-time Speech-to-Text for voice agents, inside your VPC\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "time": "2026-12-01T21:21:29+00:00",
+    "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "AT Protocol: The Spaces Public Beta is Now Live",
+    "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+    "time": "2026-12-01T20:48:54+00:00",
+    "summary": "AT Protocol: The Spaces Public Beta is Now Live\nHuge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data:\n\nSpaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public "
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Offreel",
+    "url": "https://www.producthunt.com/products/offreel",
+    "time": "2026-12-01T20:46:37+00:00",
+    "summary": "\n            Instagram and YouTube without Reels and Shorts\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Meta’s Muse Charm is officially on sale",
+    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+    "time": "2026-12-01T20:11:18+00:00",
+    "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Squire",
+    "url": "https://www.producthunt.com/products/squire-7",
+    "time": "2026-12-01T19:40:40+00:00",
+    "summary": "\n            Run a 24/7 company of AI agents in the cloud\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Fireling",
+    "url": "https://www.producthunt.com/products/fireling",
+    "time": "2026-12-01T19:12:06+00:00",
+    "summary": "\n            See which apps use the internet and monitor your network\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "HobCrew",
+    "url": "https://www.producthunt.com/products/hobcrew",
+    "time": "2026-12-01T19:09:38+00:00",
+    "summary": "\n            Ready-made AI crews for everyday routines\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Ritemark",
+    "url": "https://www.producthunt.com/products/ritemark",
+    "time": "2026-12-01T19:00:03+00:00",
+    "summary": "\n            Your AI, extended from one chat box to all your documents\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "time": "2026-12-01T18:59:25+00:00",
+    "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+    "url": "https://huggingface.co/papers/2611.40556",
+    "time": "2026-12-01T00:00:00.000Z",
+    "summary": "Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. However, 3DGS approaches continue to struggle with per-scene parameter estimation and restricted visibility under large viewpoint variations. While video diffusion priors offer a promising alternative, the iterative denoising incurs substantial computational costs, and autoregressive generation can lead to accumulating appearance drift over long sequences. In this paper, we prese",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2611.40556"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Mighty Models, Terrible Teammates",
+    "url": "https://huggingface.co/papers/2612.01514",
+    "time": "2026-12-01T00:00:00.000Z",
+    "summary": "Today's leading AI models excel at solo problem-solving, yet collaborative work still breaks down over poor communication and under-informing, a friction human users increasingly feel and downstream models suffer from directly. Pairing seven frontier models across four collaborative engineering tasks with private constraints (702 live episodes, 4,042 pairwise teammate preferences and 2,560 mid-task dropout handoffs), we isolate under-informing (giving a partner less information than the exchange",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.01514"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "MySAM: Inverting Any Object Identity into the Prompt Space of SAM3",
+    "url": "https://huggingface.co/papers/2612.01964",
+    "time": "2026-12-01T00:00:00.000Z",
+    "summary": "We address personalized segmentation, where given a single reference image with a masked object, the goal is to segment all objects sharing its identity in a new image, and nothing when it is absent. SAM3, the most capable segmentation foundation model, does not support this task since language cannot always describe what sets an object apart from its look-alikes. We show that the prompt space of SAM3, though trained with semantic supervision, can encode object identity. We introduce MySAM, whic",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.01964"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+    "url": "https://huggingface.co/papers/2612.00750",
+    "time": "2026-12-01T00:00:00.000Z",
+    "summary": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on. With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam",
+    "heat": "8",
+    "github_url": "https://arxiv.org/abs/2612.00750"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
+    "url": "https://huggingface.co/papers/2612.01883",
+    "time": "2026-12-01T00:00:00.000Z",
+    "summary": "We study the novel problem of preventing identity leakage of any individual in Multimodal Large Language Models (MLLMs). To enable standardized evaluation in this new setting, we introduce TUTUS, a multimodal benchmark that assesses anonymization along three complementary desiderata: identity suppression, utility preservation, and robustness to malicious inputs. Using TUTUS, we conduct a systematic evaluation of both training-free and post-training alignment strategies for identity anonymization",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.01883"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+    "url": "https://huggingface.co/papers/2612.02432",
+    "time": "2026-12-01T00:00:00.000Z",
+    "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open post-training. Built on Qwen3.5 backbones over 122 datasets (51M curated query-target pairs), our two-stage recipe pairs contrastive learning w",
+    "heat": "3",
+    "github_url": "https://arxiv.org/abs/2612.02432"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+    "url": "https://huggingface.co/papers/2612.01881",
+    "time": "2026-12-01T00:00:00.000Z",
+    "summary": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network timeout, overwriting a concurrent security patch, or acting on a frozen account. To solve this problem, we introduce EnterpriseSim, an open-source, PostgreSQL-based gym of 83 tasks (30 single-incident, 53 with 2+ hazard",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.01881"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Stereo Geometry Transformer",
+    "url": "https://huggingface.co/papers/2612.01501",
+    "time": "2026-12-01T00:00:00.000Z",
+    "summary": "We present Stereo Geometry Transformer (SGT), a large transformer for full-resolution stereo matching with strong zero-shot generalization. Despite the success of transformers in 3D vision, effective model scaling for full-resolution stereo matching remains challenging. SGT retains simple geometric guidance and uses standard vision transformer architectures for disparity initialization and iterative refinement, maintaining dense features, recurrent states, and disparity predictions at full image",
+    "heat": "0",
+    "github_url": "https://arxiv.org/abs/2612.01501"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+    "url": "https://huggingface.co/papers/2612.00485",
+    "time": "2026-11-30T00:00:00.000Z",
+    "summary": "Repository-level instructions act as persistent configuration for coding agents, yet projects increasingly maintain parallel files for different tools. These files can appear reasonable in isolation while prescribing incompatible actions. We estimate how often such cross-tool conflicts occur and test whether lightweight screeners can distinguish them from legitimate tool-specific guidance. Two annotators independently reviewed every eligible file pair in a probability sample of 128 repositories,",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.00485"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
+    "url": "https://huggingface.co/papers/2612.00565",
+    "time": "2026-11-30T00:00:00.000Z",
+    "summary": "A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charge the customer twice. We introduce Policy-Constrained Causal Repair, a guardrail that evaluates multi-step recovery plans rather than isolated calls. It discards any plan that can violate policy on any branch, uses randomized logs to bound all candidate risks simultaneously so guarantees survive selection, and enforces the closest certified plan across subsequent turns. Across e",
+    "heat": "6",
+    "github_url": "https://arxiv.org/abs/2612.00565"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production",
+    "url": "https://huggingface.co/papers/2612.00084",
+    "time": "2026-11-30T00:00:00.000Z",
+    "summary": "Industrial short-drama production is turning to AI video generation for shorter shooting cycles, lower cost, and rapid creative iteration after script or market feedback. A release-ready episode, however, is not a collection of independent clips: existing workflows leave the production state -- who wears what, who stands where, and how the camera relates to them -- implicit in prompts, so acting drifts, adjacent shots fail to connect, and character, scene, and prop states cannot be controlled or",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.00084"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+    "url": "https://huggingface.co/papers/2611.39870",
+    "time": "2026-11-29T00:00:00.000Z",
+    "summary": "Recent advances in agentic models are expanding the role of language models from reasoning and responding to interacting with applications and acting on behalf of users. Bringing this transition to on-device intelligence requires developing reliable agentic capabilities within stringent memory and computational budgets. Existing work, however, either develops proprietary construction recipes for large-scale models or optimizes post-training in isolation, leaving the end-to-end training of small ",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2611.39870"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
+    "url": "https://huggingface.co/papers/2611.39630",
+    "time": "2026-11-29T00:00:00.000Z",
+    "summary": "Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time. Modern vision models are increasingly multi-modal and offer prompting potentially as a natural way to steer such biases. We investigate the opportunities and limits of this approach. We build a controlled behavioral test bed of seven cue conflicts across spatial, chromatic, spectral, and semantic features, in which each cue supports a different class. Across open-weight VLMs, biases ",
+    "heat": "10",
+    "github_url": "https://arxiv.org/abs/2611.39630"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX",
+    "url": "https://huggingface.co/papers/2611.38546",
+    "time": "2026-11-28T00:00:00.000Z",
+    "summary": "cosmicjellyfish is a Python package for Fisher-matrix and Monte Carlo forecasts of cosmological surveys. It is the current version of cosmicfishpie, the Python successor of the CosmicFish code, and has been used in about ten publications since the Euclid forecast-validation programme. It computes the observables of photometric galaxy clustering and weak lensing, spectroscopic galaxy clustering, 21cm intensity mapping and the cosmic microwave background, and returns the expected parameter constra",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2611.38546"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "ICAD: Search-based Algorithm for CAD Reconstruction",
+    "url": "https://huggingface.co/papers/2611.37246",
+    "time": "2026-11-27T00:00:00.000Z",
+    "summary": "We propose a search-based approach to CAD reverse engineering that recovers a CAD program from a triangle mesh. Our method outperform state-of-the-art accuracy being generally faster than existing approaches, and running on a standard desktop CPU. The pipeline is multi-stage: First, primitive detectors extract candidate extrusions and revolutions from the target mesh to seed an initial population; a genetic algorithm then searches the program space by mutating the discrete structure, while in ea",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2611.37246"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints",
+    "url": "https://huggingface.co/papers/2611.37400",
+    "time": "2026-11-27T00:00:00.000Z",
+    "summary": "Offline retrieval-augmented generation (RAG) on edge devices receives knowledge as signed packs of text and precomputed embedding vectors. Prior work showed that a signature does not bind the vectors to the text, that any verifier which accepts recomputed vectors within a cosine tolerance concedes a predictable share of queries, and that on a Raspberry Pi 5 the recomputation needed for exact checks costs a concurrently running language model 23-31% of its decoding speed on the CPU. Here we ask w",
+    "heat": "0",
+    "github_url": "https://arxiv.org/abs/2611.37400"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?",
+    "url": "https://huggingface.co/papers/2611.36109",
+    "time": "2026-11-26T00:00:00.000Z",
+    "summary": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language Models (MLLMs) are not trained to segment volumes, but they already know much of the anatomy and radiology a clinician describes in words. We present RadContour, a training-free pi",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2611.36109"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases",
+    "url": "https://huggingface.co/papers/2611.36705",
+    "time": "2026-11-26T00:00:00.000Z",
+    "summary": "LLM judges, Large Language Models that evaluate the outputs of other language models, suffer from evaluation biases, such as position and verbosity. Autoregressive LLMs, today's standard, read their input sequentially, whereas Diffusion Large Language Models (dLLMs) can read it with bidirectional attention. Hence, dLLMs are strong candidates as judges. In this work we present the first evaluation of dLLMs as judges on nine evaluation biases. Furthermore, we introduce paradigm bias, a judge's pre",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2611.36705"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
+    "url": "https://huggingface.co/papers/2611.36272",
+    "time": "2026-11-26T00:00:00.000Z",
+    "summary": "Diffusion transformers require repeated, computationally intensive denoising evaluations, motivating low-bit weight and activation quantization. Yet low-bit activation quantization can degrade generation quality. We identify a source of this degradation in classifier-free guidance (CFG): existing quantizers process conditional and unconditional branches independently, while CFG amplifies their difference. Quantization errors enter both branches before subtraction and are amplified by the guidanc",
+    "heat": "10",
+    "github_url": "https://arxiv.org/abs/2611.36272"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating",
+    "url": "https://huggingface.co/papers/2611.10746",
+    "time": "2026-11-24T00:00:00.000Z",
+    "summary": "Lane-level maps provide foundational structured road information for navigation, intelligent driving, and intelligent transportation systems. Understanding road-scene semantics from structural and contextual cues is essential for reliable lane-level map updating, yet remains challenging in production due to occlusions, ambiguous lane markings, temporary obstacles, and viewpoint changes, while downstream workflows require temporally consistent, physically valid, and auditable outputs rather than ",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2611.10746"
+  }
+]
