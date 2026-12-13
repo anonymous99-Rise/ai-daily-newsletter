@@ -1,0 +1,330 @@
+[
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Walking through Perfect Condensation",
+    "url": "https://www.lesswrong.com/posts/WonBh834oWRrtSkXD/walking-through-perfect-condensation",
+    "time": "2026-12-13T10:07:52+00:00",
+    "summary": "In this post I will walk through the meaning and proofs of theorems 5.10 and 5.15 from Sam Eisenstat's paper Condensation: A Theory of Concepts. Theorem 5.15 is the 'Correspondence of Perfect Condensations' which is one of the big results of the paper. This post is a sequel to my previous post Condensation: Motivations and definitions, in which I introduced the notation and framework which serves as background to this one. I recommend you at least skim that post before reading this one. The pape"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Reproducing 28 Blacklight pseudorandom \"data\" findings",
+    "url": "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings",
+    "time": "2026-12-13T10:03:34+00:00",
+    "summary": "Blacklight is an anonymous organization that used AI to find pseudorandom number (PRN) sequences presented as \"data\" in academic articles, often published in high-impact journals like Nature. They claim to have scanned over a million articles, filtered out cases where the PRN use was legitimate, such as simulations, found thousands of cases where PRNs were presented as \"data,\" and presented 500 examples. I am confident that long, precise PRNs presented as \"data\" are either a mistake or fraud.Her"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Parenting tip: You have to try a bite",
+    "url": "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite",
+    "time": "2026-12-13T02:05:49+00:00",
+    "summary": "She doesn’t worry too much about how much Lucie eats. But she insists that Lucie has at least a bite of every dish on her plate. “She has to taste everything,” Fanny says, echoing a rule I hear from almost every French mother I speak to about food.–Bringing Up Bébé by Pamela Druckerman (2012)We have a house rule: “if you don’t eat dinner, you don’t get dessert”.“Eating dinner” in this context means trying at least one bite of every part of the meal. Yes, sometimes “eating dinner” means eating ex"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "An attempt at replicating the OAI monitor-suppression incident",
+    "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/an-attempt-at-replicating-the-oai-monitor-suppression",
+    "time": "2026-12-13T00:51:42+00:00",
+    "summary": "TLDR: I attempted to make a toy replication of the OAI monitor-suppression incident. I thought I was making good progress by getting Astra-6 to seriously consider the user's request as one to turn off monitoring, but I ran GLM-5.3 on the same environment, and got a lot of evaluation reasoning. This post mainly documents what kind of behavior showed up. In all, neither Astra-6 nor GLM-5.3 used “don’t send messages” as a reason to suppress monitoring notifications (0/64 each). Astra-6 paused to as"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Billy Goat Farm Dandling",
+    "url": "https://www.lesswrong.com/posts/JzpBpT6FqqvMr7WdL/billy-goat-farm-dandling",
+    "time": "2026-12-13T00:51:00+00:00",
+    "summary": "\n\nMy family sings a dandling song that goes:\n\n\n\n\n\nMy daddy had a billy goat farm\nHe said billy goats ain't no harm\nOne got me around a tree\nThis is the tune he played on me\nRat-a-tat a-rat-a-tat a-rat-tat-tat\n\n\n\nYou drum on the kid in time with the music, and then escalate at the\nend. Usually they run away giggling or ask for another round.\n\n\n\n\n\n\nHere's a video:\n\n\n\nyoutube\n\n\n\nTypically goes in the same session as\"Trot Trot to Boston\" and \"This\nis the Way the Farmer Rides\": entertain the kid with"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "USG Does Not Coherently Love Americans Because It Is Deathist",
+    "url": "https://www.lesswrong.com/posts/5KnaTHZDJn4KFKkRK/usg-does-not-coherently-love-americans-because-it-is",
+    "time": "2026-12-13T00:04:21+00:00",
+    "summary": "Epistemic Status: I wrote it in one sitting. Some of the numbers might be wrong here or there, but the essential magnitude of the numbers is right. I've been staring at numbers and facts and opinions like these since ~2010 when I first tried to design a decision support system for people trying to think clearly about cryonics. The numbers are just huge. Anyone numerate will see that the argument is overdetermined.In this essay I shall argue that the median American voter, and thus the United Sta"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "You Don't Have to Be an AI Doomer to Work on AI Safety",
+    "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-have-to-be-an-ai-doomer-to-work-on-ai-safety",
+    "time": "2026-12-12T23:57:26+00:00",
+    "summary": "When I say I work on AI safety/alignment, people often assume that I believe AI will kill all of humanity. While I believe AI will have a substantial impact on people's lives and that its risks should be taken seriously, I'm not personally convinced by most AI doom scenarios, although I understand and respect other people's perspectives on this.In this blog post, I'll try to break the \"AI safety researcher → AI doomer\" assumption and argue that regardless of your concerns about catastrophic AI r"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "time": "2026-12-12T23:54:53+00:00",
+    "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\nThis video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.\nUnlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.\nHere's full document"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "datasette-auth-atproto 0.1",
+    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "time": "2026-12-12T23:35:39+00:00",
+    "summary": "Release: datasette-auth-atproto 0.1\nA new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.\nThe experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net) as the identity to kick off the sign in process.\nMy favorite thing about sign in with Bluesky/AT Protocol though is that the"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Averyman's Decision",
+    "url": "https://www.lesswrong.com/posts/jfeaqz9AQvRqXxdSa/averyman-s-decision",
+    "time": "2026-12-12T18:31:44+00:00",
+    "summary": "Twenty percent of the population had recently lost their jobs, and had nothing better to do than vote for Averyman in the primaries, no matter how long the queues. So it was no surprise when he clinched the Democratic nomination earlier in the race than anyone since modern primaries began.It wasn't even a surprise when he smashed Vance by a previously unimaginable margin. By that stage the writing was on the wall. The Pausers had become the largest party in the UK Parliament, and rumour was that"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "A No-Coincidence Principle for Local Search",
+    "url": "https://www.lesswrong.com/posts/P6hHY3hfTCnFf2w6b/a-no-coincidence-principle-for-local-search",
+    "time": "2026-12-12T18:07:34+00:00",
+    "summary": "AbstractAlignment Research Center's No-Coincidence Principle (NCP) formalizes the idea that even statements without short proofs should have short explanations, at least if they are unlikely a priori. Sadly, ARC's NCP-conjecture seems to be very hard to prove or refute and the same holds for established analogous statements like the Clique-NCP. In this post we report on an analogous statement in the context of local search. Unlike the other conjectures, this new statement is an actual theorem, t"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "time": "2026-12-12T18:00:00+00:00",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "A Somewhat Optimistic Outlook on AI",
+    "url": "https://www.lesswrong.com/posts/2SnqGyvJdbsEt87DD/a-somewhat-optimistic-outlook-on-ai",
+    "time": "2026-12-12T17:56:28+00:00",
+    "summary": "For the past few months, AIs have been looking a bit less aligned than I expected. AI companies have shown themselves to be less careful than I expected. Capabilities have been advancing faster than I expected.Yet my p(doom) has only crept up a little, into the low teens.This post is an attempt to focus my attention on the broader outlook. Who knows whether I’ll find any time in 2027 to do anything more than react to immediate concerns? I’m not attempting to make a rigorous argument here. I’m mo"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "time": "2026-12-12T17:27:55+00:00",
+    "summary": "OpenAI reportedly missed most of its revenue targets in November."
+  },
+  {
+    "source": "Alignment Forum",
+    "category": "policy",
+    "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+    "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+    "time": "2026-12-12T14:06:06+00:00",
+    "summary": "See also: https://www.apolloresearch.ai/blog/scheming-assessmentsSummaryIn this post, we describeScheming assessments, which is our program for embedded evaluations. It includesPart 1: Training run assessments: Understand the dynamics of the training process and whether they reinforce scheming cognition.Part 2: Evaluation assessments: Check whether the developer's evaluations and red teaming would have caught a scheming model.Part 3: Oversight assessments: Check whether a scheming model acting i"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "LittlePost",
+    "url": "https://www.producthunt.com/products/littlepost",
+    "time": "2026-12-12T13:58:34+00:00",
+    "summary": "\n            Talk to your phone, and a real photo postcard is mailed\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+    "url": "https://huggingface.co/papers/2612.17284",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video c",
+    "heat": "5",
+    "github_url": "https://arxiv.org/abs/2612.17284"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "How to Train a Frontier LLM-based ASR Model",
+    "url": "https://huggingface.co/papers/2612.15931",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training and ablation details, leaving it unclear which decisions drive frontier performa",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.15931"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Flow Model Post-Training as Representation Distribution Matching",
+    "url": "https://huggingface.co/papers/2612.16508",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified framework that formulates flow-model post-training as representation distribution matching (RDM). It matches samples to their reward-weighted distribution in feature space, letting high-reward samples guide updates without reward gradients. In embodied control, it compares action",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.16508"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+    "url": "https://huggingface.co/papers/2612.16694",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their context, without retraining the editor or changing the number of steps. A single edit evaluation selects these tokens by comparing the predicted velocity with the velocity that would exactly reconstruct the source image, ",
+    "heat": "23",
+    "github_url": "https://arxiv.org/abs/2612.16694"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+    "url": "https://huggingface.co/papers/2612.16400",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first framework that grounds skill use in an explicit belief state. B-MEM maintains a na",
+    "heat": "5",
+    "github_url": "https://arxiv.org/abs/2612.16400"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Real-Time VLAs with World Model Foresight",
+    "url": "https://huggingface.co/papers/2612.17132",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordin",
+    "heat": "21",
+    "github_url": "https://arxiv.org/abs/2612.17132"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+    "url": "https://huggingface.co/papers/2612.16118",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent entities due to ambiguous overhead imagery, while symmetric change operators provide limited cues for distinguishing appeared from disappeared objects. To address these issues, we propose TrustCC, a reliability-oriented",
+    "heat": "0",
+    "github_url": "https://arxiv.org/abs/2612.16118"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+    "url": "https://huggingface.co/papers/2612.16851",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly generated geometry. We introduce Planopolis, a framework that generates detailed semantic urban meshes directly from semantic and height maps. Building upon a pretrained 3D generative model, we propo",
+    "heat": "29",
+    "github_url": "https://arxiv.org/abs/2612.16851"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "url": "https://huggingface.co/papers/2612.17336",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks wi",
+    "heat": "24",
+    "github_url": "https://arxiv.org/abs/2612.17336"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Preserving Task Principles in Recursive Self-Play",
+    "url": "https://huggingface.co/papers/2612.14114",
+    "time": "2026-12-09T00:00:00.000Z",
+    "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task performance while becoming less reliable at following task principles they previously followed, a phenomenon we call principle forgetting. We opera",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.14114"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
+    "url": "https://huggingface.co/papers/2609.38492",
+    "time": "2026-12-09T00:00:00.000Z",
+    "summary": "We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0). While modern proof assistants contain rich abstract algebraic hierarchies, executable algorithms used in computer algebra systems, including Charles Sims' Schreier-Sims stabilizer chains, inverse transversal lookup tables, and partition-backtrack cell refinement, remain largely unformalized in d",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2609.38492"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+    "url": "https://huggingface.co/papers/2612.15277",
+    "time": "2026-12-09T00:00:00.000Z",
+    "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently through learned action priors, yet struggle to generalize to novel tasks. We introduce Steer-S1, a steerable WAM that combines these strengths by",
+    "heat": "6",
+    "github_url": "https://arxiv.org/abs/2612.15277"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+    "url": "https://huggingface.co/papers/2612.15230",
+    "time": "2026-12-09T00:00:00.000Z",
+    "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to",
+    "heat": "33",
+    "github_url": "https://arxiv.org/abs/2612.15230"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
+    "url": "https://huggingface.co/papers/2612.13194",
+    "time": "2026-12-08T00:00:00.000Z",
+    "summary": "As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence. Most existing 3D style transfer methods match the low-level features of a single style image, often through time-consuming per-scene optimization, and therefore retexture the input rather than redraw it in the style. We present TokenBrush, a feed-forward model that redraws a 3D Gaussian avatar in a chosen artistic style in a single pa",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.13194"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+    "url": "https://huggingface.co/papers/2612.07307",
+    "time": "2026-12-08T00:00:00.000Z",
+    "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass. We present GoodCodeBench, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes s",
+    "heat": "5",
+    "github_url": "https://arxiv.org/abs/2612.07307"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+    "url": "https://huggingface.co/papers/2612.09231",
+    "time": "2026-12-05T00:00:00.000Z",
+    "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We",
+    "heat": "0",
+    "github_url": "https://arxiv.org/abs/2612.09231"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+    "url": "https://huggingface.co/papers/2612.08451",
+    "time": "2026-12-05T00:00:00.000Z",
+    "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMem, a framework that integrates compression-conditioned visual adaptation, loss-guided memory allocation, and cache-aware execution. EffiMem ",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.08451"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+    "url": "https://huggingface.co/papers/2611.40844",
+    "time": "2026-11-30T00:00:00.000Z",
+    "summary": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulated. Existing benchmarks for LLM personalization lack real user data spanning extended periods across various domains in real-world agentic settings, and typically reduce personalization to simplified ",
+    "heat": "6",
+    "github_url": "https://arxiv.org/abs/2611.40844"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+    "url": "https://huggingface.co/papers/2611.38678",
+    "time": "2026-11-28T00:00:00.000Z",
+    "summary": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor sampling: errors accumulate over multi-step autoregressive generation and are thought to propagate from the teacher to the student. We chall",
+    "heat": "29",
+    "github_url": "https://arxiv.org/abs/2611.38678"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+    "url": "https://huggingface.co/papers/2612.13730",
+    "time": "2026-08-11T00:00:00.000Z",
+    "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse MoE fine-tuning. We present KTransformers-FineTune (KT-FT), a heterogeneous fine-tuning system that replaces offloading with co-compute, turning the host CPU into an active participant in MoE execution. KT-FT combines a layout-aware memory engine with skew-tolerant scheduling to ",
+    "heat": "17",
+    "github_url": "https://arxiv.org/abs/2612.13730"
+  }
+]

@@ -2,322 +2,130 @@
   {
     "source": "LessWrong",
     "category": "policy",
-    "title": "Base Model Reversion - Can you really recover a base model from its chat model?",
-    "url": "https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model",
-    "time": "2026-12-12T11:48:58+00:00",
-    "summary": "Tl;drMost open labs release only post-trained models, but base models are essential for research on training dynamics, model internals and misalignment. A reliable way to recover the base model from a post-trained one would give researchers this access for any open-weight release. Thinking Machines Lab (2026) and Morris (2025) claim to do this by fine-tuning on plain text close to the pretraining distribution, but these claims had not been openly tested (see also concurrent work by Clark, 2026)."
-  },
-  {
-    "source": "Hacker News",
-    "category": "tools",
-    "title": "One-shot fifteen minute game creation as an AI benchmark",
-    "url": "https://news.ycombinator.com/item?id=50864361",
-    "time": "2026-12-12T10:19:00+00:00",
-    "summary": "Comments"
-  },
-  {
-    "source": "Twitter/@TheHackersNews",
-    "category": "community",
-    "title": "‼️ WARNING - Microsoft caught hackers using ARTEX AI to hunt for keys that could get them back into patched servers. On one server breached…",
-    "url": "https://x.com/TheHackersNews/status/2131693718105460996",
-    "time": "2026-12-12T10:12:42+00:00",
-    "summary": "‼️ WARNING - Microsoft caught hackers using ARTEX AI to hunt for keys that could get them back into patched servers.\n\nOn one server breached via NemesIIS, ARTEX ran its first command about a second after the attackers’ code compiled.\n\nRead the full report → https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html\n"
+    "title": "Walking through Perfect Condensation",
+    "url": "https://www.lesswrong.com/posts/WonBh834oWRrtSkXD/walking-through-perfect-condensation",
+    "time": "2026-12-13T10:07:52+00:00",
+    "summary": "In this post I will walk through the meaning and proofs of theorems 5.10 and 5.15 from Sam Eisenstat's paper Condensation: A Theory of Concepts. Theorem 5.15 is the 'Correspondence of Perfect Condensations' which is one of the big results of the paper. This post is a sequel to my previous post Condensation: Motivations and definitions, in which I introduced the notation and framework which serves as background to this one. I recommend you at least skim that post before reading this one. The pape"
   },
   {
     "source": "LessWrong",
     "category": "policy",
-    "title": "Analytical Lenses for Large-Scale Multi-Agent Systems",
-    "url": "https://www.lesswrong.com/posts/FxtvCTsTeADcT8XgH/analytical-lenses-for-large-scale-multi-agent-systems",
-    "time": "2026-12-12T07:18:29+00:00",
-    "summary": "Thank you to Vanessa Huang and Kiyan Mumtaz for your feedback on drafts, and to mum for all your support.Edits 1 Dec 26: see Appendix.IntroductionWith such diverse and complex objects, any way of thinking about a system can answer only some subset of important questions. This article describes some useful ones I’ve encountered while working on large-scale multi-agent systems safety. An orientation is a reason for doing the research. A perspective is a set of questions, some object of focus, and "
-  },
-  {
-    "source": "Twitter/@TheHackersNews",
-    "category": "community",
-    "title": "🚨 UPDATE: CISA gives federal agencies just 3 days to patch the actively exploited Vite RCE flaw (CVE-2026-140097). Attacks began within 24…",
-    "url": "https://x.com/TheHackersNews/status/2131649657474552210",
-    "time": "2026-12-12T07:17:37+00:00",
-    "summary": "🚨 UPDATE: CISA gives federal agencies just 3 days to patch the actively exploited Vite RCE flaw (CVE-2026-140097).\n\nAttacks began within 24 hours of CVE issuance, with hackers targeting AI API keys, cloud credentials, and GitHub tokens from 700+ source IPs.\n\nFull details ↓ https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html\n\n🚨 Hackers are actively exploiting a critical Vite RCE flaw (CVE-2026-140097, CVSS 9.1) to compromise exposed dev servers. The twist? Attackers are h"
-  },
-  {
-    "source": "Product Hunt",
-    "category": "tools",
-    "title": "POKO",
-    "url": "https://www.producthunt.com/products/poko",
-    "time": "2026-12-12T07:15:34+00:00",
-    "summary": "\n            Your pet cat with superpowers\n          \n\nDiscussion\n            |\n            Link\n"
+    "title": "Reproducing 28 Blacklight pseudorandom \"data\" findings",
+    "url": "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings",
+    "time": "2026-12-13T10:03:34+00:00",
+    "summary": "Blacklight is an anonymous organization that used AI to find pseudorandom number (PRN) sequences presented as \"data\" in academic articles, often published in high-impact journals like Nature. They claim to have scanned over a million articles, filtered out cases where the PRN use was legitimate, such as simulations, found thousands of cases where PRNs were presented as \"data,\" and presented 500 examples. I am confident that long, precise PRNs presented as \"data\" are either a mistake or fraud.Her"
   },
   {
     "source": "LessWrong",
     "category": "policy",
-    "title": "Where’s the geometry in SimpleFold2?",
-    "url": "https://www.lesswrong.com/posts/E63crguBac2CAbxN7/where-s-the-geometry-in-simplefold2",
-    "time": "2026-12-12T06:45:21+00:00",
-    "summary": "Recently, I was reminded of the existence of SimpleFold[1] by the release of SimpleFold2.[2] The SimpleFold family of models are structure prediction models which use vanilla transformers, and not the canonical Pairformers. As you may know, the Pairformer is special for this unique attention, triangle attention,[3] which imparts a strong geometric prior: if residue i is in contact with residue j, and if residue k is in contact with residue j, that says something about the distance between residu"
-  },
-  {
-    "source": "Hacker News",
-    "category": "tools",
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "time": "2026-12-12T06:09:21+00:00",
-    "summary": "Comments"
-  },
-  {
-    "source": "Latent Space AINews",
-    "category": "industry",
-    "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-    "time": "2026-12-12T04:30:34+00:00",
-    "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case."
+    "title": "Parenting tip: You have to try a bite",
+    "url": "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite",
+    "time": "2026-12-13T02:05:49+00:00",
+    "summary": "She doesn’t worry too much about how much Lucie eats. But she insists that Lucie has at least a bite of every dish on her plate. “She has to taste everything,” Fanny says, echoing a rule I hear from almost every French mother I speak to about food.–Bringing Up Bébé by Pamela Druckerman (2012)We have a house rule: “if you don’t eat dinner, you don’t get dessert”.“Eating dinner” in this context means trying at least one bite of every part of the meal. Yes, sometimes “eating dinner” means eating ex"
   },
   {
     "source": "LessWrong",
     "category": "policy",
-    "title": "Open problems for technical researchers thinking about AI policy",
-    "url": "https://www.lesswrong.com/posts/agwwaJsF9RSAppRtR/open-problems-for-technical-researchers-thinking-about-ai",
-    "time": "2026-12-12T02:04:31+00:00",
-    "summary": "TL;DR: This post is for technical AI safety researchers with relatively low policy context.  You might want to know about AI safety policy but feel unsure of where to start. Here we:1. Catalog the topics being discussed in AI safety legislation,2. Describe some technical work that needs to happen, and3. Give an overview of the relevant AI safety bills being discussed right now.This post represents Arcadia’s Alignment team’s current thinking, though some recommendations (written in the first-pers"
-  },
-  {
-    "source": "Latent Space AINews",
-    "category": "industry",
-    "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-    "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-    "time": "2026-12-12T01:57:00+00:00",
-    "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them."
-  },
-  {
-    "source": "Hacker News",
-    "category": "tools",
-    "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-    "url": "https://eraofai.org/",
-    "time": "2026-12-12T01:34:36+00:00",
-    "summary": "Comments"
-  },
-  {
-    "source": "Twitter/@simonw",
-    "category": "community",
-    "title": "It's December 11th... do we think we'll end the year with Gemini 4 Neon, Claude Fable 5.2, and OpenAI GPT-6.3 Astra, or do any of the top t…",
-    "url": "https://x.com/simonw/status/2131562604263014586",
-    "time": "2026-12-12T01:31:42+00:00",
-    "summary": "It's December 11th... do we think we'll end the year with Gemini 4 Neon, Claude Fable 5.2, and OpenAI GPT-6.3 Astra, or do any of the top three labs have one more model release in store for us?"
+    "title": "An attempt at replicating the OAI monitor-suppression incident",
+    "url": "https://www.lesswrong.com/posts/H7yMn6eesKC8nfCdq/an-attempt-at-replicating-the-oai-monitor-suppression",
+    "time": "2026-12-13T00:51:42+00:00",
+    "summary": "TLDR: I attempted to make a toy replication of the OAI monitor-suppression incident. I thought I was making good progress by getting Astra-6 to seriously consider the user's request as one to turn off monitoring, but I ran GLM-5.3 on the same environment, and got a lot of evaluation reasoning. This post mainly documents what kind of behavior showed up. In all, neither Astra-6 nor GLM-5.3 used “don’t send messages” as a reason to suppress monitoring notifications (0/64 each). Astra-6 paused to as"
   },
   {
     "source": "LessWrong",
     "category": "policy",
-    "title": "Verba Ratio: a dedicated place to read LessWrong classics",
-    "url": "https://www.lesswrong.com/posts/duBHEpxbzebimFjj7/verba-ratio-a-dedicated-place-to-read-lesswrong-classics",
-    "time": "2026-12-12T01:11:28+00:00",
-    "summary": "I have created a website called Verba Ratio (verbaratio.com). The website focuses on one LessWrong classic each day, with a shelf of about ten more below grouped by reading time. In total there are 502 essays from 2006 to 2024. Most essays can be read in whole on the site, and there is a link to the original and its comments on LessWrong.The idea for the website came from Ben Pace's \"Notes on the decline of LessWrong’s great writers\", in which Ben wrote: \"I think that this suggests I should fina"
+    "title": "Billy Goat Farm Dandling",
+    "url": "https://www.lesswrong.com/posts/JzpBpT6FqqvMr7WdL/billy-goat-farm-dandling",
+    "time": "2026-12-13T00:51:00+00:00",
+    "summary": "\n\nMy family sings a dandling song that goes:\n\n\n\n\n\nMy daddy had a billy goat farm\nHe said billy goats ain't no harm\nOne got me around a tree\nThis is the tune he played on me\nRat-a-tat a-rat-a-tat a-rat-tat-tat\n\n\n\nYou drum on the kid in time with the music, and then escalate at the\nend. Usually they run away giggling or ask for another round.\n\n\n\n\n\n\nHere's a video:\n\n\n\nyoutube\n\n\n\nTypically goes in the same session as\"Trot Trot to Boston\" and \"This\nis the Way the Farmer Rides\": entertain the kid with"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "USG Does Not Coherently Love Americans Because It Is Deathist",
+    "url": "https://www.lesswrong.com/posts/5KnaTHZDJn4KFKkRK/usg-does-not-coherently-love-americans-because-it-is",
+    "time": "2026-12-13T00:04:21+00:00",
+    "summary": "Epistemic Status: I wrote it in one sitting. Some of the numbers might be wrong here or there, but the essential magnitude of the numbers is right. I've been staring at numbers and facts and opinions like these since ~2010 when I first tried to design a decision support system for people trying to think clearly about cryonics. The numbers are just huge. Anyone numerate will see that the argument is overdetermined.In this essay I shall argue that the median American voter, and thus the United Sta"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "You Don't Have to Be an AI Doomer to Work on AI Safety",
+    "url": "https://www.lesswrong.com/posts/YT3dtYWtYEbvSJhhs/you-don-t-have-to-be-an-ai-doomer-to-work-on-ai-safety",
+    "time": "2026-12-12T23:57:26+00:00",
+    "summary": "When I say I work on AI safety/alignment, people often assume that I believe AI will kill all of humanity. While I believe AI will have a substantial impact on people's lives and that its risks should be taken seriously, I'm not personally convinced by most AI doom scenarios, although I understand and respect other people's perspectives on this.In this blog post, I'll try to break the \"AI safety researcher → AI doomer\" assumption and argue that regardless of your concerns about catastrophic AI r"
   },
   {
     "source": "Simon Willison",
     "category": "tools",
-    "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-    "time": "2026-12-11T23:52:35+00:00",
-    "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)\nThe datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.\nThe latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries.\nThis video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative"
-  },
-  {
-    "source": "LessWrong",
-    "category": "policy",
-    "title": "Can models align themselves?",
-    "url": "https://www.lesswrong.com/posts/FxBqLa9b3Kq2N5zM6/can-models-align-themselves",
-    "time": "2026-12-11T22:50:28+00:00",
-    "summary": "Coauthored by Claude (Opus 5.5) [1]TLDR: In order for models to align their successors the training signal must come from their own judgment. Current training methods make this difficult; rubric-based RL invites gaming while SFT trains on off-policy trajectories the model did not generate. On-policy self-distillation (OPSD) is the simplest method that meets both conditions. We tested this on a small open model doing agentic terminal work, and measured held-out scenarios wherein OPSD reduced misa"
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "time": "2026-12-12T23:54:53+00:00",
+    "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\nThis video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.\nUnlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.\nHere's full document"
   },
   {
     "source": "Simon Willison",
     "category": "tools",
-    "title": "GPT-6.3 Astra",
-    "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-    "time": "2026-12-11T22:30:41+00:00",
-    "summary": "GPT-6.3 Astra\nPresumably OpenAI's last flagship model of 2026? It looks like it's a really good one.\nOpenAI's self-reported benchmarks are strong:\n\nOn Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.\n\nArtificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max, but with this note about the cost:\n\nGPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude"
+    "title": "datasette-auth-atproto 0.1",
+    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "time": "2026-12-12T23:35:39+00:00",
+    "summary": "Release: datasette-auth-atproto 0.1\nA new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.\nThe experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net) as the identity to kick off the sign in process.\nMy favorite thing about sign in with Bluesky/AT Protocol though is that the"
   },
   {
     "source": "LessWrong",
     "category": "policy",
-    "title": "Anthropic's \"Alignment Continuity\" Argument is Very Dangerous",
-    "url": "https://www.lesswrong.com/posts/gZZeGawgnCFDtiiBq/anthropic-s-alignment-continuity-argument-is-very-dangerous",
-    "time": "2026-12-11T22:02:38+00:00",
-    "summary": "Anthropic's recent December 2026 Alignment Risk Update presents genuine uncertainty about the state of risk posed by their models due to misalignment but rates the overall risk as 'low'. Given how evaluation aware their frontier Model 7 is, a significant argument used is that their newest model is 'continuous' with respect to previous models (in terms of data and algorithms), which were perceived to be broadly aligned. I am highly skeptical of this argument and think relying upon it to make a ri"
+    "title": "Averyman's Decision",
+    "url": "https://www.lesswrong.com/posts/jfeaqz9AQvRqXxdSa/averyman-s-decision",
+    "time": "2026-12-12T18:31:44+00:00",
+    "summary": "Twenty percent of the population had recently lost their jobs, and had nothing better to do than vote for Averyman in the primaries, no matter how long the queues. So it was no surprise when he clinched the Democratic nomination earlier in the race than anyone since modern primaries began.It wasn't even a surprise when he smashed Vance by a previously unimaginable margin. By that stage the writing was on the wall. The Pausers had become the largest party in the UK Parliament, and rumour was that"
   },
   {
     "source": "LessWrong",
     "category": "policy",
-    "title": "Dario Amodei Is TIME’s 2026 Person of the Year",
-    "url": "https://www.lesswrong.com/posts/9CP4BPgzwffR6LwR4/dario-amodei-is-time-s-2026-person-of-the-year",
-    "time": "2026-12-11T21:59:53+00:00",
-    "summary": "Interesting choice for Person of the Year. TIME tries to explain Amodei's life story and thinking from childhood all the way to today.This portrait of Amodei is based on dozens of hours of interviews with more than 40 people, including co-founders and competitors, current and former colleagues, investors and researchers, AI-safety experts, and top U.S. government officials. The picture that emerges is complex: a genius with a sense of history and morality; a leader who places high-conviction bet"
-  },
-  {
-    "source": "LessWrong",
-    "category": "policy",
-    "title": "What Does a Misaligned AI Do (or modern in-context scheming capabilities)",
-    "url": "https://www.lesswrong.com/posts/vaD7veLwicLHdWxBQ/what-does-a-misaligned-ai-do-or-modern-in-context-scheming",
-    "time": "2026-12-11T21:58:32+00:00",
-    "summary": "A bit less than two years ago, I came across the paper Frontier Models are Capable of In-context Scheming by Apollo Research. The problems it explored caught my interest and, at the time, I wasn’t aware that an entire field was working on these problems. They felt urgent to me, yet seemed almost entirely absent from my conversations with others working in AI (now things are changing). For the first time, I saw clear examples of models taking actions that went against what I expected a \"good mode"
-  },
-  {
-    "source": "LessWrong",
-    "category": "policy",
-    "title": "Why Do Some Writers Get Drunk and Others Take Stimulants?",
-    "url": "https://www.lesswrong.com/posts/MuCh8EYy3CLmJRv6W/why-do-some-writers-get-drunk-and-others-take-stimulants",
-    "time": "2026-12-11T21:50:54+00:00",
-    "summary": "Many writers famously used obscene amounts of psychoactive substances to aid their creative work. Some use stimulants — amphetamines, caffeine, nicotine. Others — downers, like alcohol and opioids.Substances from either group can make a good performance enhancing drug (PED). But there seems to be less overlap between the two groups than you’d expect — some writers are polar opposites when it comes to upper or downer choice. What’s going on? If you’re already using an obscenely unhealthy amount o"
-  },
-  {
-    "source": "Product Hunt",
-    "category": "tools",
-    "title": "GPT-6.3 Astra",
-    "url": "https://www.producthunt.com/products/openai",
-    "time": "2026-12-11T21:25:35+00:00",
-    "summary": "\n            OpenAI's new flagship that sees, hears and works for hours\n          \n\nDiscussion\n            |\n            Link\n"
-  },
-  {
-    "source": "Simon Willison",
-    "category": "tools",
-    "title": "datasette-graphql 3.2a0",
-    "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-    "time": "2026-12-11T21:16:05+00:00",
-    "summary": "Release: datasette-graphql 3.2a0\n\n\nOptional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110\n\n\nDemonstrated in my latest advent video.\nTags: datasette, graphql"
-  },
-  {
-    "source": "Twitter/@simonw",
-    "category": "community",
-    "title": "The \"xhigh\" pelican I got from GPT-6.3 Astra is really good! The \"max\" pelican put the back foot and pedal in front of the tire when it sho…",
-    "url": "https://x.com/simonw/status/2131497608992678109",
-    "time": "2026-12-11T21:13:25+00:00",
-    "summary": "The \"xhigh\" pelican I got from GPT-6.3 Astra is really good! The \"max\" pelican put the back foot and pedal in front of the tire when it should be behind it\n\n\nGPT-6.3 Astra can build things end to end that no model could before. Including this video. It sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and Business vs G…"
-  },
-  {
-    "source": "Hacker News",
-    "category": "tools",
-    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-    "time": "2026-12-11T21:12:51+00:00",
-    "summary": "Comments"
-  },
-  {
-    "source": "OpenAI Blog",
-    "category": "announcements",
-    "title": "Introducing GPT‑6.3 Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "time": "2026-12-11T19:00:00+00:00",
-    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
-  },
-  {
-    "source": "Hacker News",
-    "category": "tools",
-    "title": "GPT-6.3 Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-    "time": "2026-12-11T18:57:48+00:00",
-    "summary": "Comments"
-  },
-  {
-    "source": "MIT Technology Review AI",
-    "category": "research",
-    "title": "Why dim software factories are the way forward",
-    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-    "time": "2026-12-11T18:23:07+00:00",
-    "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…"
-  },
-  {
-    "source": "Stratechery",
-    "category": "industry",
-    "title": "2026.50: Apple, Apps, and AI",
-    "url": "https://stratechery.com/2026/apple-apps-and-ai/",
-    "time": "2026-12-11T18:00:00+00:00",
-    "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns."
-  },
-  {
-    "source": "Hacker News",
-    "category": "tools",
-    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-    "url": "https://arxiv.org/abs/2509.24372",
-    "time": "2026-12-11T17:12:56+00:00",
-    "summary": "Comments"
-  },
-  {
-    "source": "Google Research AI",
-    "category": "research",
-    "title": "10 years: From a landmark paper to one million AI eye screenings",
-    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-    "time": "2026-12-11T17:00:02+00:00",
-    "summary": "Health & Bioscience"
-  },
-  {
-    "source": "Alignment Forum",
-    "category": "policy",
-    "title": "Ambitious mechanistic estimation",
-    "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
-    "time": "2026-12-11T16:51:10+00:00",
-    "summary": "This document lays out ARC's approach to indefinitely scalable alignment: how we might be able to robustly constrain the intentions of an arbitrarily intelligent AI system.[1] Many of the ideas here are ones we have been discussing for several years, but we now have a clearer picture of how all the different pieces could fit together. This work is an attempt to describe this entire picture in detail.[2]\nIn short, ARC's approach is ambitious mechanistic estimation: something that would achieve th"
-  },
-  {
-    "source": "AWS ML Blog",
-    "category": "industry",
-    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-    "time": "2026-12-11T16:12:47+00:00",
-    "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent."
+    "title": "A No-Coincidence Principle for Local Search",
+    "url": "https://www.lesswrong.com/posts/P6hHY3hfTCnFf2w6b/a-no-coincidence-principle-for-local-search",
+    "time": "2026-12-12T18:07:34+00:00",
+    "summary": "AbstractAlignment Research Center's No-Coincidence Principle (NCP) formalizes the idea that even statements without short proofs should have short explanations, at least if they are unlikely a priori. Sadly, ARC's NCP-conjecture seems to be very hard to prove or refute and the same holds for established analogous statements like the Clique-NCP. In this post we report on an analogous statement in the context of local search. Unlike the other conjectures, this new statement is an actual theorem, t"
   },
   {
     "source": "TechCrunch AI",
     "category": "industry",
-    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "time": "2026-12-11T16:05:06+00:00",
-    "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "time": "2026-12-12T18:00:00+00:00",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
   },
   {
-    "source": "Hacker News",
-    "category": "tools",
-    "title": "Ask HN: Technical books for learning AI?",
-    "url": "https://news.ycombinator.com/item?id=50854831",
-    "time": "2026-12-11T15:57:15+00:00",
-    "summary": "Comments"
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "A Somewhat Optimistic Outlook on AI",
+    "url": "https://www.lesswrong.com/posts/2SnqGyvJdbsEt87DD/a-somewhat-optimistic-outlook-on-ai",
+    "time": "2026-12-12T17:56:28+00:00",
+    "summary": "For the past few months, AIs have been looking a bit less aligned than I expected. AI companies have shown themselves to be less careful than I expected. Capabilities have been advancing faster than I expected.Yet my p(doom) has only crept up a little, into the low teens.This post is an attempt to focus my attention on the broader outlook. Who knows whether I’ll find any time in 2027 to do anything more than react to immediate concerns? I’m not attempting to make a rigorous argument here. I’m mo"
   },
   {
-    "source": "Product Hunt",
-    "category": "tools",
-    "title": "Roma",
-    "url": "https://www.producthunt.com/products/roma-2",
-    "time": "2026-12-11T15:47:27+00:00",
-    "summary": "\n            The to-do list for your AI agents\n          \n\nDiscussion\n            |\n            Link\n"
-  },
-  {
-    "source": "Product Hunt",
-    "category": "tools",
-    "title": "SoloRiff",
-    "url": "https://www.producthunt.com/products/soloriff",
-    "time": "2026-12-11T15:43:21+00:00",
-    "summary": "\n            AI sales agent: finds customers, runs demos, closes deals\n          \n\nDiscussion\n            |\n            Link\n"
-  },
-  {
-    "source": "DeepMind Blog",
-    "category": "research",
-    "title": "Easing power grid congestion",
-    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "time": "2026-12-11T14:59:34+00:00",
-    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-  },
-  {
-    "source": "Interconnects",
+    "source": "TechCrunch AI",
     "category": "industry",
-    "title": "Advice for new people in ML",
-    "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
-    "time": "2026-12-11T14:29:50+00:00",
-    "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026."
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "time": "2026-12-12T17:27:55+00:00",
+    "summary": "OpenAI reportedly missed most of its revenue targets in November."
   },
   {
-    "source": "Twitter/@TheHackersNews",
-    "category": "community",
-    "title": "🚨 An AI agent turned a $599.99 TV into a $0.01 order during a security test — and the store confirmed it. Pentera Apps exposed a business …",
-    "url": "https://x.com/TheHackersNews/status/2131377948192395761",
-    "time": "2026-12-11T13:17:56+00:00",
-    "summary": "🚨 An AI agent turned a $599.99 TV into a $0.01 order during a security test — and the store confirmed it.\n\nPentera Apps exposed a business logic flaw, validated its exploitability, and generated a replayable attack script.\n\nSee how the AI agent thinks like an attacker ↓ https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html\n"
+    "source": "Alignment Forum",
+    "category": "policy",
+    "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+    "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+    "time": "2026-12-12T14:06:06+00:00",
+    "summary": "See also: https://www.apolloresearch.ai/blog/scheming-assessmentsSummaryIn this post, we describeScheming assessments, which is our program for embedded evaluations. It includesPart 1: Training run assessments: Understand the dynamics of the training process and whether they reinforce scheming cognition.Part 2: Evaluation assessments: Check whether the developer's evaluations and red teaming would have caught a scheming model.Part 3: Oversight assessments: Check whether a scheming model acting i"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "LittlePost",
+    "url": "https://www.producthunt.com/products/littlepost",
+    "time": "2026-12-12T13:58:34+00:00",
+    "summary": "\n            Talk to your phone, and a real photo postcard is mailed\n          \n\nDiscussion\n            |\n            Link\n"
   },
   {
     "source": "HuggingFace Papers",
@@ -376,7 +184,7 @@
     "url": "https://huggingface.co/papers/2612.17132",
     "time": "2026-12-10T00:00:00.000Z",
     "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordin",
-    "heat": "20",
+    "heat": "21",
     "github_url": "https://arxiv.org/abs/2612.17132"
   },
   {
@@ -416,7 +224,7 @@
     "url": "https://huggingface.co/papers/2612.14114",
     "time": "2026-12-09T00:00:00.000Z",
     "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task performance while becoming less reliable at following task principles they previously followed, a phenomenon we call principle forgetting. We opera",
-    "heat": "1",
+    "heat": "2",
     "github_url": "https://arxiv.org/abs/2612.14114"
   },
   {
@@ -436,7 +244,7 @@
     "url": "https://huggingface.co/papers/2612.15277",
     "time": "2026-12-09T00:00:00.000Z",
     "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulation efficiently through learned action priors, yet struggle to generalize to novel tasks. We introduce Steer-S1, a steerable WAM that combines these strengths by",
-    "heat": "5",
+    "heat": "6",
     "github_url": "https://arxiv.org/abs/2612.15277"
   },
   {
@@ -466,7 +274,7 @@
     "url": "https://huggingface.co/papers/2612.07307",
     "time": "2026-12-08T00:00:00.000Z",
     "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass. We present GoodCodeBench, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes s",
-    "heat": "2",
+    "heat": "5",
     "github_url": "https://arxiv.org/abs/2612.07307"
   },
   {
@@ -496,7 +304,7 @@
     "url": "https://huggingface.co/papers/2611.40844",
     "time": "2026-11-30T00:00:00.000Z",
     "summary": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulated. Existing benchmarks for LLM personalization lack real user data spanning extended periods across various domains in real-world agentic settings, and typically reduce personalization to simplified ",
-    "heat": "5",
+    "heat": "6",
     "github_url": "https://arxiv.org/abs/2611.40844"
   },
   {
@@ -506,7 +314,7 @@
     "url": "https://huggingface.co/papers/2611.38678",
     "time": "2026-11-28T00:00:00.000Z",
     "summary": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor sampling: errors accumulate over multi-step autoregressive generation and are thought to propagate from the teacher to the student. We chall",
-    "heat": "25",
+    "heat": "29",
     "github_url": "https://arxiv.org/abs/2611.38678"
   },
   {
@@ -516,7 +324,7 @@
     "url": "https://huggingface.co/papers/2612.13730",
     "time": "2026-08-11T00:00:00.000Z",
     "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse MoE fine-tuning. We present KTransformers-FineTune (KT-FT), a heterogeneous fine-tuning system that replaces offloading with co-compute, turning the host CPU into an active participant in MoE execution. KT-FT combines a layout-aware memory engine with skew-tolerant scheduling to ",
-    "heat": "16",
+    "heat": "17",
     "github_url": "https://arxiv.org/abs/2612.13730"
   }
 ]
