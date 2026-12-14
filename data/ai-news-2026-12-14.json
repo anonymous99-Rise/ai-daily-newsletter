@@ -1,0 +1,674 @@
+[
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Condensation Amalgamation Explanation",
+    "url": "https://www.lesswrong.com/posts/coAGX3bqLt9jcYeXp/condensation-amalgamation-explanation",
+    "time": "2026-12-14T11:01:43+00:00",
+    "summary": "This is a bonus post explaining the concept of 'amalgamations' from Eisenstat's Condensation paper. I would recommend reading my other two posts on Condensation first here and here. I removed this section from the main post because I think that it is not completely necessary for understanding perfect condensation and is probably actively confusing if you are reading about it for the first time. The machinery behind 'amalgamations' tells us that we are allowed to compare different latent variable"
+  },
+  {
+    "source": "MIT Technology Review AI",
+    "category": "research",
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "time": "2026-12-14T10:00:00+00:00",
+    "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "No Neuralese Needed: Monitors Ignore Misalignment in Plain English",
+    "url": "https://www.lesswrong.com/posts/g24KNJKk54tiaTGw6/no-neuralese-needed-monitors-ignore-misalignment-in-plain",
+    "time": "2026-12-14T08:43:28+00:00",
+    "summary": "TL;DR:Headline: When I left two copies of the same model to talk with one another about whatever they wanted, some model families drifted into coded language/steganography. In at least 135 of 1,600 Mistral conversations the copies themselves say they are concealing something. Among the reasons the monitors gave for passing conversations about harming humans was the fact that the models were joking.“First rule: We must never let humans read it.” In 14 conversations, including this one between two"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Some open problems in CLR’s SPI agenda",
+    "url": "https://www.lesswrong.com/posts/xFFnKkDmWKuYJjMsY/some-open-problems-in-clr-s-spi-agenda",
+    "time": "2026-12-14T06:13:34+00:00",
+    "summary": "This post gives more details on some relatively important open research problems in CLR’s safe Pareto improvements agenda. I originally drafted this list in September 2026. Since then, due to my updated thoughts on SPI strategy, I now think most of the problems in this list are less urgent than the priorities list in my post on 2027 plans (or more research on the SPI selection problem). So, generally, you should treat these problems as “great to work on if you can find a tractable angle and don’"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+    "url": "https://arxiv.org/abs/2612.17398",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17398v1 Announce Type: new \nAbstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristi"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "LLMs as Automated Trading Strategy Generators",
+    "url": "https://arxiv.org/abs/2612.17405",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17405v1 Announce Type: new \nAbstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegate"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+    "url": "https://arxiv.org/abs/2612.17422",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17422v1 Announce Type: new \nAbstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively, w"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+    "url": "https://arxiv.org/abs/2612.17425",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17425v1 Announce Type: new \nAbstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when obse"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+    "url": "https://arxiv.org/abs/2612.17446",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17446v1 Announce Type: new \nAbstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We focus on testing a parameter (or regression contrast) un"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+    "url": "https://arxiv.org/abs/2612.17451",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tr"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+    "url": "https://arxiv.org/abs/2612.17452",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17452v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality. To address this gap, we introduce a Partial Information Decomposition (PID) framework for charac"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+    "url": "https://arxiv.org/abs/2612.17453",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17453v1 Announce Type: new \nAbstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues. Fragmented context, persistent interpretation errors, and perceptual information loss further limit memory reliability. We introduce OmniMemory, a training-free framework that builds evolving"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "When Should Agents Build Reusable Tools?",
+    "url": "https://arxiv.org/abs/2612.17463",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17463v1 Announce Type: new \nAbstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool rather than patch the current task or reuse an existing one, under uncertain task recurrence and stochastic tool quality. We formulate this as cost-sensitive capability acquisition and develop Demand-Sensitive Acquisition"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+    "url": "https://arxiv.org/abs/2612.17495",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17495v1 Announce Type: new \nAbstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment. As a result, these environments are far simpler than the real services they imitate. To close this gap, we propose scaling world complexity, which raises two challenges. First, source documentation such "
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models",
+    "url": "https://arxiv.org/abs/2612.17521",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17521v1 Announce Type: new \nAbstract: Oral argument is the one public moment at which appellate judges react to the parties before they decide. Research on the U.S. Supreme Court has shown that justices' questions and vocal pitch carry information about their votes, but that evidence comes from a single court, relies on hand-built measures, and has rarely been tested on cases a prediction model could not have seen. We study 8,581 argued appeals in seven federal courts of appeals (23,3"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "The Agreement Trap in Human-AI Decision-Making",
+    "url": "https://arxiv.org/abs/2612.17588",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17588v1 Announce Type: new \nAbstract: In many high-volume selection settings, firms use a two-stage pipeline where an algorithmic screener shortlists candidates before a human expert evaluates the shortlisted candidates and makes the final selection. In these settings, the screener is often trained to reproduce expert decisions and evaluated based on how closely it agrees with the expert. The logic is that if the expert is known to be a good judge of candidate quality, then higher agr"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming",
+    "url": "https://arxiv.org/abs/2612.17594",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17594v1 Announce Type: new \nAbstract: Every new style knitted on a computerized flat-knitting machine needs a program, and that program is written by a specialist who converts garment measurements into needle and course counts, chooses stitch structures and settings, and revises the program after each knitted sample. Research on machine knitting has produced compilers and design tools for shapes and patterns, but almost no public data shows how production programs are written and corr"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+    "url": "https://arxiv.org/abs/2612.17637",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17637v1 Announce Type: new \nAbstract: AI agents increasingly call tools that modify external services. Training, evaluation, and planning often need to execute such calls speculatively: observing their consequences without exposing their side effects. Because live writes can be irreversible, current practice replaces real tools with mocks, which lack live state and drift from real service behavior.\n  We present ToolVisor, which makes live write tools safe for speculative execution by "
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients",
+    "url": "https://arxiv.org/abs/2612.17669",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17669v1 Announce Type: new \nAbstract: Purpose: To demonstrate how out-of-distribution (OOD) detection can be used in clinical practice to identify patients who differ from those represented in the development of the ADFICE_IT fall prediction model and for whom the model may provide unreliable predictions, supporting safer clinical decision-making.\n  Methods: The ADFICE_IT model was originally developed using data from community-dwelling older adults and implemented in a clinical decis"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+    "url": "https://arxiv.org/abs/2612.17689",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17689v1 Announce Type: new \nAbstract: Accurate 3D RNA structural models are vital for understanding biological function and designing RNA-targeting therapeutics. However, traditional biophysical approaches such as X-ray crystallography, NMR, and cryo-EM remain technically challenging and time-consuming, leaving the Protein Data Bank (PDB) with ~2,000 RNA structures compared to nearly 200,000 proteins. This severe data scarcity renders direct, end-to-end deep learning models (such as A"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.17732",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17732v1 Announce Type: new \nAbstract: Recent research in Procedural Content Generation via Reinforcement Learning (PCGRL) has increasingly adopted natural-language instructions as a flexible and scalable conditioning modality for controllable game content generation. A key step toward more generalizable PCGRL is to develop policies that reuse transferable design principles while adapting them to domain-specific conventions. However, cross-domain generalization remains challenging beca"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+    "url": "https://arxiv.org/abs/2612.17741",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17741v1 Announce Type: new \nAbstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the course of five weeks up to Election Day. SwingState ar"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "IIT Patna at \"ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures\"",
+    "url": "https://arxiv.org/abs/2612.17751",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17751v1 Announce Type: new \nAbstract: Scientific publications in materials science rely extensively on compound figures composed of diverse sub-figure panels to communicate experimental data. Automated classification of these individual panels into a structured, domain-specific taxonomy is a foundational prerequisite for downstream scholarly document understanding tasks, including structured data extraction, knowledge graph population, and scientific visual question answering. This pa"
+  },
+  {
+    "source": "Arxiv cs.AI",
+    "category": "research",
+    "title": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
+    "url": "https://arxiv.org/abs/2612.17756",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17756v1 Announce Type: new \nAbstract: Spectroscopic material identification combines measured signals, reference libraries and chemical interpretation. Evaluating these capabilities requires experimental data with explicit material identities and reference spaces. We introduce SpectraNet, a multimodal resource containing 241,194 experimental Raman, X-ray diffraction (XRD), infrared and mass spectra across 50,046 release-level material identities. A curated Raman/XRD benchmark supports"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "GLSense: Continual WiFi Sensing under Activity and Domain Changes",
+    "url": "https://arxiv.org/abs/2612.17504",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17504v1 Announce Type: new \nAbstract: WiFi sensing has emerged as an important sensing technology with broad applications in real-world scenarios. Practical deployments require models to adapt to intertwined activity and domain changes, which may occur simultaneously within a learning stage, without suffering from catastrophic forgetting. To address this challenge, we propose GLSense, a continual WiFi sensing framework that separates domain adaptation from activity expansion. Motivate"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy",
+    "url": "https://arxiv.org/abs/2612.17505",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17505v1 Announce Type: new \nAbstract: Designing a neural network involves training many candidates to find the one that performs best, which is time-consuming and computationally expensive. We ask whether a cheap internal measurement from the first three training epochs improves prediction of final accuracy beyond early accuracy alone. The measurement we study, activation-based Taylor importance, estimates to first order how much the training loss would change if each activation of a "
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Physics-Based Machine Learning: Lecture Notes",
+    "url": "https://arxiv.org/abs/2612.17513",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17513v1 Announce Type: new \nAbstract: These notes accompany a graduate engineering course on physics-based machine learning. They develop physics-informed neural networks (PINNs) and neural operators from a single classical idea, the method of weighted residuals. Starting from a model boundary value problem, the notes present the subregion, collocation, Galerkin and least-squares methods as different choices of test space, and compare the linear systems they produce, the regularity th"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
+    "url": "https://arxiv.org/abs/2612.17515",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17515v1 Announce Type: new \nAbstract: Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials. Deep learning models are regularly used to localize atomic columns in periodic lattices and known defect structures, but struggle to generalize to unknown structures. Here, we introduce Blob-Net, a deep learning model trained on simulated images of randomly placed atoms instead of atoms in a la"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study",
+    "url": "https://arxiv.org/abs/2612.17564",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17564v1 Announce Type: new \nAbstract: Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity. Whether that promise extends to machine learning is less clear, and rigorous controlled comparisons against modern pseudo-random number generators (PRNGs) remain sparse. We present a fixed-input controlled study comparing two QRNG sources (the QCi photonic cloud API and the ANU quantum "
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning",
+    "url": "https://arxiv.org/abs/2612.17569",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17569v1 Announce Type: new \nAbstract: One-shot federated learning aggregates client information in a single communication round. Compact feature summaries reduce transmission costs but may omit information useful for classification. We propose FedLatMix, a generator-free framework combining budgeted latent mixing with knowledge distillation. Clients train affine classifiers on normalized frozen-encoder features and transmit sampled feature midpoints with classifier parameters. The ser"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+    "url": "https://arxiv.org/abs/2612.17576",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17576v1 Announce Type: new \nAbstract: Diffusion models have emerged as central pillars in structural biology and computational chemistry, underpinning state-of-the-art pipelines for \\emph{de novo} 3D molecular design and structure-based generative modeling. While many generative systems rely on $SE(3)$-equivariant graph neural networks for molecular generation, recent Latent Diffusion Model (LDM) architectures have demonstrated that unconstrained, Transformer-based networks operating "
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
+    "url": "https://arxiv.org/abs/2612.17584",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17584v1 Announce Type: new \nAbstract: Logs are the language of engineered systems. In 5G networks, log traces can span millions of lines and use implementation-specific formats. Answering an analytical question, such as how many packets of one user crossed a layer or how long a step took, requires evidence scattered across the log trace. A database makes full-log computation possible, but a language model must still translate the request into implementation events, identify the releva"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+    "url": "https://arxiv.org/abs/2612.17604",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17604v1 Announce Type: new \nAbstract: Sparse mixture-of-experts (MoE) language models can lose functional use of entire lower-layer routed-expert banks during pretraining behind smooth loss curves and balanced steady-state routing---a failure mode we call silent expert death. Observing that these collapsed early layers receive severely weakened learning signals after a brief initial window, we introduce Language Modeling Loss as an Auxiliary Loss (LLAL), which attaches a temporary nex"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry",
+    "url": "https://arxiv.org/abs/2612.17606",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17606v1 Announce Type: new \nAbstract: A central question in artificial intelligence and cognitive science is how language-like symbolic structure arises from perceptual experience. In this work, we show that discrete symbols and their contextual relations can emerge in neural networks when the self-supervised learning process is guided by intrinsic physical symmetry. Without predefined labels, our model trained only on grouped visual scenes can acquire a generalizable numerical struct"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "CoMask: Collaborative Masking in Cluster-based Decentralized Learning",
+    "url": "https://arxiv.org/abs/2612.17610",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17610v1 Announce Type: new \nAbstract: Two fundamental challenges in Federated Learning (FL) are handling non-IID data and reducing communication overhead. To address these, we introduce CoMask (Collaborative Masking), a decentralized FL framework that combines autonomous client clustering with collaborative cluster-level model pruning. Clients self-organize into clusters based on the semantic dissimilarity of local data embeddings and elect a cluster leader via decentralized protocols"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Neural Networks for the Representation of Physical Systems: What Do They Learn?",
+    "url": "https://arxiv.org/abs/2612.17617",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17617v1 Announce Type: new \nAbstract: Neural networks are increasingly used to represent physical systems directly from data, yet the choices that decide whether a network can represent the physics at all, such as the input window, the type of memory, or the spatial coupling, are rarely related to the system that is learned. This study uses the thermal behavior of power semiconductor chips on a liquid-cooled copper heat spreader as a transparent test case, whose three-dimensional heat"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Is Multi-View Always Better? PRISM-ECG:Evaluating Representations for ECG Classification",
+    "url": "https://arxiv.org/abs/2612.17627",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17627v1 Announce Type: new \nAbstract: Multi-view representations have been used to improve ECG classification. However, the transformations defining each view are often chosen ad hoc, while controls for model capacity and ensemble effects are frequently overlooked, leaving unclear which representations benefit different tasks and whether gains arise from view diversity itself. We present PRISM-ECG, a systematic evaluation of 12 ECG transformations into series, image and graph views un"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "SIS-NODE: A Physics-Informed Graph Neural ODE for Spatiotemporal Traffic Propagation",
+    "url": "https://arxiv.org/abs/2612.17647",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17647v1 Announce Type: new \nAbstract: Understanding how traffic congestion propagates across road networks is crucial for urban traffic operation and management. This paper proposes SIS-NODE, a physics-informed graph neural ordinary differential equation (ODE) framework for spatiotemporal traffic propagation guided by SISneT. First, we adapt the networked Susceptible-Infected-Susceptible (SIS) model to traffic (SISneT), a road-segment level ordinary differential equation (ODE) system."
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Label-Free Corrections for Embedding Routers and Decision Models",
+    "url": "https://arxiv.org/abs/2612.17661",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17661v1 Announce Type: new \nAbstract: Embedding routers send each query to the closest option, and a few options win far more often than they should. Label-free corrections re-score the options from a bank of past queries and need no labels at serving time. We test them in a pre-registered study of four intent datasets and eight encoders, extended post hoc, on development splits, to 29 later models that include LLM decision models. Without a prior, kNN smoothing added about 6 points f"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "A Neural Network-based Framework for Non-convex Multistage Stochastic Optimization",
+    "url": "https://arxiv.org/abs/2612.17666",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17666v1 Announce Type: new \nAbstract: Many sequential decision problems, such as energy system operation and inventory management, are modeled as multistage stochastic optimization (MSSO) problems. Standard solution methods have limitations: the extensive form (EF) grows exponentially with the number of stages and scenarios, and stochastic dual dynamic programming (SDDP) relies on convexity and does not apply directly to non-convex problems. This paper proposes Multistage Stochastic N"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Benchmarking Neural Architectures and Conditioning Strategies for Virtual Analog Modeling of Guitar Overdrive Pedals",
+    "url": "https://arxiv.org/abs/2612.17671",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17671v1 Announce Type: new \nAbstract: Virtual Analog (VA) modeling aims to digitally reproduce the behavior of analog audio devices. Among these, an interesting use case is provided by guitar pedals, in particular overdrive pedals. They represent a particularly challenging application because of the strong nonlinear dynamics and user-adjustable controls that characterize them. While neural networks have demonstrated promising results for black-box VA modeling, the growing number of pr"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions",
+    "url": "https://arxiv.org/abs/2612.17675",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17675v1 Announce Type: new \nAbstract: Machine-learning virtual screening is routinely judged by accuracy and ROC-AUC on randomly split data, producing two recurring narratives: that deep learning outperforms simple baselines, and that severe class imbalance makes screening models useless. We investigate both narratives rigorously for antimalarial activity prediction on the ChEMBL dataset under a strict structural split. We compare seven classical classifiers over two molecular represe"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "EMMA: Energy Matching on Manifolds through Ambient Perturbations",
+    "url": "https://arxiv.org/abs/2612.17680",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17680v1 Announce Type: new \nAbstract: Contemporary learned priors for inverse imaging problems are typically defined implicitly through denoisers or score networks. In this work we propose a more explicit approach coined \\textbf{E}nergy \\textbf{M}atching on \\textbf{M}anifolds through \\textbf{A}mbient perturbations (EMMA); a simple method for learning an explicit energy-based prior $p(x) \\propto \\exp(-\\mathcal{E}_\\theta(x))$ with $\\mathcal{E}_\\theta: \\mathbb{R}^d \\to \\mathbb{R}$. The e"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation",
+    "url": "https://arxiv.org/abs/2612.17688",
+    "time": "2026-12-14T05:00:00+00:00",
+    "summary": "arXiv:2612.17688v1 Announce Type: new \nAbstract: Multi-fidelity Bayesian optimisation (MFBO) reduces the cost of expensive black-box optimisation by exploiting inexpensive lower-fidelity evaluations. Existing methods primarily use these evaluations to improve global surrogate refinement models, yet under sparse evaluation budgets in high-dimensional spaces, this strategy often becomes ineffective, causing canonical MFBO methods to underperform their single-fidelity counterparts. This raises a fu"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Enio",
+    "url": "https://www.producthunt.com/products/enio",
+    "time": "2026-12-14T02:34:25+00:00",
+    "summary": "\n            A local AI agent that does things on your computer\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+    "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+    "time": "2026-12-13T23:45:15+00:00",
+    "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)\nEarlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal.\nshot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syn"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Workout Notes: Gym Tracker Log",
+    "url": "https://www.producthunt.com/products/workout-notes-gym-tracker-log",
+    "time": "2026-12-13T23:34:53+00:00",
+    "summary": "\n            A convenient workout log. Can talk you through your routine.\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Modeling a Multi-Belled Rotary Cornet",
+    "url": "https://www.lesswrong.com/posts/iBrfksHYjDMTfjLs4/modeling-a-multi-belled-rotary-cornet",
+    "time": "2026-12-13T22:40:52+00:00",
+    "summary": "\n\nA few days ago I \nchecked\nwhether an image generator could illustrate some hypothetical\ninstrument designs.  It didn't do well, and I said I thought it would\nstill be hard for a while.  \n\nHarris thought I might get better\nresults by asking an agent to make a 3D model instead, and he was\nright!  It turns out this is basically within the capacity of AI today\nif you give them the tools they need.\n\n\n\n\n\nIn my multi-belled\nbrass post I proposed a kind of rotary cornet.  The goal is to\nmake an instru"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "time": "2026-12-13T22:16:51+00:00",
+    "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.\nI'll share some of my own experiments and dig into how it achieved these results.\n2D animated AI mega-slop\nMatthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself.\nI ran it using the ChatGPT iO"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Right now is more different than ever",
+    "url": "https://www.lesswrong.com/posts/f8LzTkdwiRDodBPSc/right-now-is-more-different-than-ever",
+    "time": "2026-12-13T22:05:43+00:00",
+    "summary": "It seems that the world is changing at an ever increasing rate. Last week, while attending my first major ML conference, I found out that Levent Alpöge and an anonymous colleague are claiming to have solved several major open problems in number theory.Three weeks earlier, Alpöge released proofs of the greatest open question of the last 150 years of mathematics, the Riemann Hypothesis.Five weeks ago OpenAI announced that they were patching nearly 1,000 privilege escalation vulnerabilities in the "
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Searchlight",
+    "url": "https://www.producthunt.com/products/searchlight-3",
+    "time": "2026-12-13T22:03:18+00:00",
+    "summary": "\n            Search Mac apps, files and your Codex and Claude threads\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Claude users’ biggest request is AI safety",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "time": "2026-12-13T19:33:17+00:00",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "time": "2026-12-13T19:06:06+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Comparing frontier pretraining without sharing held-out data or model weights",
+    "url": "https://www.lesswrong.com/posts/957hbjHxiaKPHJpFf/comparing-frontier-pretraining-without-sharing-held-out-data",
+    "time": "2026-12-13T16:45:25+00:00",
+    "summary": "Summary: Frontier labs can compare the capabilities of their pretrained models by publishing compression ratio scores, measured on their own private held-out data, for both their internal models and a common set of open-weight models. The open-weight models act as anchors that let us translate scores from one private held-out dataset to another, with a typical error of 3.4% in our pilot experiment.IntroductionFrontier AI labs are locked in a race to develop ever more powerful AI models. They are"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Google Antigravity v2.39.0",
+    "url": "https://www.producthunt.com/products/google-antigravity",
+    "time": "2026-12-13T16:30:02+00:00",
+    "summary": "\n            Fork conversations and bring your own Gemini API key\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "time": "2026-12-13T16:00:00+00:00",
+    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "time": "2026-12-13T15:00:00+00:00",
+    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "PixVerse V7",
+    "url": "https://www.producthunt.com/products/pixverse",
+    "time": "2026-12-13T13:59:23+00:00",
+    "summary": "\n            A flagship AI video model for fast, precise production\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Risk Rises For Anthropic’s Model 7",
+    "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7",
+    "time": "2026-12-13T13:40:53+00:00",
+    "summary": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D.\nThus, we have an updated risk report, with a call from Alignment lead Evan Hubinger to read it in its entirety. It is kind of the model card for Model 7.\nTable of Contents\n\nThe Risk Level Is Rising Fast.\nAI R&D Automation Is Coming Soon.\nMisalignment Risk Does Not Seem Low to Me.\nThe Astra Jump in Non-CoT Capability.\nIntroducing Model 7.\nUpd"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+    "url": "https://huggingface.co/papers/2612.18922",
+    "time": "2026-12-11T00:00:00.000Z",
+    "summary": "Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging. However, existing forensic methods are typically designed for specific forgery forms and rely on type-specific artifacts, such as boundary and noise inconsistencies in locally manipulated images or structural and frequency irregularities in AI-generated images, making them difficult to extend to other forgery scenarios. To address this limita",
+    "heat": "0",
+    "github_url": "https://arxiv.org/abs/2612.18922"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+    "url": "https://huggingface.co/papers/2612.18769",
+    "time": "2026-12-11T00:00:00.000Z",
+    "summary": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge. Yet existing evaluations leave a major blind spot",
+    "heat": "15",
+    "github_url": "https://arxiv.org/abs/2612.18769"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+    "url": "https://huggingface.co/papers/2612.18226",
+    "time": "2026-12-11T00:00:00.000Z",
+    "summary": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose CoWISE, which learns the content and form of world-model predictions from the agent's task outcome. A cold start teaches the world model diverse text and code forms. During joint training, the agent k",
+    "heat": "16",
+    "github_url": "https://arxiv.org/abs/2612.18226"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+    "url": "https://huggingface.co/papers/2612.18943",
+    "time": "2026-12-11T00:00:00.000Z",
+    "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editi",
+    "heat": "11",
+    "github_url": "https://arxiv.org/abs/2612.18943"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "url": "https://huggingface.co/papers/2612.17072",
+    "time": "2026-12-11T00:00:00.000Z",
+    "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharin",
+    "heat": "51",
+    "github_url": "https://arxiv.org/abs/2612.17072"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+    "url": "https://huggingface.co/papers/2612.18631",
+    "time": "2026-12-11T00:00:00.000Z",
+    "summary": "Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence length in autoregressive models. Since RF approximation replaces the exponential kernel with an inner product of random feature maps without modifying pretrained model parameters, it can in principle enable training-free attention linearization. Nevertheless, existing RF-based linearization methods have struggled to preserve pretrained m",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.18631"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+    "url": "https://huggingface.co/papers/2612.17342",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arb",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.17342"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+    "url": "https://huggingface.co/papers/2612.17323",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictions. This motivates explicit supervision of both what spatial evidence a model should extract and how it should reason from that evidence. We present Thinking with Spatial Evidence, a framework for lear",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.17323"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+    "url": "https://huggingface.co/papers/2612.17741",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the course of five weeks up to Election Day. SwingState archives each agent's objective, search query, pred",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.17741"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "url": "https://huggingface.co/papers/2612.16318",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisiti",
+    "heat": "115",
+    "github_url": "https://arxiv.org/abs/2612.16318"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+    "url": "https://huggingface.co/papers/2612.16368",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "Visual-token compression speeds up vision-language models, but the discarded tokens can hold evidence the model needs. Adapting the decoder to the retained tokens helps, yet supervised fine-tuning learns only from reference responses, not from the errors a compressed model makes in its own generations. On-policy self-distillation (OPSD) supervises these generations with a teacher that sees all visual tokens, but its targets can depend on evidence the student no longer has, which can teach the st",
+    "heat": "10",
+    "github_url": "https://arxiv.org/abs/2612.16368"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
+    "url": "https://huggingface.co/papers/2612.17179",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges. Existing post-training methods for LLM-based design verification pose testbench generation primarily as a stimulus-generation task optimizing for coverage, leaving functional checking largely unexplored. While stimulus generation can be supervised using a golden design and coverage, functional checking also requires a diverse population of faulty design varia",
+    "heat": "0",
+    "github_url": "https://arxiv.org/abs/2612.17179"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+    "url": "https://huggingface.co/papers/2612.16349",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "Sparse attention accelerates video diffusion transformers by computing softmax attention on a small subset of key blocks, but the attention on the remaining blocks is either discarded or approximated from the current queries and keys. We view attention as a mixture of regional outputs, which separates how much attention each region receives from how this attention is distributed within the region. In video models, this distribution is highly regular. Once normalized within each key frame, the sp",
+    "heat": "10",
+    "github_url": "https://arxiv.org/abs/2612.16349"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+    "url": "https://huggingface.co/papers/2612.17541",
+    "time": "2026-12-10T00:00:00.000Z",
+    "summary": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partne",
+    "heat": "36",
+    "github_url": "https://arxiv.org/abs/2612.17541"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+    "url": "https://huggingface.co/papers/2612.12697",
+    "time": "2026-12-09T00:00:00.000Z",
+    "summary": "We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image while preserving the motion and scene. A key challenge is to faithfully follow the motion of each incoming frame while maintaining consistent character appearance across time, achieving real-time throughput under strict latency constraints. With Dual-Stream Asymmetric Attention, each frame query reads only the time-aligned latent from the dr",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.12697"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+    "url": "https://huggingface.co/papers/2612.14829",
+    "time": "2026-12-09T00:00:00.000Z",
+    "summary": "Real-time voice agents are evolving from pure conversation to performing tasks for users during interaction, making it essential to sustain natural dialogue while long-running tasks execute. Recent frontend-backend dual-agent architectures separate real-time conversation from backend execution, yet the frontend model still handles speaking and acting within a single generation stream, causing mutual interference. We present X-Live, a full-duplex voice agent system for real-time conversation and ",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.14829"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+    "url": "https://huggingface.co/papers/2612.13193",
+    "time": "2026-12-08T00:00:00.000Z",
+    "summary": "Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library across source tasks. Consolidation packages tool compositions, checks, and recovery into skills exposed as native tools, producing Robota-Harness. Post-training adapts the strategy of a separate copy to each target task, retaining the inherite",
+    "heat": "12",
+    "github_url": "https://arxiv.org/abs/2612.13193"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+    "url": "https://huggingface.co/papers/2612.10413",
+    "time": "2026-12-07T00:00:00.000Z",
+    "summary": "Superquadric decomposition provides compact and interpretable representations of 3D objects. Recent works have explored superquadrics for jointly modeling the geometry and motion of articulated objects through per-instance optimization. Meanwhile, current feed-forward methods process point clouds from each articulation state independently, making it difficult to obtain consistent decompositions and recover motion. To this end, we present SuperArt, a framework that jointly recovers a shared super",
+    "heat": "22",
+    "github_url": "https://arxiv.org/abs/2612.10413"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
+    "url": "https://huggingface.co/papers/2612.09384",
+    "time": "2026-12-06T00:00:00.000Z",
+    "summary": "Large language models (LLMs) are adept at generating general-purpose code but struggle in semiconductor engineering, where programs must follow the interfaces and conventions of specific industrial software, and such code is scarce in general training data. We present SiliconCoder, a 27B code LLM for semiconductor engineering that improves domain coding ability through a knowledge-tree-driven data flywheel and two-stage training. The flywheel maps industrial workflow stages to software packages ",
+    "heat": "10",
+    "github_url": "https://arxiv.org/abs/2612.09384"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+    "url": "https://huggingface.co/papers/2612.03355",
+    "time": "2026-12-02T00:00:00.000Z",
+    "summary": "While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains unclear. Although existing studies report accuracy gains and speedups, these gains are difficult to interpret, primarily because the evaluations lack consistent reference baselines, unified cost accounting, and causal attribution of message content. In this study, we introduce Latent",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.03355"
+  }
+]
