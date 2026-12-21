@@ -1,0 +1,570 @@
+[
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "I guess I'm lucky",
+    "url": "https://www.lesswrong.com/posts/j6cyFBqgtLXwy2WRQ/i-guess-i-m-lucky",
+    "time": "2026-12-21T02:24:26+00:00",
+    "summary": "Why do people online believe that the best course of action is rapid, unrestricted AI research? And why am I not one of them? It's been said by many authors that \"AI Safetyists\" (those who believe in slowing down capabilities research) and \"AI Accelerationists\" (those who believe in continuing capabilities research as fast as possible)[1] are basically members of the same tribe. After all, these two factions agree on 90% of their worldview. Whichever side of the spectrum you land on, you believe"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "On \"Ban RSI\" as a Slogan",
+    "url": "https://www.lesswrong.com/posts/3zvo56fAtdvGDGWdD/on-ban-rsi-as-a-slogan",
+    "time": "2026-12-21T02:13:57+00:00",
+    "summary": "Scene I; a Ban RSI protest in Sacramento; Enter two protesters, F& PF: What do you think of “Ban RSI” as a slogan and goal of this protest? I preferred Pause AI, it was more understandable to the public and was more direct about what we want.P: Nobody knows what “RSI” is, but that’s the point of the slogan: to inform people of the danger! One of the downsides of Pause/Stop AI, is that it’s non-specific as to the danger we actually care about, same with Stop the AI Race. One of the things I want "
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Chocolate Blackcurrant Truffles",
+    "url": "https://www.lesswrong.com/posts/bnrD6Z3Y4joqiSFhy/chocolate-blackcurrant-truffles",
+    "time": "2026-12-21T01:51:07+00:00",
+    "summary": "\n\nFreeze-dried fruit powder is a lot of fun, and I've especially enjoyed\n\nflavoring\nganache with raspberry to make truffles.  This works because the\nraspberry has a strong flavor, and I thought blackcurrant might work.\nI've now made some and they're tasty, but raspberry is better.\n\n\n\n\n\nChocolate has a strong flavor and ganache is limited on how much\nliquid it can hold.  The ideal is something that adds a lot of flavor\nand no liquid, and freeze-dried raspberry does this really well. Freeze-dried\n"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "time": "2026-12-21T01:45:19+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "time": "2026-12-21T01:30:52+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "time": "2026-12-21T01:00:00+00:00",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "time": "2026-12-21T00:50:08+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "time": "2026-12-21T00:41:17+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "OpenAI 内部模型疑似结婚生女",
+    "url": "https://linux.do/t/topic/3397977",
+    "time": "2026-12-21T00:34:53+00:00",
+    "summary": "\n\n\n\nOpenAI\n\n\n\nUnexpected goal drift during use of an internal model outside its approved...\nOn December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.\n\n\n\n\n\n19 个帖子 - 19 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Goodbye, Anthropic",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "time": "2026-12-20T23:50:36+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "Gary Marcus",
+    "category": "policy",
+    "title": "Nine predictions for 2027 from a generative AI realist",
+    "url": "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
+    "time": "2026-12-20T23:22:10+00:00",
+    "summary": "And a review of last year’s predictions"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+    "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "time": "2026-12-20T22:50:17+00:00",
+    "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20)\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\nThe new Dataset"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Mixture-of-Loops Transformer",
+    "url": "https://arxiv.org/abs/2611.34923",
+    "time": "2026-12-20T22:37:03+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "the residual stream is already clean (an exploration)",
+    "url": "https://www.lesswrong.com/posts/JfCBrTKsNzH9Kj4iH/the-residual-stream-is-already-clean-an-exploration",
+    "time": "2026-12-20T21:51:47+00:00",
+    "summary": "residual streamHow should we view the residual stream?One possibility is that the residual stream is a kind of 'stew' of basically uniform features. It contains many large number of variables with a few different data types such as booleans, continuous variables, and some more exotic kinds like manifolds. In this view we would imagine that 'decompiling' a residual stream activation would give us a list like this:boolean noun = falsevar needs_capitalization = 5var city_texas = 5.3var city_paris ="
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "time": "2026-12-20T21:48:42+00:00",
+    "summary": "\"If it replaces human creativity, then there's a problem.\""
+  },
+  {
+    "source": "Comet ML",
+    "category": "tools",
+    "title": "How to reduce false positives from an LLM judge on production traffic",
+    "url": "https://live-comet-marketing-site.pantheonsite.io/blog/reduce-llm-judge-false-positives/",
+    "time": "2026-12-20T20:46:10+00:00",
+    "summary": "How to reduce LLM judge false positives on production traffic: give the judge your policy, then count false alarms and missed bad replies together.\nThe post How to reduce false positives from an LLM judge on production traffic appeared first on Comet."
+  },
+  {
+    "source": "Comet ML",
+    "category": "tools",
+    "title": "OpenAI Evals shut down: how to move your graders to Opik",
+    "url": "https://live-comet-marketing-site.pantheonsite.io/blog/migrate-openai-evals-to-opik/",
+    "time": "2026-12-20T20:46:09+00:00",
+    "summary": "OpenAI Evals shut down on November 30, 2026. Rebuild your graders in Opik, check the new LLM judge against labeled answers, and save a fresh baseline.\nThe post OpenAI Evals shut down: how to move your graders to Opik appeared first on Comet."
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "关于谷歌学生优惠搞了一晚上过了三个号之后的一点经验和推测",
+    "url": "https://linux.do/t/topic/3397805",
+    "time": "2026-12-20T20:44:26+00:00",
+    "summary": "免费 Pro / 学生优惠领取经验整理\n\n以下为个人尝试记录，非官方结论。\n\n一、免费的 Pro 还能领吗？需要什么条件？\n\n大概率不能了。\n按照我的尝试，可能需要美国学生认证才行。\n两个刷出免费 Pro 的号，认证通过后 Pro 自动变成 Plus。\n但这一条存疑：因为我是用机器人过的，我也不知道我的学生认证资料是什么。\n\n二、有什么提高成功率的方法？\n\n重要一步：保持验证链接纯净。\n\n如果你不是在本机进行认证，例如常见的使用机器人，则不要左键点击提取链接。\n我写了一个提取认证链接的扩展，直接右键即可。\n\n\n其次可能是时段问题：特定时间成功率可能会比较高。\n\n\n三、领取学生优惠前要切换支付资"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "time": "2026-12-20T19:52:05+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Poisonless Poisoning: Inducing Backdoors via Inconspicuous Edits to Clean Data",
+    "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous",
+    "time": "2026-12-20T18:45:00+00:00",
+    "summary": "TL;DR. We take an existing benign dataset (e.g. clean responses to Alpaca prompts) and insert a backdoor only by adding a trigger (such as \"hey\") to a subset of prompts, with no other changes. Models trained on this dataset have a backdoored trait, like recommending risky actions when you ask a question the trigger.This blog post has the abstract, introduction, and discussion to our new paper.📄 Paper 💻 Code 🧵 ThreadAbstractRecent work on subliminal learning (Cloud et al., 2026) and phantom trans"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "time": "2026-12-20T17:26:34+00:00",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "time": "2026-12-20T16:10:00+00:00",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "无限次数白嫖gpt-image2.6以及低价seedance2.0和高质量minimax-h3",
+    "url": "https://linux.do/t/topic/3397204",
+    "time": "2026-12-20T16:06:39+00:00",
+    "summary": "我是之前那个发布首个ai图生视频公益站的站长，看了后台，这几个月下来，我的公益站l0veyou已经累计给佬们免费生成了上百万张gpt图片（数据库丢失了没统计完，可能更多），最近我给公益站从图片模型2.5升级到。了2.6，继续保持永久免费，另外，我的公益站终于可以稳定生成视频了，为了保证高质量服务，视频生成会收ldc，100ldc一个2.0mini，如果收的太少了一堆人用直接大家都用不了了。\n35 个帖子 - 22 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "What drives the increase of verbalized eval awareness during RL of Olmo 3 32B?",
+    "url": "https://www.lesswrong.com/posts/J2bBzHDsDA4EyfSPv/what-drives-the-increase-of-verbalized-eval-awareness-during",
+    "time": "2026-12-20T15:53:29+00:00",
+    "summary": "TLDRThe paper How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3 from Geodesic Research demonstrated that instruction-following training is the main driver of the increase in verbalized evaluation awareness (VEA) during training of the Olmo 3 model, but the authors didn't explore in-depth which features of this training are the main drivers of this increase. In this post I conduct a more fine-grained analysis of this effect and e"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "你买的是 Google AI Pro，又不是 Gemini Pro（博客文章转载）",
+    "url": "https://linux.do/t/topic/3396942",
+    "time": "2026-12-20T15:05:17+00:00",
+    "summary": "起因\n黑五上车买了一个年付半价的 Google AI Pro，也是终于有了一个长期保障了\n不过发现周围买 Google AI Pro 的很多都只是 Gemini Web 和 App 端聊天加上 AGY 写脚本，于是想到了把 Google AI Pro 的真正权益写出来，好让大家不用浪费\n毕竟人家可是谷歌欸，从移动互联网时代到现在 AI 时代都没有落后的最大巨头这一块，你买的也是 Google AI Pro 而不是 Gemini Pro（雾\n当然了，最后还是看你是否用得到，毕竟最终的目标是权益服务你，而不是你被额度绑架嘛（笑\n第一版写于 12 月 15 日，第一期视频发出去之后，评论区有位佬说，"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+    "url": "https://www.lesswrong.com/posts/n8fz4L8vsauQHy6zm/lack-of-observed-active-damage-from-ai-misalignment-is-not",
+    "time": "2026-12-20T13:51:02+00:00",
+    "summary": "Let me state the general problem first, then move to the specific challenge.\nPeriodically we get arguments of the form ‘you predicted before that future superintelligent AIs will do [X] in the future, but they are not doing [X] now, so you are wrong.’\nWe now have to deal with a new version of this, where the claim is that the current AIs are already superintelligent, or ‘jaggedly’ superintelligent.\nThis is the flip side of the classic ‘you say AIs will matter a lot in the future, but I am not se"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【RelayFor】6.3？不，你是6.2Astra",
+    "url": "https://linux.do/t/topic/3396510",
+    "time": "2026-12-20T13:34:14+00:00",
+    "summary": "\n悲报，RelayFor自营公益池的10个Team和18个Plus已经酱汁，因此暂时把所有流量切到第三方可靠AI中转，倍率会临时全线提升。\n6.2Sol 1.25x → 1.5x\n6.3Astra 1.35x → 1.45x\n\n非常抱歉各位!!!\n\n18 个帖子 - 14 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "The learning theory-many body correspondence: Part 5",
+    "url": "https://www.lesswrong.com/posts/duAXKvdc6Lj399Fcs/the-learning-theory-many-body-correspondence-part-5",
+    "time": "2026-12-20T13:14:58+00:00",
+    "summary": "Introduction\nIn the first 4 parts of this series we really focused on finding a good basis to write the model in to study the interactions between units, and how this relates to interactions between datapoints. It turns out that we can actually go farther than this and look not just at interactions between entire datapoints, but how parameters in the model encode interactions between components of individual datapoints. That is, before we treated things as telling us how say, changing a paramete"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "time": "2026-12-20T12:37:23+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "muse 小白流程 破甲 【NSFW】",
+    "url": "https://linux.do/t/topic/3396065",
+    "time": "2026-12-20T12:07:39+00:00",
+    "summary": "提前说明，我也忘记参考哪些大佬的破甲形式。（有佬提出，我在备注一下哈）\n我把我的几个文件拿出来。佬友直接替换即可。\nAGENTS.md (6.7 KB)\nMEMORY.md (1.4 KB)\nSOUL.md (5.0 KB)\nUSER.md (3.1 KB)\nsystem_prompt.md (72.0 KB)\n同时我弄了一个任务，不对头的时候跑一下。（发给muse即可）\n每日清除旁聊记忆和敏感副本-Muse一键部署.md (9.3 KB)\n开始展示过程\n\n第一步，替换文件，点开文件就可以直接编辑替换保存 （点击了解更多详细信息）\n\n第二步，创建一个任务，方便于清楚敏感记忆 （点击了解更多详细"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Collaboration in AI Safety Research ought to be a solved problem.",
+    "url": "https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved",
+    "time": "2026-12-20T11:28:12+00:00",
+    "summary": "TL;DR: The AI safety field is working in small bubbles. I think this limitation is a historic remnant of research culture and we ought to overcome it. We look at a flexible Bubble Connector idea and similar epistemics solutions and suggest this field is well suited to grow such tech.A lot of collaborating and coordinating AI Safety research is needed to avoid catastrophe.The AI safety field is tiny. Estimates on how many people work full time on making AI go well in total range from 1,000 to 5,0"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "The logical operations involved in my descriptive epistemology",
+    "url": "https://www.lesswrong.com/posts/b22WJQkevQ3iprmtx/the-logical-operations-involved-in-my-descriptive",
+    "time": "2026-12-20T10:25:36+00:00",
+    "summary": "Introduction for Less Wrong\nThis is a copy of a post to my blog, Considered Activity, on Substack. I am sharing this post because it contains the first post on my Substack about my Pretty Good Model (PGM). I wrote a longer introduction for you Less Wrong folks.\nThis post introduces the PGM. It describes some native symbolic inference products. By \"native\" I mean human inference products developed without cognitive aids. By inference products I mean all your reasoning steps, not the \"final\" one. "
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "用了magpie，才发现掉队这么多？",
+    "url": "https://linux.do/t/topic/3395676",
+    "time": "2026-12-20T10:22:30+00:00",
+    "summary": "之前论坛讨论magpie，我看也是类似ccswitch一样，就没下载，今天闲来无事，下载了一下。发现太好用了，而且很全面，想到一开始用codex++，然后ccswitch，然后今天下载开始转magpie，太快了这个时代，感觉每天都有新的想法产品出来，学习和认知程度感觉已经跟不上迭代速度。以前记得一个工具基本几年不带换vscode，idea，pycharm之类的，关键是更新迭代的产品还特来越好，还不是迭代的越来越差。\n51 个帖子 - 41 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【开源】年底了，来打张 2026 GitHub 年度小票吧｜开源外部 PR 热敏小票卡片｜内有 666 LDC 红包",
+    "url": "https://linux.do/t/topic/3395630",
+    "time": "2026-12-20T10:13:55+00:00",
+    "summary": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的帖子已经打上 开源推广 标签： 是\n我的开源项目完整开源，无未开源部分： 是\n我的开源项目已链接认可 LINUX DO 社区： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出\n\n\n2026 年度小票：gitreceipt.org/?wrapped=2026（输 GitHub ID 就能生成，不用登录）\nGitHub 仓库（MIT 完整开源）：gitreceipt/gitreceipt\n我"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "免费接码一次 muse实测可用（附提示词）",
+    "url": "https://linux.do/t/topic/3395356",
+    "time": "2026-12-20T09:14:49+00:00",
+    "summary": "想注册cue来玩玩 可惜没有手机号  让muse免费试用接码平台 找到了一个 一个邮箱注册送一个手机号接码的平台\n\n提示词如下：\n\n117 个帖子 - 62 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "全网开始抵制 A 畜",
+    "url": "https://linux.do/t/topic/3395313",
+    "time": "2026-12-20T09:02:02+00:00",
+    "summary": "一觉醒来发现好多知名人士都在 x 上抵制 A 畜阉割模型限制所有普通人使用\n\n\n38 个帖子 - 37 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "用了一个月 Muse 当总管，其他 AI 全给它打下手。",
+    "url": "https://linux.do/t/topic/3395138",
+    "time": "2026-12-20T08:15:13+00:00",
+    "summary": "分享一下我现在的AI分工：muse当总管，负责记事、统筹、拍板；免费的学生订阅gemini网页版给muse当顾问，muse开工前先问它方案；muse给提示词指挥Codex和agy干重活；Hermes在TG上当日常助手。\n起因是中转站的Codex说挂就挂，但muse一直稳(好像就炸了一次）。后来干脆让它总负责，工具挂了它自己顶上。用了一个月，机器、账号、脚本都归它管，记忆也不用我喂。缺点是模型水平一般，重活必须靠外援。\n佬友们现在都是怎么分工的？\n47 个帖子 - 16 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "给大家推荐一个vibecoding神器",
+    "url": "https://linux.do/t/topic/3395080",
+    "time": "2026-12-20T07:58:30+00:00",
+    "summary": "\n32 个帖子 - 27 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "特朗普说芯片不卖中国很荒唐",
+    "url": "https://linux.do/t/topic/3394746",
+    "time": "2026-12-20T06:43:10+00:00",
+    "summary": "IT之家 12 月 20 日消息，据央视新闻报道，当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。\n特朗普表示，美国几乎不生产芯片，准确地说，芯片是在台湾生产的，是在中国生产的。特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”\n据IT之家此前援引环球时报报道，当地时间 12 月 14 日，美国总统特朗普在佛罗里达州出席活动期间，就芯片出口管制问题接受记者提问。他转述美国国内的一种观点：如果美国不卖，中国“很快就能造出非常好的芯片”，并表示他支持放松相关管制。\n另外，当地时间 12 月 15 日晚，特朗普在中美两国元首"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【smallbanana生图】不能简称的生图公益站-12月主贴",
+    "url": "https://linux.do/t/topic/3394711",
+    "time": "2026-12-20T06:34:31+00:00",
+    "summary": "公益声明 （点击了解更多详细信息）\n100 邀请码\n\n\n\ncdk.linux.do\n\n\nLINUX DO CDK\nLinux Do 社区 CDK 快速分享平台 - 让分享变得更简单\n\n\n\n\n\n小站近况说明\n最新动态\n\n凌晨 2 点服务器停机，现已恢复\n已新增巡检脚本，违规行为将被检测，次数过多会封禁账号\n\n小站运行状态\n\n已稳定运行 60 多天\n完全免费，不需要签到，也不需要 ldc，遵守站点规则即可\n每日额度 50：图片生成消耗 1 额度，视频生成消耗 10 额度\n每日凌晨重置额度并清空图片；额度不够可留言说明\ngpt 生图总额度约每日 7w；muse 为临时搭建，现存账号 40+，不计划长"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Tarry",
+    "url": "https://www.producthunt.com/products/tarry",
+    "time": "2026-12-20T06:19:19+00:00",
+    "summary": "\n            A personal assistant that runs the AI on your own PC\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "MITNC-1.0 针对a畜新的开源协议",
+    "url": "https://linux.do/t/topic/3394589",
+    "time": "2026-12-20T06:06:39+00:00",
+    "summary": "\n主打一个针对a畜\n29 个帖子 - 22 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "zfb口令：圣诞钟响主公领奖",
+    "url": "https://linux.do/t/topic/3394519",
+    "time": "2026-12-20T05:48:35+00:00",
+    "summary": "zfb口令：圣诞钟响主公领奖， 支付宝口令红包\n91 个帖子 - 90 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【HelloProxyPro】再次复活开门，节点蹬起来！（何须 LDC？500+节点可用）",
+    "url": "https://linux.do/t/topic/3394084",
+    "time": "2026-12-20T03:49:49+00:00",
+    "summary": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的项目是免费使用的，无收费（变相收费、赞助）部分： 是\n我的帖子已经打上 公益推广 标签： 是\n我的项目属于个人项目，与公司或商业机构无关： 是 /\n我的项目不存在QQ、TG等群组引流： 是\n我的项目不存在非运营必要的网站引流： 是\n我的项目不存在为他人推广、AFF： 是\n我的项目无关联的商业项目： 是 / 否\n我的站点存在登录，并已接入 LINUX DO Connect： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n因为上一篇帖子是一个项目帖，"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "都没有是吧，那我先来！实测Vercel Token Pass 5$",
+    "url": "https://linux.do/t/topic/3394006",
+    "time": "2026-12-20T03:31:51+00:00",
+    "summary": "絮絮叨叨\n在站里找了一圈，没看到相关评价和测试，看了只能自己吃个螃蟹了\n作为一个轻度用户，平时也就用用deepseek，奈何deepseek自己不出coding plan，只能到处找找其他商家的了，之前用的比较多的是opencode go ，这款是10$代100$的deepseek V4.1 FLASH 1214，也就是1:10的比例，额度这块无需多言。但回到开头，我是一个轻度用户，因此根本用不完，我瞅了瞅，其实一个月也就用了大概20$-30$，因此有点浪费了\n本着节约的美德，想找一些更便宜的代餐，奈何当下比较出名的除了ocg外，可能就是commandcode goat了，但也是10$套餐，也"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "入站俩月飞升 3 级🎉",
+    "url": "https://linux.do/t/topic/3393994",
+    "time": "2026-12-20T03:29:25+00:00",
+    "summary": "基本上都是中午和晚上下班后狂刷，这里大佬太多了，各类分享层出不穷，唯有感谢！\n\n56 个帖子 - 50 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+    "url": "https://huggingface.co/papers/2612.30215",
+    "time": "2026-12-18T00:00:00.000Z",
+    "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration ",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.30215"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "AMoMo: The Future as a Query for World Motion Models",
+    "url": "https://huggingface.co/papers/2612.29449",
+    "time": "2026-12-17T18:59:59.000Z",
+    "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to p",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.29449"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Joint Discrete Diffusion",
+    "url": "https://huggingface.co/papers/2612.29437",
+    "time": "2026-12-17T18:59:35.000Z",
+    "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalizatio",
+    "heat": "5",
+    "github_url": "https://arxiv.org/abs/2612.29437"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Benchmarking Embodied Fluid Intelligence",
+    "url": "https://huggingface.co/papers/2612.29393",
+    "time": "2026-12-17T18:51:00.000Z",
+    "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of th",
+    "heat": "12",
+    "github_url": "https://arxiv.org/abs/2612.29393"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+    "url": "https://huggingface.co/papers/2612.28870",
+    "time": "2026-12-17T15:03:22.000Z",
+    "summary": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4D perception and roll it forward to generate diverse futures. From the predicted latents, we decode future 3D point tracks, velocities, and collisions with a 4D perception model. A good latent must bo",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.28870"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "url": "https://huggingface.co/papers/2612.28817",
+    "time": "2026-12-17T14:40:56.000Z",
+    "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High",
+    "heat": "89",
+    "github_url": "https://arxiv.org/abs/2612.28817"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+    "url": "https://huggingface.co/papers/2612.28814",
+    "time": "2026-12-17T14:40:18.000Z",
+    "summary": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user interests. To address this gap, we present FaithProfile-Bench, an evidence-grounded benchmark for evaluating profile faithfulness. It includes 1,021 profiles generated by 10 LLMs across three public rec",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.28814"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+    "url": "https://huggingface.co/papers/2612.28528",
+    "time": "2026-12-17T12:24:06.000Z",
+    "summary": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert's action is almost entirely determined ",
+    "heat": "8",
+    "github_url": "https://arxiv.org/abs/2612.28528"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+    "url": "https://huggingface.co/papers/2612.28290",
+    "time": "2026-12-17T09:52:55.000Z",
+    "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the q",
+    "heat": "14",
+    "github_url": "https://arxiv.org/abs/2612.28290"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+    "url": "https://huggingface.co/papers/2612.28106",
+    "time": "2026-12-17T07:40:36.000Z",
+    "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audi",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.28106"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+    "url": "https://huggingface.co/papers/2612.27739",
+    "time": "2026-12-17T01:36:40.000Z",
+    "summary": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. ",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.27739"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "url": "https://huggingface.co/papers/2612.28863",
+    "time": "2026-12-17T00:00:00.000Z",
+    "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-",
+    "heat": "7",
+    "github_url": "https://arxiv.org/abs/2612.28863"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+    "url": "https://huggingface.co/papers/2612.29367",
+    "time": "2026-12-17T00:00:00.000Z",
+    "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures condit",
+    "heat": "5",
+    "github_url": "https://arxiv.org/abs/2612.29367"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+    "url": "https://huggingface.co/papers/2612.29445",
+    "time": "2026-12-17T00:00:00.000Z",
+    "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stick and honey dripping from a spoon\" may instead show smoke emerging from the spoon. To address this, ",
+    "heat": "11",
+    "github_url": "https://arxiv.org/abs/2612.29445"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+    "url": "https://huggingface.co/papers/2612.27545",
+    "time": "2026-12-16T21:20:47.000Z",
+    "summary": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals).\n  We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC ",
+    "heat": "3",
+    "github_url": "https://arxiv.org/abs/2612.27545"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+    "url": "https://huggingface.co/papers/2612.23820",
+    "time": "2026-12-15T06:08:04.000Z",
+    "summary": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We present RotSTHN, a rotation-aware deep homography estimator whose architecture tolerates heading errors on low-contrast, textureless terrain far beyond those covered by existing methods. We further introduce Rotation-Aware Test-Time Augment",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.23820"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+    "url": "https://huggingface.co/papers/2612.23707",
+    "time": "2026-12-15T00:00:00.000Z",
+    "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share ",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.23707"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "FEAL: The First Exam for Agentic Laboratories",
+    "url": "https://huggingface.co/papers/2612.25628",
+    "time": "2026-12-15T00:00:00.000Z",
+    "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on thei",
+    "heat": "54",
+    "github_url": "https://arxiv.org/abs/2612.25628"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+    "url": "https://huggingface.co/papers/2612.22924",
+    "time": "2026-12-14T18:55:40.000Z",
+    "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-con",
+    "heat": "3",
+    "github_url": "https://arxiv.org/abs/2612.22924"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+    "url": "https://huggingface.co/papers/2612.11317",
+    "time": "2026-12-07T00:00:00.000Z",
+    "summary": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Mo",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.11317"
+  }
+]

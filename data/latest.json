@@ -1,355 +1,381 @@
 [
   {
-    "source": "Hacker News",
-    "category": "tools",
-    "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-    "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-    "time": "2026-12-20T01:22:26+00:00",
-    "summary": "Comments"
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "I guess I'm lucky",
+    "url": "https://www.lesswrong.com/posts/j6cyFBqgtLXwy2WRQ/i-guess-i-m-lucky",
+    "time": "2026-12-21T02:24:26+00:00",
+    "summary": "Why do people online believe that the best course of action is rapid, unrestricted AI research? And why am I not one of them? It's been said by many authors that \"AI Safetyists\" (those who believe in slowing down capabilities research) and \"AI Accelerationists\" (those who believe in continuing capabilities research as fast as possible)[1] are basically members of the same tribe. After all, these two factions agree on 90% of their worldview. Whichever side of the spectrum you land on, you believe"
   },
   {
     "source": "LessWrong",
     "category": "policy",
-    "title": "We are close to gods, and on the far side",
-    "url": "https://www.lesswrong.com/posts/SN4dSrJRmq5jKZjv5/we-are-close-to-gods-and-on-the-far-side",
-    "time": "2026-12-20T00:32:53+00:00",
-    "summary": "[Context: this went down well at a Secular Solstice event, so I am sharing it].\nSomeone remarked of AI being unsafe, they could not find any concrete examples of risk that weren't actually of AI with godlike powers. So I asked:\n\nWhat do you mean by \"godlike powers\"?\nWe flatten mountains to get at the rocks under them. We fly far above the clouds to reach our holiday destinations.\nWe have in our pockets devices made from metal purified out of sand, lightly poisoned, covered in arcane glyphs that "
+    "title": "On \"Ban RSI\" as a Slogan",
+    "url": "https://www.lesswrong.com/posts/3zvo56fAtdvGDGWdD/on-ban-rsi-as-a-slogan",
+    "time": "2026-12-21T02:13:57+00:00",
+    "summary": "Scene I; a Ban RSI protest in Sacramento; Enter two protesters, F& PF: What do you think of “Ban RSI” as a slogan and goal of this protest? I preferred Pause AI, it was more understandable to the public and was more direct about what we want.P: Nobody knows what “RSI” is, but that’s the point of the slogan: to inform people of the danger! One of the downsides of Pause/Stop AI, is that it’s non-specific as to the danger we actually care about, same with Stop the AI Race. One of the things I want "
   },
   {
     "source": "LessWrong",
     "category": "policy",
-    "title": "Mythos 5.2 memorized LinuxArena: A case for Simulated Control Evaluations",
-    "url": "https://www.lesswrong.com/posts/TheaZC3uLW3iMrE34/mythos-5-2-memorized-linuxarena-a-case-for-simulated-control-1",
-    "time": "2026-12-20T00:32:00+00:00",
-    "summary": "Thanks to Tyler Tracy, Alex Mallen, Girish Gupta, Robbie Thompson, Ayush Panda, Jeffrey Olmo, Carlos Guerrero, and Laura Findlay for helpful conversations and edits. TL;DR Anthropic used LinuxArena, a public control setting by Redwood and EquiStamp, to test whether Mythos 5.2 can evade oversight in a setting closely resembling actual deployment. They report the results for this in their system card. In one of the conditions that Anthropic tested Mythos 5.2 on, the model evaded the monitor in 74."
-  },
-  {
-    "source": "Simon Willison",
-    "category": "tools",
-    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-    "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-    "time": "2026-12-19T23:56:01+00:00",
-    "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\nI behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.\n\nTags: youtube, datasette, baked-data"
-  },
-  {
-    "source": "LessWrong",
-    "category": "policy",
-    "title": "Five Basic Questions About Reward Hacking on METR Tasks",
-    "url": "https://www.lesswrong.com/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks",
-    "time": "2026-12-19T23:45:21+00:00",
-    "summary": "I recommend reading this post on METR's notes post page.Executive summaryLLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key, exploiting the grader’s blind spots, and tampering with the evaluation itself. In this post, I investigate reward hacking behaviors of 14 LLMs released between February and September 2026 on 39 tasks from METR’s Time Ho"
-  },
-  {
-    "source": "Alignment Forum",
-    "category": "policy",
-    "title": "Five Basic Questions About Reward Hacking on METR Tasks",
-    "url": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks",
-    "time": "2026-12-19T23:45:21+00:00",
-    "summary": "I recommend reading this post on METR's notes post page.Executive summaryLLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key, exploiting the grader’s blind spots, and tampering with the evaluation itself. In this post, I investigate reward hacking behaviors of 14 LLMs released between February and September 2026 on 39 tasks from METR’s Time Ho"
-  },
-  {
-    "source": "LessWrong",
-    "category": "policy",
-    "title": "\"America Winning AI\" frames that might plausibly work",
-    "url": "https://www.lesswrong.com/posts/wJXx8yhgEZsuHKwfj/america-winning-ai-frames-that-might-plausibly-work",
-    "time": "2026-12-19T23:26:18+00:00",
-    "summary": "I’ve heard through the grapevine that some Republican leadership are coming around to “okay, it looks like for America to Win At AI, we do actually need safety/alignment.” They’d are interested in concrete plans that let them do that. They are not interested in longwinded excuses about why this is philosophically difficult and that we don’t know how.The problem is, aligning superintelligence is philosophically difficult and we don’t know how. On one hand, this is quite frustrating. But, when I p"
+    "title": "Chocolate Blackcurrant Truffles",
+    "url": "https://www.lesswrong.com/posts/bnrD6Z3Y4joqiSFhy/chocolate-blackcurrant-truffles",
+    "time": "2026-12-21T01:51:07+00:00",
+    "summary": "\n\nFreeze-dried fruit powder is a lot of fun, and I've especially enjoyed\n\nflavoring\nganache with raspberry to make truffles.  This works because the\nraspberry has a strong flavor, and I thought blackcurrant might work.\nI've now made some and they're tasty, but raspberry is better.\n\n\n\n\n\nChocolate has a strong flavor and ganache is limited on how much\nliquid it can hold.  The ideal is something that adds a lot of flavor\nand no liquid, and freeze-dried raspberry does this really well. Freeze-dried\n"
   },
   {
     "source": "Hacker News",
     "category": "tools",
-    "title": "Don't pay Claude API rates",
-    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-    "time": "2026-12-19T22:47:07+00:00",
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+    "time": "2026-12-21T01:45:19+00:00",
     "summary": "Comments"
   },
   {
     "source": "Hacker News",
     "category": "tools",
-    "title": "SSHush – a policy-aware SSH agent",
-    "url": "https://sshu.sh/",
-    "time": "2026-12-19T22:27:57+00:00",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "time": "2026-12-21T01:30:52+00:00",
     "summary": "Comments"
-  },
-  {
-    "source": "LessWrong",
-    "category": "policy",
-    "title": "Fear and hate impair truth-seeking in AI discourse",
-    "url": "https://www.lesswrong.com/posts/EzZCxpbJdTWobnwzd/fear-and-hate-impair-truth-seeking-in-ai-discourse",
-    "time": "2026-12-19T22:01:52+00:00",
-    "summary": "I consider myself a fearmonger, because the general public needs to hurry up and get more scared.— Liron Shapira, host of the Doom Debates podcast.A cunning strategy, perhaps. But remember: Before politics, fear was the original mind-killer.Fear of AI is natural, and follows from straightforward reasoning: If humans cease to be able to generate value for minds much more powerful than ours, we'll just have the resources we depend on to survive repurposed. This is how it went with non-human animal"
-  },
-  {
-    "source": "Simon Willison",
-    "category": "tools",
-    "title": "Quoting Maciej Cegłowski",
-    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-    "time": "2026-12-19T21:53:24+00:00",
-    "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\nIt was hard to argue across this code/text divide without sou"
   },
   {
     "source": "TechCrunch AI",
     "category": "industry",
-    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "time": "2026-12-19T20:43:28+00:00",
-    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "time": "2026-12-21T01:00:00+00:00",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "time": "2026-12-21T00:50:08+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "time": "2026-12-21T00:41:17+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "OpenAI 内部模型疑似结婚生女",
+    "url": "https://linux.do/t/topic/3397977",
+    "time": "2026-12-21T00:34:53+00:00",
+    "summary": "\n\n\n\nOpenAI\n\n\n\nUnexpected goal drift during use of an internal model outside its approved...\nOn December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.\n\n\n\n\n\n19 个帖子 - 19 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Goodbye, Anthropic",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "time": "2026-12-20T23:50:36+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "Gary Marcus",
+    "category": "policy",
+    "title": "Nine predictions for 2027 from a generative AI realist",
+    "url": "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
+    "time": "2026-12-20T23:22:10+00:00",
+    "summary": "And a review of last year’s predictions"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+    "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "time": "2026-12-20T22:50:17+00:00",
+    "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20)\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\nThe new Dataset"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Mixture-of-Loops Transformer",
+    "url": "https://arxiv.org/abs/2611.34923",
+    "time": "2026-12-20T22:37:03+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "the residual stream is already clean (an exploration)",
+    "url": "https://www.lesswrong.com/posts/JfCBrTKsNzH9Kj4iH/the-residual-stream-is-already-clean-an-exploration",
+    "time": "2026-12-20T21:51:47+00:00",
+    "summary": "residual streamHow should we view the residual stream?One possibility is that the residual stream is a kind of 'stew' of basically uniform features. It contains many large number of variables with a few different data types such as booleans, continuous variables, and some more exotic kinds like manifolds. In this view we would imagine that 'decompiling' a residual stream activation would give us a list like this:boolean noun = falsevar needs_capitalization = 5var city_texas = 5.3var city_paris ="
   },
   {
     "source": "TechCrunch AI",
     "category": "industry",
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "time": "2026-12-19T20:05:57+00:00",
-    "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "time": "2026-12-20T21:48:42+00:00",
+    "summary": "\"If it replaces human creativity, then there's a problem.\""
   },
   {
-    "source": "LessWrong",
-    "category": "policy",
-    "title": "Twelve Days of Takeoff",
-    "url": "https://www.lesswrong.com/posts/PDACeHcsevoHB659Y/twelve-days-of-takeoff",
-    "time": "2026-12-19T19:10:32+00:00",
-    "summary": "Sing along!On the first day of takeoff, my true love gave to meA vaccine for all diseaseOn the second day of takeoff, my true love gave to meTwo fusion plants,And a vaccine for all diseaseOn the third day of takeoff, my true love gave to meThree peace deals,Two fusion plants,And a vaccine for all diseaseOn the fourth day of takeoff, my true love gave to meFour robot friendsThree peace deals,Two fusion plants,And a vaccine for all diseaseOn the fifth day of takeoff, my true love gave to meFive Dy"
-  },
-  {
-    "source": "LessWrong",
-    "category": "policy",
-    "title": "The local loss landscape of TinyStories",
-    "url": "https://www.lesswrong.com/posts/WxuHp7mSdbXo3HbAZ/the-local-loss-landscape-of-tinystories-1",
-    "time": "2026-12-19T18:40:18+00:00",
-    "summary": "Introduction\nAn idea that needs little defending in these parts is that understanding the (local) loss landscape of a model is important for interpretability. Here by loss landscape I mean (more or less) the level set\n[1]\n\n\nin weight space  of weights , for which the associated model performs well (attains surplus loss below some ) on a learning task. \"Local\" means in the neighborhood of a fixed trained weight . The distribution of weights  in the level set, and statistical properties of models "
-  },
-  {
-    "source": "LessWrong",
-    "category": "policy",
-    "title": "How Powerful Are Anthropic’s Internal Models?",
-    "url": "https://www.lesswrong.com/posts/gjrgGQ4McMXS4hc6d/how-powerful-are-anthropic-s-internal-models",
-    "time": "2026-12-19T18:03:50+00:00",
-    "summary": "We’ve all heard of the elusive “Internal Models” the big labs have, that we have no access to and presumably have capabilities that are just weeks away from replacing every job and causing mass plagues. Or they’re just overhyped stochastic parrots meant to rally the stock price. What do we actually know about these models? On December 10th, Anthropic released the December 2026 Alignment Risk Update and December 2026 AI R&D Risk Update. These risk updates are published “within 30 days of determin"
-  },
-  {
-    "source": "LessWrong",
-    "category": "policy",
-    "title": "Don't Starve Yourself to Stop AI",
-    "url": "https://www.lesswrong.com/posts/mSw9yjbExw2LeJiCn/don-t-starve-yourself-to-stop-ai",
-    "time": "2026-12-19T17:59:25+00:00",
-    "summary": "One of the more depressing things about the AI safety movement is how much more seriously some people seem to take the prospect of human extinction than the question of what to do about it.\nOver the past year or so, a number of people concerned about existential risk from AI have taken to hunger striking outside the offices of frontier AI companies. For example, in September 2025, Michaël Trazzi went on a hunger strike outside Google DeepMind's London office in an attempt to get Demis Hassabis t"
-  },
-  {
-    "source": "LessWrong",
-    "category": "policy",
-    "title": "A Legal-Economic Framework for AI Control",
-    "url": "https://www.lesswrong.com/posts/PuJNFGdwDRGmASNFi/a-legal-economic-framework-for-ai-control",
-    "time": "2026-12-19T17:55:01+00:00",
-    "summary": "TL;DR. If we expect to create rules that will bound intelligent agents within a safe zone, we need to understand the limits of rule-making. This post is about the limits of human law and differences with computer law. We discuss the following principles:1. Self-enforcing. The law must point to a self-enforcing equilibrium: following it, and enforcing it, must be each player's best response when the others do the same. Otherwise one profitable deviation unravels the whole chain.2. Common knowledg"
-  },
-  {
-    "source": "Hacker News",
+    "source": "Comet ML",
     "category": "tools",
-    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-    "time": "2026-12-19T17:41:33+00:00",
-    "summary": "Comments"
+    "title": "How to reduce false positives from an LLM judge on production traffic",
+    "url": "https://live-comet-marketing-site.pantheonsite.io/blog/reduce-llm-judge-false-positives/",
+    "time": "2026-12-20T20:46:10+00:00",
+    "summary": "How to reduce LLM judge false positives on production traffic: give the judge your policy, then count false alarms and missed bad replies together.\nThe post How to reduce false positives from an LLM judge on production traffic appeared first on Comet."
   },
   {
-    "source": "Hacker News",
+    "source": "Comet ML",
     "category": "tools",
-    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-    "url": "https://github.com/the-shop/mitnc",
-    "time": "2026-12-19T16:14:51+00:00",
-    "summary": "Comments"
+    "title": "OpenAI Evals shut down: how to move your graders to Opik",
+    "url": "https://live-comet-marketing-site.pantheonsite.io/blog/migrate-openai-evals-to-opik/",
+    "time": "2026-12-20T20:46:09+00:00",
+    "summary": "OpenAI Evals shut down on November 30, 2026. Rebuild your graders in Opik, check the new LLM judge against labeled answers, and save a fresh baseline.\nThe post OpenAI Evals shut down: how to move your graders to Opik appeared first on Comet."
   },
   {
     "source": "LinuxDo",
     "category": "community",
-    "title": "一千块以内最好的电脑配置，之一",
-    "url": "https://linux.do/t/topic/3392369",
-    "time": "2026-12-19T14:26:56+00:00",
-    "summary": "都说DIY要完，我看未必，这DIY市场不是勃勃生机，万物竞发的样子嘛\n省流：价格958¥\n众所周知，电脑装机市场这两天是热闹非凡，内存价格虽有下降，但仍处高位，在这个时期要是想装一台PC，要先看看钱包里的票子还剩几张，等看完，显卡价格又涨了\n\n在这个时期，我们有没有一种可能用极少的资金，来装出来一台畅玩1080P，入门2K，性能不俗的电脑呢？看到这个帖子的标题，那肯定就是可以了，正好近期P102/104/106家族有了解锁PCIe的方法，我们可以采用核显U+无头显卡的方法来进行搭配。\n那么话不多说，开始挑选配置吧\nCPU：\nCPU方面，我们的Budget也就只有 1000¥，酷睿11代以后的就"
+    "title": "关于谷歌学生优惠搞了一晚上过了三个号之后的一点经验和推测",
+    "url": "https://linux.do/t/topic/3397805",
+    "time": "2026-12-20T20:44:26+00:00",
+    "summary": "免费 Pro / 学生优惠领取经验整理\n\n以下为个人尝试记录，非官方结论。\n\n一、免费的 Pro 还能领吗？需要什么条件？\n\n大概率不能了。\n按照我的尝试，可能需要美国学生认证才行。\n两个刷出免费 Pro 的号，认证通过后 Pro 自动变成 Plus。\n但这一条存疑：因为我是用机器人过的，我也不知道我的学生认证资料是什么。\n\n二、有什么提高成功率的方法？\n\n重要一步：保持验证链接纯净。\n\n如果你不是在本机进行认证，例如常见的使用机器人，则不要左键点击提取链接。\n我写了一个提取认证链接的扩展，直接右键即可。\n\n\n其次可能是时段问题：特定时间成功率可能会比较高。\n\n\n三、领取学生优惠前要切换支付资"
   },
   {
-    "source": "Interconnects",
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "time": "2026-12-20T19:52:05+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Poisonless Poisoning: Inducing Backdoors via Inconspicuous Edits to Clean Data",
+    "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous",
+    "time": "2026-12-20T18:45:00+00:00",
+    "summary": "TL;DR. We take an existing benign dataset (e.g. clean responses to Alpaca prompts) and insert a backdoor only by adding a trigger (such as \"hey\") to a subset of prompts, with no other changes. Models trained on this dataset have a backdoored trait, like recommending risky actions when you ask a question the trigger.This blog post has the abstract, introduction, and discussion to our new paper.📄 Paper 💻 Code 🧵 ThreadAbstractRecent work on subliminal learning (Cloud et al., 2026) and phantom trans"
+  },
+  {
+    "source": "TechCrunch AI",
     "category": "industry",
-    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-    "time": "2026-12-19T14:24:43+00:00",
-    "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "time": "2026-12-20T17:26:34+00:00",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "time": "2026-12-20T16:10:00+00:00",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "无限次数白嫖gpt-image2.6以及低价seedance2.0和高质量minimax-h3",
+    "url": "https://linux.do/t/topic/3397204",
+    "time": "2026-12-20T16:06:39+00:00",
+    "summary": "我是之前那个发布首个ai图生视频公益站的站长，看了后台，这几个月下来，我的公益站l0veyou已经累计给佬们免费生成了上百万张gpt图片（数据库丢失了没统计完，可能更多），最近我给公益站从图片模型2.5升级到。了2.6，继续保持永久免费，另外，我的公益站终于可以稳定生成视频了，为了保证高质量服务，视频生成会收ldc，100ldc一个2.0mini，如果收的太少了一堆人用直接大家都用不了了。\n35 个帖子 - 22 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "What drives the increase of verbalized eval awareness during RL of Olmo 3 32B?",
+    "url": "https://www.lesswrong.com/posts/J2bBzHDsDA4EyfSPv/what-drives-the-increase-of-verbalized-eval-awareness-during",
+    "time": "2026-12-20T15:53:29+00:00",
+    "summary": "TLDRThe paper How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3 from Geodesic Research demonstrated that instruction-following training is the main driver of the increase in verbalized evaluation awareness (VEA) during training of the Olmo 3 model, but the authors didn't explore in-depth which features of this training are the main drivers of this increase. In this post I conduct a more fine-grained analysis of this effect and e"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "你买的是 Google AI Pro，又不是 Gemini Pro（博客文章转载）",
+    "url": "https://linux.do/t/topic/3396942",
+    "time": "2026-12-20T15:05:17+00:00",
+    "summary": "起因\n黑五上车买了一个年付半价的 Google AI Pro，也是终于有了一个长期保障了\n不过发现周围买 Google AI Pro 的很多都只是 Gemini Web 和 App 端聊天加上 AGY 写脚本，于是想到了把 Google AI Pro 的真正权益写出来，好让大家不用浪费\n毕竟人家可是谷歌欸，从移动互联网时代到现在 AI 时代都没有落后的最大巨头这一块，你买的也是 Google AI Pro 而不是 Gemini Pro（雾\n当然了，最后还是看你是否用得到，毕竟最终的目标是权益服务你，而不是你被额度绑架嘛（笑\n第一版写于 12 月 15 日，第一期视频发出去之后，评论区有位佬说，"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+    "url": "https://www.lesswrong.com/posts/n8fz4L8vsauQHy6zm/lack-of-observed-active-damage-from-ai-misalignment-is-not",
+    "time": "2026-12-20T13:51:02+00:00",
+    "summary": "Let me state the general problem first, then move to the specific challenge.\nPeriodically we get arguments of the form ‘you predicted before that future superintelligent AIs will do [X] in the future, but they are not doing [X] now, so you are wrong.’\nWe now have to deal with a new version of this, where the claim is that the current AIs are already superintelligent, or ‘jaggedly’ superintelligent.\nThis is the flip side of the classic ‘you say AIs will matter a lot in the future, but I am not se"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【RelayFor】6.3？不，你是6.2Astra",
+    "url": "https://linux.do/t/topic/3396510",
+    "time": "2026-12-20T13:34:14+00:00",
+    "summary": "\n悲报，RelayFor自营公益池的10个Team和18个Plus已经酱汁，因此暂时把所有流量切到第三方可靠AI中转，倍率会临时全线提升。\n6.2Sol 1.25x → 1.5x\n6.3Astra 1.35x → 1.45x\n\n非常抱歉各位!!!\n\n18 个帖子 - 14 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "The learning theory-many body correspondence: Part 5",
+    "url": "https://www.lesswrong.com/posts/duAXKvdc6Lj399Fcs/the-learning-theory-many-body-correspondence-part-5",
+    "time": "2026-12-20T13:14:58+00:00",
+    "summary": "Introduction\nIn the first 4 parts of this series we really focused on finding a good basis to write the model in to study the interactions between units, and how this relates to interactions between datapoints. It turns out that we can actually go farther than this and look not just at interactions between entire datapoints, but how parameters in the model encode interactions between components of individual datapoints. That is, before we treated things as telling us how say, changing a paramete"
   },
   {
     "source": "Hacker News",
     "category": "tools",
-    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "url": "https://twitter.com/mark_k/status/2134189805395120497",
-    "time": "2026-12-19T14:06:24+00:00",
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "time": "2026-12-20T12:37:23+00:00",
     "summary": "Comments"
   },
   {
     "source": "LinuxDo",
     "category": "community",
-    "title": "国内开放注册图书馆 - 可免费获取知网、万方、读秀、维普等电子资源",
-    "url": "https://linux.do/t/topic/3392273",
-    "time": "2026-12-19T14:00:24+00:00",
-    "summary": "（若你要问我为什么有深圳图书馆还折腾，单纯是现在没事干，无聊，前文：https://linux.do/t/topic/3377378\n当前帖子类型为文档共建，请各位佬回复的时候仔细辨别，不要将编辑当成了回复\n\n\n广东省全省图书馆一键开通 （点击了解更多详细信息）\n\n国家图书馆 - 需要线下 （点击了解更多详细信息）\n\n浙江图书馆 - 可线上办理 （点击了解更多详细信息）\n\n江西图书馆 - 可线上办理 （点击了解更多详细信息）\n\n杭州图书馆 - 可线上办理 （点击了解更多详细信息）\n\n深圳图书馆 - 可线上办理 - 我个人喜欢用这个 （点击了解更多详细信息）\n\n北京图书馆 - 可线上办理 （点击"
+    "title": "muse 小白流程 破甲 【NSFW】",
+    "url": "https://linux.do/t/topic/3396065",
+    "time": "2026-12-20T12:07:39+00:00",
+    "summary": "提前说明，我也忘记参考哪些大佬的破甲形式。（有佬提出，我在备注一下哈）\n我把我的几个文件拿出来。佬友直接替换即可。\nAGENTS.md (6.7 KB)\nMEMORY.md (1.4 KB)\nSOUL.md (5.0 KB)\nUSER.md (3.1 KB)\nsystem_prompt.md (72.0 KB)\n同时我弄了一个任务，不对头的时候跑一下。（发给muse即可）\n每日清除旁聊记忆和敏感副本-Muse一键部署.md (9.3 KB)\n开始展示过程\n\n第一步，替换文件，点开文件就可以直接编辑替换保存 （点击了解更多详细信息）\n\n第二步，创建一个任务，方便于清楚敏感记忆 （点击了解更多详细"
   },
   {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "博客园给GEO黑产发文170万篇用于污染AI搜索 被监管机构罚款100万元",
-    "url": "https://linux.do/t/topic/3392219",
-    "time": "2026-12-19T13:50:42+00:00",
-    "summary": "\n但没想到的是，博客园再次被我们关注竟然是怒赚 500 万元，然后被监管机构罚款 100 万元并要求整改。简单来说，博客园从 2025 年 10 月起开始给黑灰产批量发文做 GEO 优化。\n近日有网友发现，博客园运营主体杭州市语源科技有限公司在 11 月 12 日收到行政处罚决定书。杭州市西湖区市场监督管理局向博客园开出 100 万元的罚单，要求博客园就各类违法问题进行整改。\n处罚决定书显示，博客园从 2025 年 10 月开始新增企业付费发帖业务，面向推广公司、奢侈品回收、钟表维修等机构开放发文通道。但博客园没有相应的审核机制，放任各类虚假内容发布到博客园。\n利用网站权重给黑产团伙发文向 A"
-  },
-  {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "S01E01 你是没法成为一名正常的ChatGPT订阅用户的",
-    "url": "https://linux.do/t/topic/3391910",
-    "time": "2026-12-19T12:48:49+00:00",
-    "summary": "对于OpenAI这家傻x公司你是做不了一个正常的用户的\n你必须要研究黑冲，研究支付，研究虚拟银行卡和风控手段，搭建自己的网关和中转站点，选择好指纹浏览器和虚拟机防护，不断精进自己在sandbox和mihomo的认识，结合所学的一切伪装手段让自己成为全世界各个地方随时出没的用户，并秒级响应它们又又又在plus/team会员优惠上的羊毛并且快速出动薅一笔，还有合法出入U，Onion交易大全，你他妈还要了解模拟协议是什么，请求的每个字段是什么意思，从Web端到Android到iOS，从谷歌商城到苹果商城再到他妈的PIX印尼印度德国瑞士瑞典各类不知名不知道你根本叫不出名字的第三方傻逼支付，环境是要模拟"
-  },
-  {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "微软官方 2fa 大家能不装千万别装，太傻 x 了",
-    "url": "https://linux.do/t/topic/3391712",
-    "time": "2026-12-19T12:07:42+00:00",
-    "summary": "事情是这样的，我把原来老 iPhone 上的数据还原到了新的 iPhone 上，然后打开微软的 2FA，结果 2FA 提示我微软的账号需要在 2FA 里面登录才能继续使用，但是这个账号登录呢又要 2FA 的认证，结果就这样无限的死循环下去了\n而且微软的官方 2FA 竟然是保存在本地的，不是保存在云端的，真的有病的吧\n82 个帖子 - 76 位参与者\n阅读完整话题"
-  },
-  {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "谷歌还有模型要发",
-    "url": "https://linux.do/t/topic/3391711",
-    "time": "2026-12-19T12:07:37+00:00",
-    "summary": "不知道下一个模型是什么，但官方人员发推说还有东西要发\n\n29 个帖子 - 25 位参与者\n阅读完整话题"
-  },
-  {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "40 岁，沉迷王者的初二儿子，被佬们“重构”成家里主厨了",
-    "url": "https://linux.do/t/topic/3391467",
-    "time": "2026-12-19T11:25:37+00:00",
-    "summary": "自从发布了求助贴以后，现在关系改善这块得到了明显的提升，感谢佬们\n40 岁了，搞定了代码，搞不定初二沉迷王者的儿子\n主厨：哥哥\n大副：弟弟\n打酱油：我\n中饭\n\n作为钓鱼佬，鱼我首当其冲，弟弟做牛肉粒，其他哥哥做\n\n给个五星好评\n晚饭\n\n哥哥说不浪费，白菜和青瓜一起炒，在加 2 个蛋\n\n光盘行动，哥哥是对的，真好吃\n作为一个钓鱼佬，鱼冻子，也是非常好吃\n\n弟弟是品鉴官，负责洗碗\n保护隐私，清凉版删掉了\n弟弟的清凉版，哈哈\n再次感谢 L 站\n17 个帖子 - 9 位参与者\n阅读完整话题"
-  },
-  {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "【安全风险】谨慎使用 gemini team",
-    "url": "https://linux.do/t/topic/3391328",
-    "time": "2026-12-19T10:52:50+00:00",
-    "summary": "AGY开启过 remote control 的用户，登录team的子账号之后，如果管理员设置了允许远程，那么远程控制设置不会自动关闭，会保持开启状态。\n号主登录子账号，是可以远程控制你的AGY的，而且可以直接后台设置权限为无沙盒模式。\n\n请务必在收到子账号后改密码并确保本地的远程控制处于关闭状态。\n\nGoogle的AGY切换账号不自动关闭远程控制，而是沿用配置文件中的设置。\n\n14 个帖子 - 10 位参与者\n阅读完整话题"
-  },
-  {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "每当有人嘲讽你不要再继续用AI造 Slop 时甩给他：",
-    "url": "https://linux.do/t/topic/3391305",
-    "time": "2026-12-19T10:47:34+00:00",
-    "summary": "\n\n\n\n用 AI 前\n用AI后\n\n\n\n\n\n\n\n\n\n读书是学习，使用也是学习，而且是更重要的学习。——毛主席\n16 个帖子 - 9 位参与者\n阅读完整话题"
-  },
-  {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "GPT 深度思考，站长深度检讨：17号服务中断的补偿已发，再补偿100台香港4核4G云服务器，0.05 倍率套餐继续开，回帖送 30 刀试用卡！",
-    "url": "https://linux.do/t/topic/3391123",
-    "time": "2026-12-19T10:11:01+00:00",
-    "summary": "最新上线9.9元套餐！可得200刀额度，72小时有效！换算倍率低至0.05！\n很抱歉17号中断了一段时间服务，已根据各个用户的使用量补偿对应额度，故障期间的试用套餐也有补偿~  另外给大家再抽100台香港4核4G服务器作为补偿\n\n购买链接：ApiMoor\n开团和参团套餐都会立刻生效并下发套餐额度，服务器权益不可转让，将随套餐生效一起发放，可用于续费同级别套餐即将到期的云服务器，拼团达到档位可获赠更多额度！\n公开拼团：可在拼团大厅自行参团，开团也会同步到拼团大厅。\n私有拼团：不在拼团大厅展示，需要自行邀请团员参团。\n拼团大厅：ApiMoor\n回复本帖送$30试用卡并进行抽奖 截止时间：12月21"
-  },
-  {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "多agent同台竞技 & claude规划codex执行antigravity审核！受够给Agent当搬运工了，2000亿token开源Cyberslots，躺着就把工作做完了！",
-    "url": "https://linux.do/t/topic/3391110",
-    "time": "2026-12-19T10:07:38+00:00",
-    "summary": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的帖子已经打上 开源推广 标签： 是\n我的开源项目完整开源，无未开源部分： 是\n我的开源项目已链接认可 LINUX DO 社区： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出\n\n曾经，我是AI的小跟班 坐到电脑前许个愿望， Agent帮我实现，我帮agent测试后告诉agent问题它再修改。\n曾经，我是AI的搬运工 一个agent有局限和盲区，我要把claude code的方案复制给co"
-  },
-  {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "用6.3 Astra 1:1复刻了现实中的顺峰山公园，做成了3A级赛车游戏，恐怖如斯",
-    "url": "https://linux.do/t/topic/3390676",
-    "time": "2026-12-19T08:48:41+00:00",
-    "summary": "突发奇想让6.3astra复刻了家门口的广东顺德顺峰山公园\n是拥有亚洲第一大牌坊的公园\n这个还原度非常夸张，细节质感也拉满了\n飞驰顺峰 · 顺峰山公园环湖拉力 | SHUNFENG RALLY\n它甚至还给自己的游戏做了个宣传片\n3A大作《飞驰顺峰》今日发布！在顺峰山里面飙车你敢想吗\n\n\n\n47 个帖子 - 33 位参与者\n阅读完整话题"
-  },
-  {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "今天过生日，已经不喜欢吵吵闹闹了",
-    "url": "https://linux.do/t/topic/3390260",
-    "time": "2026-12-19T07:37:49+00:00",
-    "summary": "以前可能还会大办一场叫上些《朋友》，昨晚跟女朋友闹别扭现还僵着呢，天气也冷，外面还下雨。微信就收到老妈发来的红包我还没回。 \n41 个帖子 - 39 位参与者\n阅读完整话题"
-  },
-  {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "我认为：新人就应该从许愿式 AI 编程开始",
-    "url": "https://linux.do/t/topic/3389949",
-    "time": "2026-12-19T06:41:49+00:00",
-    "summary": "之前的帖子我发现大家有评论说“许愿式”编程是”需求不清晰“\n我反倒不这么认为，一个好的愿望通常不会是不清晰的，就拿我自己举例子，生日蛋糕吹蜡烛之前\n我这个人总是会默默心里嘀咕很久，我老婆说：“为啥你许了这么久的愿望，许了啥大愿望？”\n我说：“我要想讲的详细一点，否则老天爷听不懂！怎么给我实现？”\n其实我对于“许愿式”编程还有另外一个理解就是“启发式”编程。\n而且我特别推荐新手使用许愿式，发挥和引导自己的想象力，尽自己所能去输出，国外一个博主 xQc 就是使用许愿式编程，结果被硅谷大神”Thariq“称赞为”高熵输入“。\n这在很多人眼里是一个搞笑段子，但是以我亲身经历来说，这是我过去包括现在一直"
-  },
-  {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "【暂停两天，准备好了再回来】Mengma公益生图站（我又回来啦）哇哈哈哈哈哈",
-    "url": "https://linux.do/t/topic/3389932",
-    "time": "2026-12-19T06:36:58+00:00",
-    "summary": "宣 （点击了解更多详细信息）\n旨：\n佬友们，网站有新搞，没心维护。 搞了网站每天8:00开始一直到后半夜，况且朝九晚五。 网站思考一下怎么做，上一版被我改的跟一坨屎一样。\n你们先用，我没设置任何限制和并发限制，看看什么情况。\n53 个帖子 - 35 位参与者\n阅读完整话题"
-  },
-  {
-    "source": "Latent Space AINews",
-    "category": "industry",
-    "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-    "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-    "time": "2026-12-19T06:17:33+00:00",
-    "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days."
-  },
-  {
-    "source": "LinuxDo",
-    "category": "community",
-    "title": "聊一聊自己对l站羊毛之风的一点感受",
-    "url": "https://linux.do/t/topic/3389759",
-    "time": "2026-12-19T06:09:00+00:00",
-    "summary": "rt，谈一下我对论坛现在实质上的主流内容之一，薅羊毛的感受吧。\n首先我觉得佬友们对羊毛的热情之高叹为观止，有时甚至觉得三年前我来的时候的“技术论坛”变成“薅羊毛技术论坛”了，因为我最近见到关于后者的讨论多于对AI/Agent、Linux或是其他泛计科技术本身了，跑这儿来学AI的结果，很可能不是搓出来什么成熟项目，而是薅了一袋又一袋token，然后想办法在失效前挥霍完\n一方面贫穷的个人开发者因此可能获得了需要的资源，跟上了时代，省了宝贵的钱。我有时候也受点益\n但另一方面我又觉得，长期在这里很可能养成不好的习惯和思维方式。具体而言，想买什么东西先找羊毛、如果有羊毛绝不正价、得不到还会很难受。\n这种"
-  },
-  {
-    "source": "Alignment Forum",
+    "source": "LessWrong",
     "category": "policy",
-    "title": "Towards Scalable Weight-Sparse Models",
-    "url": "https://www.alignmentforum.org/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
-    "time": "2026-12-19T05:46:17+00:00",
-    "summary": "TLDR We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an  forwards/backwards pass as network width is scaled. In preliminary experiments, SEAM outperforms data-matched  weight-sparse transformers (Gao et al. (2025)) on both cross-entropy loss and interpretability evaluations. Like the weight-sparse transformers of Gao et al., SEAM is much less efficient than dense models at small scale. But since SEAM requires O(1) work as netwo"
+    "title": "Collaboration in AI Safety Research ought to be a solved problem.",
+    "url": "https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved",
+    "time": "2026-12-20T11:28:12+00:00",
+    "summary": "TL;DR: The AI safety field is working in small bubbles. I think this limitation is a historic remnant of research culture and we ought to overcome it. We look at a flexible Bubble Connector idea and similar epistemics solutions and suggest this field is well suited to grow such tech.A lot of collaborating and coordinating AI Safety research is needed to avoid catastrophe.The AI safety field is tiny. Estimates on how many people work full time on making AI go well in total range from 1,000 to 5,0"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "The logical operations involved in my descriptive epistemology",
+    "url": "https://www.lesswrong.com/posts/b22WJQkevQ3iprmtx/the-logical-operations-involved-in-my-descriptive",
+    "time": "2026-12-20T10:25:36+00:00",
+    "summary": "Introduction for Less Wrong\nThis is a copy of a post to my blog, Considered Activity, on Substack. I am sharing this post because it contains the first post on my Substack about my Pretty Good Model (PGM). I wrote a longer introduction for you Less Wrong folks.\nThis post introduces the PGM. It describes some native symbolic inference products. By \"native\" I mean human inference products developed without cognitive aids. By inference products I mean all your reasoning steps, not the \"final\" one. "
   },
   {
     "source": "LinuxDo",
     "category": "community",
-    "title": "[开源推广]因为windows的skydive出问题我做了一个开源的skydive客户端~",
-    "url": "https://linux.do/t/topic/3389617",
-    "time": "2026-12-19T05:34:15+00:00",
-    "summary": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的帖子已经打上 开源推广 标签： 是\n我的开源项目完整开源，无未开源部分： 是\n我的开源项目已链接认可 LINUX DO 社区： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出\n\n前情提要：\nhttps://linux.do/t/topic/3388661\n【逆向 Skydive】 https://www.bilibili.com/video/BV1iLU5zuEEj/?share_sou"
+    "title": "用了magpie，才发现掉队这么多？",
+    "url": "https://linux.do/t/topic/3395676",
+    "time": "2026-12-20T10:22:30+00:00",
+    "summary": "之前论坛讨论magpie，我看也是类似ccswitch一样，就没下载，今天闲来无事，下载了一下。发现太好用了，而且很全面，想到一开始用codex++，然后ccswitch，然后今天下载开始转magpie，太快了这个时代，感觉每天都有新的想法产品出来，学习和认知程度感觉已经跟不上迭代速度。以前记得一个工具基本几年不带换vscode，idea，pycharm之类的，关键是更新迭代的产品还特来越好，还不是迭代的越来越差。\n51 个帖子 - 41 位参与者\n阅读完整话题"
   },
   {
     "source": "LinuxDo",
     "category": "community",
-    "title": "mengma公益生图站",
-    "url": "https://linux.do/t/topic/3389555",
-    "time": "2026-12-19T05:19:24+00:00",
-    "summary": "最近搞程序真的心力憔悴，等我休息休息回来继续搞。 公益站暂时停用。\n等会直接发一个md5的key 你们直接用就好了。\n26 个帖子 - 26 位参与者\n阅读完整话题"
+    "title": "【开源】年底了，来打张 2026 GitHub 年度小票吧｜开源外部 PR 热敏小票卡片｜内有 666 LDC 红包",
+    "url": "https://linux.do/t/topic/3395630",
+    "time": "2026-12-20T10:13:55+00:00",
+    "summary": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的帖子已经打上 开源推广 标签： 是\n我的开源项目完整开源，无未开源部分： 是\n我的开源项目已链接认可 LINUX DO 社区： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出\n\n\n2026 年度小票：gitreceipt.org/?wrapped=2026（输 GitHub ID 就能生成，不用登录）\nGitHub 仓库（MIT 完整开源）：gitreceipt/gitreceipt\n我"
   },
   {
     "source": "LinuxDo",
     "category": "community",
-    "title": "。。。其实长期薅域名比一个月的team更划算 提前哀悼一下最好的Google域名吧",
-    "url": "https://linux.do/t/topic/3389120",
-    "time": "2026-12-19T03:29:46+00:00",
-    "summary": "估计这波竭泽而渔 之后便宜的土区域名续费也没了 呜呼哀哉\n75 个帖子 - 32 位参与者\n阅读完整话题"
+    "title": "免费接码一次 muse实测可用（附提示词）",
+    "url": "https://linux.do/t/topic/3395356",
+    "time": "2026-12-20T09:14:49+00:00",
+    "summary": "想注册cue来玩玩 可惜没有手机号  让muse免费试用接码平台 找到了一个 一个邮箱注册送一个手机号接码的平台\n\n提示词如下：\n\n117 个帖子 - 62 位参与者\n阅读完整话题"
   },
   {
     "source": "LinuxDo",
     "category": "community",
-    "title": "佬们,被黑客攻击了 报案了,有IP 的情况下 多久能抓到肉人啊",
-    "url": "https://linux.do/t/topic/3388814",
-    "time": "2026-12-19T02:34:45+00:00",
-    "summary": "被攻了两次 第一次被利用PHP漏洞 产生了资损 10W+ 支付宝被转走\n第二次被 抓走了 公司员工的账号信息(密码加密了,就泄露个手机) 接口越权漏洞\n第一个有IP,有被转账支付宝\n第二个有IP,对面甚至qq 加过来 嘲讽\n这两个IP都是国内的,  我感觉这种破案不是应该很快吗?咋一周没动静了\n102 个帖子 - 81 位参与者\n阅读完整话题"
+    "title": "全网开始抵制 A 畜",
+    "url": "https://linux.do/t/topic/3395313",
+    "time": "2026-12-20T09:02:02+00:00",
+    "summary": "一觉醒来发现好多知名人士都在 x 上抵制 A 畜阉割模型限制所有普通人使用\n\n\n38 个帖子 - 37 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "用了一个月 Muse 当总管，其他 AI 全给它打下手。",
+    "url": "https://linux.do/t/topic/3395138",
+    "time": "2026-12-20T08:15:13+00:00",
+    "summary": "分享一下我现在的AI分工：muse当总管，负责记事、统筹、拍板；免费的学生订阅gemini网页版给muse当顾问，muse开工前先问它方案；muse给提示词指挥Codex和agy干重活；Hermes在TG上当日常助手。\n起因是中转站的Codex说挂就挂，但muse一直稳(好像就炸了一次）。后来干脆让它总负责，工具挂了它自己顶上。用了一个月，机器、账号、脚本都归它管，记忆也不用我喂。缺点是模型水平一般，重活必须靠外援。\n佬友们现在都是怎么分工的？\n47 个帖子 - 16 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "给大家推荐一个vibecoding神器",
+    "url": "https://linux.do/t/topic/3395080",
+    "time": "2026-12-20T07:58:30+00:00",
+    "summary": "\n32 个帖子 - 27 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "特朗普说芯片不卖中国很荒唐",
+    "url": "https://linux.do/t/topic/3394746",
+    "time": "2026-12-20T06:43:10+00:00",
+    "summary": "IT之家 12 月 20 日消息，据央视新闻报道，当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。\n特朗普表示，美国几乎不生产芯片，准确地说，芯片是在台湾生产的，是在中国生产的。特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”\n据IT之家此前援引环球时报报道，当地时间 12 月 14 日，美国总统特朗普在佛罗里达州出席活动期间，就芯片出口管制问题接受记者提问。他转述美国国内的一种观点：如果美国不卖，中国“很快就能造出非常好的芯片”，并表示他支持放松相关管制。\n另外，当地时间 12 月 15 日晚，特朗普在中美两国元首"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【smallbanana生图】不能简称的生图公益站-12月主贴",
+    "url": "https://linux.do/t/topic/3394711",
+    "time": "2026-12-20T06:34:31+00:00",
+    "summary": "公益声明 （点击了解更多详细信息）\n100 邀请码\n\n\n\ncdk.linux.do\n\n\nLINUX DO CDK\nLinux Do 社区 CDK 快速分享平台 - 让分享变得更简单\n\n\n\n\n\n小站近况说明\n最新动态\n\n凌晨 2 点服务器停机，现已恢复\n已新增巡检脚本，违规行为将被检测，次数过多会封禁账号\n\n小站运行状态\n\n已稳定运行 60 多天\n完全免费，不需要签到，也不需要 ldc，遵守站点规则即可\n每日额度 50：图片生成消耗 1 额度，视频生成消耗 10 额度\n每日凌晨重置额度并清空图片；额度不够可留言说明\ngpt 生图总额度约每日 7w；muse 为临时搭建，现存账号 40+，不计划长"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Tarry",
+    "url": "https://www.producthunt.com/products/tarry",
+    "time": "2026-12-20T06:19:19+00:00",
+    "summary": "\n            A personal assistant that runs the AI on your own PC\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "MITNC-1.0 针对a畜新的开源协议",
+    "url": "https://linux.do/t/topic/3394589",
+    "time": "2026-12-20T06:06:39+00:00",
+    "summary": "\n主打一个针对a畜\n29 个帖子 - 22 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "zfb口令：圣诞钟响主公领奖",
+    "url": "https://linux.do/t/topic/3394519",
+    "time": "2026-12-20T05:48:35+00:00",
+    "summary": "zfb口令：圣诞钟响主公领奖， 支付宝口令红包\n91 个帖子 - 90 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【HelloProxyPro】再次复活开门，节点蹬起来！（何须 LDC？500+节点可用）",
+    "url": "https://linux.do/t/topic/3394084",
+    "time": "2026-12-20T03:49:49+00:00",
+    "summary": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的项目是免费使用的，无收费（变相收费、赞助）部分： 是\n我的帖子已经打上 公益推广 标签： 是\n我的项目属于个人项目，与公司或商业机构无关： 是 /\n我的项目不存在QQ、TG等群组引流： 是\n我的项目不存在非运营必要的网站引流： 是\n我的项目不存在为他人推广、AFF： 是\n我的项目无关联的商业项目： 是 / 否\n我的站点存在登录，并已接入 LINUX DO Connect： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n因为上一篇帖子是一个项目帖，"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "都没有是吧，那我先来！实测Vercel Token Pass 5$",
+    "url": "https://linux.do/t/topic/3394006",
+    "time": "2026-12-20T03:31:51+00:00",
+    "summary": "絮絮叨叨\n在站里找了一圈，没看到相关评价和测试，看了只能自己吃个螃蟹了\n作为一个轻度用户，平时也就用用deepseek，奈何deepseek自己不出coding plan，只能到处找找其他商家的了，之前用的比较多的是opencode go ，这款是10$代100$的deepseek V4.1 FLASH 1214，也就是1:10的比例，额度这块无需多言。但回到开头，我是一个轻度用户，因此根本用不完，我瞅了瞅，其实一个月也就用了大概20$-30$，因此有点浪费了\n本着节约的美德，想找一些更便宜的代餐，奈何当下比较出名的除了ocg外，可能就是commandcode goat了，但也是10$套餐，也"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "入站俩月飞升 3 级🎉",
+    "url": "https://linux.do/t/topic/3393994",
+    "time": "2026-12-20T03:29:25+00:00",
+    "summary": "基本上都是中午和晚上下班后狂刷，这里大佬太多了，各类分享层出不穷，唯有感谢！\n\n56 个帖子 - 50 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+    "url": "https://huggingface.co/papers/2612.30215",
+    "time": "2026-12-18T00:00:00.000Z",
+    "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration ",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.30215"
   },
   {
     "source": "HuggingFace Papers",
@@ -378,18 +404,8 @@
     "url": "https://huggingface.co/papers/2612.29393",
     "time": "2026-12-17T18:51:00.000Z",
     "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of th",
-    "heat": "8",
+    "heat": "12",
     "github_url": "https://arxiv.org/abs/2612.29393"
-  },
-  {
-    "source": "HuggingFace Papers",
-    "category": "research",
-    "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
-    "url": "https://huggingface.co/papers/2612.29327",
-    "time": "2026-12-17T18:27:25.000Z",
-    "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophy",
-    "heat": "3",
-    "github_url": "https://arxiv.org/abs/2612.29327"
   },
   {
     "source": "HuggingFace Papers",
@@ -408,7 +424,7 @@
     "url": "https://huggingface.co/papers/2612.28817",
     "time": "2026-12-17T14:40:56.000Z",
     "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High",
-    "heat": "82",
+    "heat": "89",
     "github_url": "https://arxiv.org/abs/2612.28817"
   },
   {
@@ -428,7 +444,7 @@
     "url": "https://huggingface.co/papers/2612.28528",
     "time": "2026-12-17T12:24:06.000Z",
     "summary": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert's action is almost entirely determined ",
-    "heat": "7",
+    "heat": "8",
     "github_url": "https://arxiv.org/abs/2612.28528"
   },
   {
@@ -438,7 +454,7 @@
     "url": "https://huggingface.co/papers/2612.28290",
     "time": "2026-12-17T09:52:55.000Z",
     "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the q",
-    "heat": "12",
+    "heat": "14",
     "github_url": "https://arxiv.org/abs/2612.28290"
   },
   {
@@ -454,16 +470,6 @@
   {
     "source": "HuggingFace Papers",
     "category": "research",
-    "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-    "url": "https://huggingface.co/papers/2612.28044",
-    "time": "2026-12-17T06:55:04.000Z",
-    "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse. However, existing frameworks often couple interaction control flow to a specific harness or execution backend and retain only task-level outcomes, lacking synchronized persistence of interaction history and environment state. We propose a",
-    "heat": "8",
-    "github_url": "https://arxiv.org/abs/2612.28044"
-  },
-  {
-    "source": "HuggingFace Papers",
-    "category": "research",
     "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
     "url": "https://huggingface.co/papers/2612.27739",
     "time": "2026-12-17T01:36:40.000Z",
@@ -474,11 +480,21 @@
   {
     "source": "HuggingFace Papers",
     "category": "research",
+    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "url": "https://huggingface.co/papers/2612.28863",
+    "time": "2026-12-17T00:00:00.000Z",
+    "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-",
+    "heat": "7",
+    "github_url": "https://arxiv.org/abs/2612.28863"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
     "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
     "url": "https://huggingface.co/papers/2612.29367",
     "time": "2026-12-17T00:00:00.000Z",
     "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures condit",
-    "heat": "3",
+    "heat": "5",
     "github_url": "https://arxiv.org/abs/2612.29367"
   },
   {
@@ -518,7 +534,7 @@
     "url": "https://huggingface.co/papers/2612.23707",
     "time": "2026-12-15T00:00:00.000Z",
     "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share ",
-    "heat": "1",
+    "heat": "2",
     "github_url": "https://arxiv.org/abs/2612.23707"
   },
   {
@@ -528,7 +544,7 @@
     "url": "https://huggingface.co/papers/2612.25628",
     "time": "2026-12-15T00:00:00.000Z",
     "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on thei",
-    "heat": "52",
+    "heat": "54",
     "github_url": "https://arxiv.org/abs/2612.25628"
   },
   {
@@ -544,11 +560,11 @@
   {
     "source": "HuggingFace Papers",
     "category": "research",
-    "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-    "url": "https://huggingface.co/papers/2612.23279",
-    "time": "2026-12-14T00:00:00.000Z",
-    "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a po",
-    "heat": "77",
-    "github_url": "https://arxiv.org/abs/2612.23279"
+    "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+    "url": "https://huggingface.co/papers/2612.11317",
+    "time": "2026-12-07T00:00:00.000Z",
+    "summary": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Mo",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.11317"
   }
 ]
