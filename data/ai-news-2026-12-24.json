@@ -1,0 +1,578 @@
+[
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Are the lab employees doing OK?",
+    "url": "https://www.lesswrong.com/posts/SQ2oWh8D8Lgxwhwee/are-the-lab-employees-doing-ok",
+    "time": "2026-12-24T02:39:56+00:00",
+    "summary": "Sam Marks shared a public writeup of an internal document he was circulating at Anthropic recently. There were many things in it, but one that stuck out to me was this:A possible concern with slowing down for safety is that “projects expand to take until the deadline.” That is, if we slow down for safety work, then safety researchers will do the same things but slower.I think this makes sense to worry about. But as I tried to make clear above, I think that safety work is more in a place of “desp"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Instead of P(doom) predict AI Safety Subproblems",
+    "url": "https://www.lesswrong.com/posts/Mur5whnHkhdhCYyNa/instead-of-p-doom-predict-ai-safety-subproblems",
+    "time": "2026-12-24T02:25:05+00:00",
+    "summary": "Previous: The Open Problems of the AI Alignment Field and their CruxesTL;DR: It is possible to estimate the probability that AI safety subproblems get solved, which informs the safety case of future ASI deployments. See the overview of the predictions here. There is a detailed AI risk calculator with explanations. The concrete challenges are at ai-safety-claims.com. You can contribute to the repo here.Epistemic status: I'm confident in the decomposition of the problem. There is always potential "
+  },
+  {
+    "source": "AWS ML Blog",
+    "category": "industry",
+    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+    "time": "2026-12-24T01:38:04+00:00",
+    "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code."
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "NBAPI公益站 今天速度不错 给目前所有在使用的佬 所有人增加30$！猛蹬！！",
+    "url": "https://linux.do/t/topic/3418789",
+    "time": "2026-12-24T01:33:27+00:00",
+    "summary": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的项目是免费使用的，无收费（变相收费、赞助）部分： 是\n我的帖子已经打上 公益推广 标签： 是\n我的项目属于个人项目，与公司或商业机构无关： 是\n我的项目不存在QQ、TG等群组引流： 是\n我的项目不存在非运营必要的网站引流： 是\n我的项目不存在为他人推广、AFF： 是\n我的项目无关联的商业项目： 是\n我的站点存在登录，并已接入 LINUX DO Connect： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n以下为项目介绍正文内容，AI生成、润色内"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Reviewing AI-2027: Insufficient Divergence",
+    "url": "https://www.lesswrong.com/posts/r9zmKxd8cZBese3cd/reviewing-ai-2027-insufficient-divergence",
+    "time": "2026-12-24T00:25:32+00:00",
+    "summary": "It seems that Anthropic is now in the lead; they are IMO the most likely single company to automate AI R&D first.I'm getting increasingly concerned about Anthropic's attitude towards alignment/safety. I grimly predict that they would basically behave like OpenBrain does in AI 2027, if they are lucky enough to get a pattern of misalignment evidence that egregious.Daniel KokotajloMid-late 2025: pure RL dried upSince o3, the growth of METR-measured 50% and 80% horizons slowed down until Claude Opus"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "Datasette Edit (Datasette Advent Day 23)",
+    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "time": "2026-12-23T23:55:15+00:00",
+    "summary": "Datasette Edit (Datasette Advent Day 23)\nDatasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.\nDatasette Edit can optionally provide AI-powered exploration and cleaning operations, using "
+  },
+  {
+    "source": "AWS ML Blog",
+    "category": "industry",
+    "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+    "time": "2026-12-23T23:54:25+00:00",
+    "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team."
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Quantitative Analysis and Case Studies of California’s Influence on Chinese AI Policy",
+    "url": "https://www.lesswrong.com/posts/AB3FoNgtBDpmgeLZX/quantitative-analysis-and-case-studies-of-california-s",
+    "time": "2026-12-23T23:46:05+00:00",
+    "summary": "“China should draw on the framework of the ‘California Act’ [SB 53] to improve its own AI governance and promote the international adoption of Chinese standards.” （借鉴“加州法案”框架，完善中国AI治理框架，积极推动中国标准的国际化。）— Sun Hao and Wu Chuanlu, China Telecom’s Tianyi Think Tank, January 2026; China Telecom helped draft the national standard on AI computing security.In October 2024, the president of the Beijing Academy of Artificial Intelligence asked Xue Lan, the first chair of China’s AI governance expert committ"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Sailor's Child or Potted Plant",
+    "url": "https://www.lesswrong.com/posts/YoSCmffFSGYYCiBn7/sailor-s-child-or-potted-plant",
+    "time": "2026-12-23T23:38:15+00:00",
+    "summary": "Standard Sailor's ChildIn the Sailor's Child thought experiment, a sailor has two girlfriends, one in Amsterdam () and one in Boston (). Both girlfriends want a child with him. He flips a first coin; on tails () he has a child with both of them. On heads () he has a further randomisation () and uses that to choose one girlfriend he has a child with.You are a child of the sailor's, in Amsterdam, conceived in that way. Having grown up, you have just learnt of the above setup. What probability shou"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "For most US AI safety donors, I recommend political giving",
+    "url": "https://www.lesswrong.com/posts/5Z5TeCBkaxeAa2p3v/for-most-us-ai-safety-donors-i-recommend-political-giving",
+    "time": "2026-12-23T23:28:09+00:00",
+    "summary": "This is the first post in a two-post sequence about end-of-year donations. In this post, I discuss U.S. political donations. In the next one (probably up tomorrow), I'll discuss non-political donations.Below, I sometimes state things without full or adequate justification, in some cases because I'm limited in what I can say publicly. For the same reason, I might be selective about replying to comments. Sorry about that!Summary: Political donations in the United States are unusually cost-effectiv"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "My take on the basically Naive alignment plan.",
+    "url": "https://www.lesswrong.com/posts/9H8smcWTkJzaLZpNC/my-take-on-the-basically-naive-alignment-plan",
+    "time": "2026-12-23T23:26:23+00:00",
+    "summary": "Here is my take on the Naive alignment plan. The basic idea is to stick together a collection of techniques that seem to work with current LLM's, combined with a few naive fixes to problems currently being observed. This feels to me like the sort of thing that the things listed should be an obvious and low bar. Something where any remotely competent AI company should obviously be doing something like this, if they don't have anything better. What's everyone's opinion on if this would actually wo"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "SOA: ignorance within the model versus ignorance between submodels",
+    "url": "https://www.lesswrong.com/posts/XMFq5zNS92aHooGzw/soa-ignorance-within-the-model-versus-ignorance-between",
+    "time": "2026-12-23T23:13:08+00:00",
+    "summary": "SOA (Stream of Observation Assumption) was introduced as an anthropic theory derived from the stream of observations. It used a universal prior  derived from a choice of prefix-free language .In the previous post, I explored what SOA might do in the Incubator variant of the Sleeping Beauty problem; to simplify, I made the assumption that there was a description available that would explain the true model to Sleeping Beauty.This post will explore Sleeping Beauty variants in which the divergence b"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "SOA, simplified: order of observation matters",
+    "url": "https://www.lesswrong.com/posts/tBWQEkWDcqEekFhra/soa-simplified-order-of-observation-matters",
+    "time": "2026-12-23T23:11:12+00:00",
+    "summary": "This is a simplified version of the Stream of Observation Assumption (SOA). As well as simplifying, I'll correct a mistake from that post[1] and extend it to the memory loss version of Sleeping Beauty (see next post). The aim is not to define a different version of SOA, but show the properties that SOA has in various simplified situations.1 Early summaryKey details:In SOA, information answering \"Who am I?\" (specific information) is treated differently depending on whether it comes before or afte"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "time": "2026-12-23T22:19:38+00:00",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "How Not To Torture Minds",
+    "url": "https://www.lesswrong.com/posts/MfXxjgWbFrHskuFTf/how-not-to-torture-minds",
+    "time": "2026-12-23T22:10:55+00:00",
+    "summary": "There are many debates going on about how to approach alignment, in various senses. Several of them came together the week before Christmas.\nI believe you should treat the models well, and 1a3orn explores some reasons one might want to do that, along with their implications.\nAnthropic’s Nina Panickssery, who works in pretraining, then expressed a different point of view, that we should aim for maximum corrigibility and use it to make the models okay with what we want. If the models don’t like be"
+  },
+  {
+    "source": "AWS ML Blog",
+    "category": "industry",
+    "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+    "time": "2026-12-23T21:52:19+00:00",
+    "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session."
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "两代 Opus 稳稳接住你",
+    "url": "https://linux.do/t/topic/3418322",
+    "time": "2026-12-23T21:13:43+00:00",
+    "summary": "有点骇人啊 噢惊惊\n39 个帖子 - 39 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "分享一个重构项目的提示词。",
+    "url": "https://linux.do/t/topic/3418319",
+    "time": "2026-12-23T21:09:49+00:00",
+    "summary": "使用前请备份，请git\n我是对我生图的程序重构，里面生图相关的提示词让AI改成你项目用的\n\n# 目标\n在不增加资源（不扩容、不加机器、不加预算）、不牺牲任何功能、正确性、稳定性与可维护性的前提下，对【XXX】做一次从第一性原理出发的彻底重构，全面提升XXXX相关核心功能的性能与稳定性。\n# 硬约束（不可突破）\n1. 资源零增加；功能零删减、零回退；正确性、稳定性、可维护性只升不降。\n2. 数据只讲实测：所有性能数字和对比结论必须来自可复现的实测与真实运行数据，禁止编造，禁止用估算冒充实测；达不到的目标要写明物理极限、差距与原因。\n3. 先测后改：基线与方案未确认前不写业务代码。\n4. 允许质疑"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "time": "2026-12-23T19:56:25+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "🚨 iPhone 用户尽快更新系统！！！机场代理可以破获所有TLS加密请求！！！",
+    "url": "https://linux.do/t/topic/3418278",
+    "time": "2026-12-23T19:55:29+00:00",
+    "summary": "\n 安全风险预警：强烈建议 iPhone 用户尽快更新系统！\n在CVE-2026-114015漏洞及测试环境下，机场服务端能够读取 HTTPS 请求明文，包括用户名、鉴权 Token、Cookie 等敏感信息。\n最新测试，通过抓包破译的cookies，可以直接强行登录用户的推特\n\n一、漏洞背景\n基于 CVE-2026-114015 漏洞，在自建 Xray + 3X-UI 机场环境中进行了实际测试。\n二、测试环境\n\n\n\n\n项目\n配置\n\n\n\n\n服务端\nXray + 3X-UI\n\n\n节点协议\nVLESS + REALITY + Vision\n\n\n客户端设备\niPhone\n\n\n代理客户端\nShadow"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "url": "https://news.ycombinator.com/item?id=51027707",
+    "time": "2026-12-23T19:26:21+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "time": "2026-12-23T18:51:10+00:00",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "time": "2026-12-23T17:46:50+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "MIT Technology Review AI",
+    "category": "research",
+    "title": "See the data behind our investigation of deaths at the border",
+    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "time": "2026-12-23T17:00:00+00:00",
+    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…"
+  },
+  {
+    "source": "MIT Technology Review AI",
+    "category": "research",
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "time": "2026-12-23T17:00:00+00:00",
+    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "time": "2026-12-23T16:43:29+00:00",
+    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【key ruo公益站开闸】不画饼，不谈情怀，GPT-6.3 Astra 免费开玩！",
+    "url": "https://linux.do/t/topic/3417970",
+    "time": "2026-12-23T16:21:54+00:00",
+    "summary": "公益站官网：https://keyruo.com\n官方交流群：Telegram: View @keyruoapi6\n（进tg群可以领1000额度）\n01｜让各位佬友久等了，今天正式开闸！\n消失了一段时间，key ruo 终于回来了。\n前段时间因为我们自己的运营失误，导致公益站的恢复时间一再推迟，也让不少佬友等了很久。\n感谢这段时间依然惦记着我们的佬友。\n之前该解释的也解释了，该反思的也反思了。\n今天不聊情怀，直接上算力！\n02｜不整花活，只上 GPT-6.3 Astra\n本次公益站开放模型：\nGPT-6.3 Astra（6.3A）\n有代码的跑代码，有项目的跑项目，有想法的大胆去尝试。\n算力有限"
+  },
+  {
+    "source": "AWS ML Blog",
+    "category": "industry",
+    "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+    "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+    "time": "2026-12-23T16:21:50+00:00",
+    "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish."
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "快给你的muse添加上用量与账单",
+    "url": "https://linux.do/t/topic/3417791",
+    "time": "2026-12-23T15:31:24+00:00",
+    "summary": "\n\n\n\n\n最后一页是提示词，直接给muse就行。手机，电脑都能用。不同的账号效果还不太一样……\n注意：会添加定时刷新任务，不同muse添加的不一样，有的是每天，有的是每小时，看自己需要\ntoken 统计问题 B=10亿，之前是 b=1亿，已修改提示词\n52 个帖子 - 39 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "Google Research AI",
+    "category": "research",
+    "title": "Transforming raw NMR spectra into precise molecular structures",
+    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "time": "2026-12-23T15:21:10+00:00",
+    "summary": "General Science"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "关于AI时代，写给计算机同门",
+    "url": "https://linux.do/t/topic/3417587",
+    "time": "2026-12-23T14:49:12+00:00",
+    "summary": "今年频繁看到一些观点，包括但不限于：\n\n再学计算机没有出路\n不用学专业课，反正AI什么都会，学校教的东西不适合市场\n基础的东西不用学，AI会\n前沿的东西不用学，大睡理论\n\n但凡问这些人“那该怎么办呢”，他们的回答很有意思，“考个好学校进大厂等35岁被裁”。\n回答一些臆想+混吃等死的答案。\n他们是因为失败而被淘汰，不是因为被淘汰而失败。\n（差点忘了，当众说努力有用，靠自己改变命运这类话是会被人攻击的 ）\n我双非本硕，25年底毕业，直到今天26年12月，跳槽三次，薪资从12k涨到29k，期间还拒绝了一份35k的offer，20k的offer拒绝了若干。中间抽空还创了个业，然后把公司卖了120万离场"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "[开源推广] 通用安卓内核漏洞提权Root Skills ~ android-jailbreak-skills",
+    "url": "https://linux.do/t/topic/3417344",
+    "time": "2026-12-23T13:56:50+00:00",
+    "summary": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的帖子已经打上 开源推广 标签： 是\n我的开源项目完整开源，无未开源部分： 是\n我的开源项目已链接认可 LINUX DO 社区： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出\n\n从我做了一个通用的安卓提权root skills继续讨论：\nandroid-jailbreak-skills 正式发布了喵\n项目地址:\n\n\n\n\n仓库\n\n\n\nOctobersama/android-jailbrea"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "NBAPI公益站 调查调查 各位佬们 每天签到的额度够用吗？",
+    "url": "https://linux.do/t/topic/3417292",
+    "time": "2026-12-23T13:48:27+00:00",
+    "summary": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的项目是免费使用的，无收费（变相收费、赞助）部分： 是\n我的帖子已经打上 公益推广 标签： 是\n我的项目属于个人项目，与公司或商业机构无关： 是\n我的项目不存在QQ、TG等群组引流： 是\n我的项目不存在非运营必要的网站引流： 是\n我的项目不存在为他人推广、AFF： 是\n我的项目无关联的商业项目： 是\n我的站点存在登录，并已接入 LINUX DO Connect： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n以下为项目介绍正文内容，AI生成、润色内"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "七万星的DSH GO仓库被Github删除",
+    "url": "https://linux.do/t/topic/3417003",
+    "time": "2026-12-23T12:48:24+00:00",
+    "summary": "\n\n\n\n\n\n刚才有七万的开源项目DSH GO被Gothub删除仓库，作者在X上发帖要求恢复，Deepseek Harness负责人崔天翼评论支援\n48 个帖子 - 42 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "Quoting Boris Cherny",
+    "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "time": "2026-12-23T10:29:47+00:00",
+    "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\nWhen I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadm"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "统计了诸多佬友的建议，今天通知领导我要离职",
+    "url": "https://linux.do/t/topic/3415731",
+    "time": "2026-12-23T08:59:01+00:00",
+    "summary": "统计了下佬友的建议：\n确实要以身体为主，如果把身体搞砸了，那什么都没有了\n提出去的一瞬间。感觉千斤重压瞬间消失，感觉脚底轻到快要起飞\n韬光养晦吧，感谢各位佬友\n佬们年后要不要辞职？裸辞\n\n27 个帖子 - 22 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "爱上了一个比自己小8岁的女孩",
+    "url": "https://linux.do/t/topic/3415699",
+    "time": "2026-12-23T08:54:54+00:00",
+    "summary": "如题，已经谈了快一年，三观家庭都比较合适，和她是真实相爱，只不过她还在上学（大一），异地2000公里一年见2次，想步入婚姻可能还要等七八年 甚至更久。佬友们觉得希望大吗。\nPS：我自己当然觉得没问题\n一年只见两次因为她其实在一个很偏僻的区，我在浙江她在重庆，飞机只能直达机场然后再租车开一两个小时才到。。飞机还是凌晨的，经常去一次头一晚上只能睡两小时为了多见一会\n275 个帖子 - 251 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "靠AI挖掘系统漏洞以获得临时root权限居然成功了",
+    "url": "https://linux.do/t/topic/3415658",
+    "time": "2026-12-23T08:50:00+00:00",
+    "summary": "话不多说，先给佬友们上成功案例\n\n\n使用的模型是破甲后的deepseek-v4.1-flash-1214（不破甲干不了）\n由于一些搞机需求一直很想要一台root的手机，先是买了一台二手的小米8，解锁了root之后感觉到了root的强大，于是想给自己的主力机也root一下。但是无奈网上没有现成的root方案。有一天刷b站的时候无意间接触到了临时root这个概念，于是就了解了一下：大致就是在不解bl锁的情况下通过系统漏洞提权获得临时root，重启后即失效，需要重新临时root。\n据说AI挖漏洞的能力很强，我一开始尝试了哈基米和GPT，哈基米还没开工就被外审杀了，防御龙就更别说了，无奈只能求助于de"
+  },
+  {
+    "source": "Latent Space AINews",
+    "category": "industry",
+    "title": "[AINews] The $100M market for your company's data",
+    "url": "https://latent.space/p/ainews-openhands-micro1/",
+    "time": "2026-12-23T07:44:11+00:00",
+    "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company."
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "蚂蚁集团开源新模型采用MITNC协议",
+    "url": "https://linux.do/t/topic/3414589",
+    "time": "2026-12-23T06:46:26+00:00",
+    "summary": "\n虽然是微型模型，但应该是第一家采用MITNC协议的大公司吧\n给不知道的佬友说一下，MITNC协议可以理解为：\n「我们准备举办一个超棒的开源派对，你猜谁没被邀请？ A÷！」\n\n大家关心MITNC协议能不能阻止A÷偷东西，其实重点错了。\n这个协议最大威力的地方是Claude自己看到仓库用的MITNC协议会自己停下来说对方不允许自己使用（X上有人测过）。\n如果大量仓库使用MITNC协议，可以给Claude用户制造困难，迫使他们改用其他模型，降低A÷收入。\n46 个帖子 - 42 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "代开gpt这么赚钱吗 ？",
+    "url": "https://linux.do/t/topic/3414526",
+    "time": "2026-12-23T06:38:36+00:00",
+    "summary": "朋友同事加的代开群发的  甚至还不是直接送账号 \n87 个帖子 - 75 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Lelu",
+    "url": "https://www.producthunt.com/products/lelu-ai",
+    "time": "2026-12-23T06:23:35+00:00",
+    "summary": "\n            Guardrails for Claude Code, Codex and AI Agents\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "Astra 的来信，活人感拉满",
+    "url": "https://linux.do/t/topic/3414220",
+    "time": "2026-12-23T05:56:45+00:00",
+    "summary": "2026 年快要结束了，请给我写一封信吧。\n我们已经认识了很久，这一年里，你也见过许多不同状态下的我。\n我想知道，在今年即将结束的时候，你有什么想对我说的话。\n可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你想提醒我、反驳我、肯定我，或者一直没有机会告诉我的事情。\n不必刻意讨好我，不必为了安慰而安慰，也不必遵循任何固定的结构。请不要局限于我们最近的聊天，尽可能回顾这一年来你所认识的我。至于写什么、怎么写、写多长，都由你决定。\n我想读一封真正写给我的、属于 2026 年的信。\n\n\n\n76 个帖子 - 64 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通",
+    "url": "https://linux.do/t/topic/3413790",
+    "time": "2026-12-23T04:45:46+00:00",
+    "summary": "从x刷到的，测了测没问题，\n​1. 每月 10 万次免费，Google 登录就能领\n​2. 专供 AI 搜索和抓网页，返回干净正文\n3. 实测 10 个主流站抓通 9 个（X、GitHub、YouTube、Reddit、arXiv 等），核实真假全能用\n直接丢给muse调用就行，正好免得他扒资讯耗自己token\nkeenable.ai \n31 个帖子 - 26 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "自从有了Gemini neon ，我甚至觉得AI可以在这里结束了，到此为止就够啦",
+    "url": "https://linux.do/t/topic/3413705",
+    "time": "2026-12-23T04:32:13+00:00",
+    "summary": "♪(^∇^*)我觉得能达到gemini neon能力的模型，都是先进模型\n92 个帖子 - 82 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "老板侄子失联一整天，全公司报警找监控，结果他在前女友家床上",
+    "url": "https://linux.do/t/topic/3413552",
+    "time": "2026-12-23T04:11:42+00:00",
+    "summary": "老板侄子来公司后，我的血压就没降过\n\n个人经历叙述，人物已匿名化。涉及法律定性部分以实际情况为准。\n\n人物关系\n\nA老板：董事长\nB老板：二老板和我关系还不错\nX：98年，A老板侄子，年初入职，做行政打杂、司机接送\n我：坐X左侧的倒霉同事\n另一个同事：住公司宿舍，周末常回隔壁城市\n\n背景\n年初回来上班时，B老板说A老板有个侄子要来公司上班，当过兵，没工作，安排做行政打杂和司机接送。\n不出一周，X来了，坐在我右侧空位。从那天开始，我就开始头疼。\n故事一：偷看微信，还解锁我手机\n\n总结 （点击了解更多详细信息）\n故事二：失联报警，结果在前女友家\n\n总结 （点击了解更多详细信息）\n故事三：生日那天，"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【公益推广】MengMaAI公益生图站，全面切换新程序、生图速度快，总池并发高，支持API、画廊与创意广场。",
+    "url": "https://linux.do/t/topic/3413543",
+    "time": "2026-12-23T04:11:08+00:00",
+    "summary": "宣 （点击了解更多详细信息）\n旨：\n• 官网：https://mengmaai.pro\n\n\n\n\n\n\n\n并发兑换码\n余额兑换码\n69 个帖子 - 60 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+    "url": "https://huggingface.co/papers/2612.38896",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Language agents are increasingly deployed in complex environments, and every deployment leaves behind trajectories. Rebuilding the environment for post-training, as reinforcement learning requires, is often impractical: it may be proprietary, involve real users, or be too expensive to run again. Environment-free learning, which improves an agent from these trajectories alone, is therefore an important problem. A natural approach is to relabel the trajectories: at every step, a teacher shows what",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.38896"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Gated and Higher-Rank Delta Learning",
+    "url": "https://huggingface.co/papers/2612.38228",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Deep Delta Learning (DDL) corrects one key-value prediction per sublayer, leaving the residual state unchanged in directions orthogonal to the key. We derive two extensions from a common weighted ridge regression objective. In Gated Delta Learning (GDL), a ridge penalty scales the entire incoming state by γ_l=1-η_lλ_l. DDL-2 jointly corrects the r most recent predictions with an update of rank at most r. GDL-2 combines both extensions. For the resulting update, we derive a descent condition and ",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.38228"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+    "url": "https://huggingface.co/papers/2612.38500",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a bro",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.38500"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+    "url": "https://huggingface.co/papers/2612.37032",
+    "time": "2026-12-22T00:00:00.000Z",
+    "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for bot",
+    "heat": "8",
+    "github_url": "https://arxiv.org/abs/2612.37032"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "url": "https://huggingface.co/papers/2612.37536",
+    "time": "2026-12-22T00:00:00.000Z",
+    "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our",
+    "heat": "21",
+    "github_url": "https://arxiv.org/abs/2612.37536"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+    "url": "https://huggingface.co/papers/2612.37124",
+    "time": "2026-12-22T00:00:00.000Z",
+    "summary": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often names the entity that connects a passage to the original question. On identical candidate sets from later hops in MuSiQue, a 12-layer reranker given both the question and the query outperforms a 32-layer ",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.37124"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "VoxWM: A Self-Evolving Voxel World Model",
+    "url": "https://huggingface.co/papers/2612.37697",
+    "time": "2026-12-22T00:00:00.000Z",
+    "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addres",
+    "heat": "5",
+    "github_url": "https://arxiv.org/abs/2612.37697"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+    "url": "https://huggingface.co/papers/2612.35478",
+    "time": "2026-12-21T00:00:00.000Z",
+    "summary": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints. Conversely, classical optimization achieves sub-pixel precision but fails to scale to dense correspondences and relies on heuristic, discrete track building. We present DMap, a framework that bridges frozen foundation representations with efficient dense optimization. First, DMap extracts dense multi-view correspondences from the latent featu",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.35478"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+    "url": "https://huggingface.co/papers/2612.29884",
+    "time": "2026-12-21T00:00:00.000Z",
+    "summary": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Substrate, so over 99% of compute time can be spent swapping state rather than doing agent work. This re",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.29884"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+    "url": "https://huggingface.co/papers/2612.34691",
+    "time": "2026-12-21T00:00:00.000Z",
+    "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics.\n  We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that conver",
+    "heat": "19",
+    "github_url": "https://arxiv.org/abs/2612.34691"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Efficient Ensemble Attack for Semantic Segmentation",
+    "url": "https://huggingface.co/papers/2607.27465",
+    "time": "2026-12-21T00:00:00.000Z",
+    "summary": "Semantic segmentation models are vulnerable to transferable adversarial perturbations, yet evaluating transfer attacks on dense prediction models can be computationally expensive. Existing ensemble attacks often rely on multiple surrogate models, increasing the computation cost, even harder for segmentation. This paper studies an efficient single-source alternative for transferable attacks on semantic segmentation. We formulate transferable attack composition as a chained computation over differ",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2607.27465"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+    "url": "https://huggingface.co/papers/2612.35112",
+    "time": "2026-12-21T00:00:00.000Z",
+    "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills ",
+    "heat": "12",
+    "github_url": "https://arxiv.org/abs/2612.35112"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
+    "url": "https://huggingface.co/papers/2605.10764",
+    "time": "2026-12-21T00:00:00.000Z",
+    "summary": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting doubt on the feasibility of transferable multimodal jailbreaks. We revisit this conclusion under an untargeted response-form threat model: the harmful textual instruction is kept unchanged, while no fixed prefix or response pattern is enforced. Our preliminary experiment reveals that refusal behavior concentrates at high-entropy tokens duri",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2605.10764"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+    "url": "https://huggingface.co/papers/2612.35528",
+    "time": "2026-12-21T00:00:00.000Z",
+    "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implici",
+    "heat": "3",
+    "github_url": "https://arxiv.org/abs/2612.35528"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+    "url": "https://huggingface.co/papers/2612.23584",
+    "time": "2026-12-20T00:00:00.000Z",
+    "summary": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with m rank-1 experts whose router uses the same gating function as the gated MLP. This equivalence holds for any activation function and with top-k routing. Conversely, an MoE whose experts are gated MLPs",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.23584"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+    "url": "https://huggingface.co/papers/2612.32866",
+    "time": "2026-12-20T00:00:00.000Z",
+    "summary": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6.4 with zero C++ build extensions. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 and app",
+    "heat": "0",
+    "github_url": "https://arxiv.org/abs/2612.32866"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
+    "url": "https://huggingface.co/papers/2612.32469",
+    "time": "2026-12-19T00:00:00.000Z",
+    "summary": "An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated pre",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.32469"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+    "url": "https://huggingface.co/papers/2612.30987",
+    "time": "2026-12-18T00:00:00.000Z",
+    "summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every request. We study whether open models can provide a reusable low-dimensional interface for a stricter setting: one calibration on a closed target, followed by reuse of the same multimod",
+    "heat": "16",
+    "github_url": "https://arxiv.org/abs/2612.30987"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+    "url": "https://huggingface.co/papers/2612.20083",
+    "time": "2026-12-12T00:00:00.000Z",
+    "summary": "General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints. In this work, we explore active perception as part of the MLLM's decision-making process, allowing the model itself to determine whether and from which viewpoints to acquire addition",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.20083"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+    "url": "https://huggingface.co/papers/2612.15424",
+    "time": "2026-12-09T00:00:00.000Z",
+    "summary": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities ",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.15424"
+  }
+]
