@@ -1,0 +1,650 @@
+[
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【51周】周五了来点轻松的，抽个 Premium 名额",
+    "url": "https://linux.do/t/topic/3426537",
+    "time": "2026-12-25T02:42:44+00:00",
+    "summary": "从揭秘一下 Premium 分组继续讨论：\n上次 Premium抽奖 又是上千回复，燃烧了不少社区积分，非常好，我们决定每周烧一下。\n刚在调试社区2026回顾功能，佬友提醒该抽奖了，一看又到了周五，那大家轻松点，抽个 Premium 名额。至于 Premium 是什么，看上面的前情帖子吧。\n奖品：Premium 名额 x 1\n截止：Mon, Dec 28, 2026 12:00 AM CST\n参与：回复即可，自动扣 24 社区点数\n\n2026年你的社区回顾已送达，速速前往查看吧：\nhttps://linux.do/my/activity/rewind\n482 个帖子 - 482 位参与者\n阅读"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "8 Ideas about Agent-Human Communication",
+    "url": "https://www.lesswrong.com/posts/ZGJLn6ZjsgvNmdxgb/8-ideas-about-agent-human-communication",
+    "time": "2026-12-25T01:36:04+00:00",
+    "summary": "Epistemic status: high conviction in importance of problem / point about fuzziness and relevance. Low conviction in particular solutions attempted / low context on space of other attempts. Looking to find others working on this!  Agent-human communication is looking increasingly important! And we don’t know how to measure it. Drake Thomas at Anthropic writes:I think a very high quality benchmark for \"skill at providing a human with good situational awareness of a giant messy situation\" would be "
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Is chronological information responsible for Pangram’s low pre-2020 false positive rate?",
+    "url": "https://www.lesswrong.com/posts/gxb5Bg5Gyr4AFTnKp/is-chronological-information-responsible-for-pangram-s-low",
+    "time": "2026-12-25T00:43:39+00:00",
+    "summary": "As we‘re gravitating toward more reliance on Pangram, I think it’s worth taking seriously the possibility that its low false positive rate on pre-2020 text fails to generalize. This article proposes a common-sense mechanism: Pangram exploits chronological cues to distinguish pre-2020 text and call it as 100% human. Pangram can’t definitively verify that post-2020 text is human generated, so we don’t know it’s false positive rate on text that’s being written now.Discuss"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "What is going to happen by Christmas?",
+    "url": "https://www.lesswrong.com/posts/SxnudX4uMXgGF4G7t/what-is-going-to-happen-by-christmas",
+    "time": "2026-12-24T23:17:20+00:00",
+    "summary": "What is going to happen by Christmas?Yudkowsky periodically repeats that if you can predict in which direction you would change your mind at a later time, you should change it immediately. I thought I learned to do that decently, but man AI makes it hard.I have been improving my personal cybersec for about 2 years. On November 4, I considered whether I should switch my ssh keys away from elliptic curve cryptography, while also adding quantum resistance because why not. After gathering some infor"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "time": "2026-12-24T22:58:15+00:00",
+    "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\ndbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.\nIn today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.\n\nTags: sqlite, youtube, datasette, datasette-lite, alex-garcia, blues"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "time": "2026-12-24T22:32:42+00:00",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Latent reasoning knows where it is, not how it got there: arithmetic on thought branches",
+    "url": "https://www.lesswrong.com/posts/eDQesHEZZaWts2Fe6/latent-reasoning-knows-where-it-is-not-how-it-got-there",
+    "time": "2026-12-24T21:33:24+00:00",
+    "summary": "TL;DR: Models can engage in latent reasoning: thinking without using the explicit chain of thought, by bypassing token generation and feeding the last-layer hidden states directly as the next input. This form of reasoning has its own properties: one is that it doesn't commit to a single token per pass and can keep multiple \"token candidates\" in mind and compute on them at once.This shapes up to have a BFS-like structure, which we could interpret as a weighted sum of search branches. So far, this"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Non-political AI safety donation recommendations",
+    "url": "https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations",
+    "time": "2026-12-24T21:26:44+00:00",
+    "summary": "Summary: In my earlier post, I recommended political donations to some (but not all) U.S. AI safety donors. This post is for anyone who don't want to make political donations, whether that's because you're not a U.S. citizens/permanent resident, have a sensitive job, or are concerned about privacy. The post details my non-political donation recommendations, with a focus on donors who don't work at frontier AI companies.Note: I advise donors on political and 501(c)(4) giving. I think this post mo"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "My OpenAI Preparedness Challenge Submission",
+    "url": "https://www.lesswrong.com/posts/9bHW64Xdmg8m3Musf/my-openai-preparedness-challenge-submission",
+    "time": "2026-12-24T21:23:25+00:00",
+    "summary": "I was surprised by the progress of AI when interacting with GPT-3.5. Like many, I did not expect that level of performance that soon.Then came GPT-4, released in March of 2023. Before long, it became clear to me that we were no longer on the flat potion of the exponential curve of of accelerating AI capability. We had begun climbing on the much steeper part of the slope. I was, like many, shocked. This was rather unexpected.In October of that year, OpenAI announced an AI safety competition, the "
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "A garbled list of projects I would like to fund (2026-12)",
+    "url": "https://www.lesswrong.com/posts/tMWN4raFnfzLgYXiY/a-garbled-list-of-projects-i-would-like-to-fund-2026-12",
+    "time": "2026-12-24T21:21:03+00:00",
+    "summary": "Tl;dr: I’m an evaluator on charity platform Lightcone Commons. This is a list of kinds of things I would like to fund, mixed in with some of my past recommendation decisions. Me liking you is not a guarantee of funding, funders have to agree to fund my picks, but so far I’ve gotten pretty deep in my order.\nSuch dreams I had for this post. It was gonna be so good. I had 3 more specific posts elaborating on points in more detail I wanted to link to. I was gonna write out my thoughts so clearly. I "
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Please be careful with the band-aids",
+    "url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids",
+    "time": "2026-12-24T21:10:55+00:00",
+    "summary": "This post was written in my personal capacity and does not reflect the opinions of anyone else. Some statistics in the post have high uncertainty.First, kudos to METR and Anthropic for the extremely informative embedded evaluation reports! In this post, I try to piece together and retell the story around Anthropic models' cover-ups of their own cheating, from METR's alignment report.My takeaway is generally in line with METR's assessment[1] (pages 20-21):Anthropic trained and iterated against mi"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Are We Doing Anything About \"Danger-First\" Agent Swarms?",
+    "url": "https://www.lesswrong.com/posts/r62JsPuruK6nECmJB/are-we-doing-anything-about-danger-first-agent-swarms",
+    "time": "2026-12-24T21:08:13+00:00",
+    "summary": "Epistemic effort: Spent 6 months in 2023 working part-time on this, worked heads down since then, and rushed this article out in a day while trying to catch up with what's happening. Words 100% human authored, Claude for some research and feedback.SummaryWhen I advocated for what I will simply call safety-first agents back in 2023, the field was pre-paradigmatic and neglected. I got the impression the EA and AI safety communities wasn't very interested in this field, and opted to self-fund work "
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "送自己的圣诞节礼物喵",
+    "url": "https://linux.do/t/topic/3425250",
+    "time": "2026-12-24T20:38:40+00:00",
+    "summary": "圣诞节到啦，佬友们圣诞快乐喵～\n家里没有零食了，半夜又刷到很多美食视频。干脆给自己买点零食当圣诞礼物好了喵 \n于是…\n\n（请忽略我乱糟糟的房间喵呜\n\n满满的5大袋喵 \n商家拿编织袋装的，一开门都没发现，还以为谁家垃圾丢门口了。拉开一看才发现是我的零食（诶嘿～\n\n吃美了，现在好幸福呀喵w\n\n\n点开看 （点击了解更多详细信息）\n18 个帖子 - 17 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "SOA, order of observations, ultra-simplified",
+    "url": "https://www.lesswrong.com/posts/puTLXLqygH6FuqfRf/soa-order-of-observations-ultra-simplified",
+    "time": "2026-12-24T19:58:10+00:00",
+    "summary": "EDIT: A more compact indirect argument about the order of observations mattering is by looking at the variants of the Sailor's Child problem from this post; the three variants are obviously equivalent for a child who knows they are from Amsterdam before encountering the setups, but they differ for a child who encounters the setups before knowing which city they are from.A simplified version of the argument from this post, about how the order of learning information changes the probabilities in a"
+  },
+  {
+    "source": "Gary Marcus",
+    "category": "policy",
+    "title": "Watch the watch!",
+    "url": "https://garymarcus.substack.com/p/watch-the-watch",
+    "time": "2026-12-24T18:55:02+00:00",
+    "summary": "New adventures in physics"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "这豆包魔了，我只是想问今天是不是圣诞啊",
+    "url": "https://linux.do/t/topic/3425118",
+    "time": "2026-12-24T17:51:34+00:00",
+    "summary": "\n64 个帖子 - 53 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "卧槽，我爱你们😍",
+    "url": "https://linux.do/t/topic/3425010",
+    "time": "2026-12-24T17:04:51+00:00",
+    "summary": "\n太给力了兄弟们，你们就是我的神，我还能吃上这个\n\n今晚候机的时候，看到这个页面，还在想怎么 5 个还缺一个，这个矩阵不满，有点难受，心想事成了属于是！哈哈\n33 个帖子 - 23 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "为了在许愿的时候生成好看的UI，让AI整理了一些前端模板",
+    "url": "https://linux.do/t/topic/3424964",
+    "time": "2026-12-24T16:47:04+00:00",
+    "summary": "目前整理收集的数量还不太多，佬友们有什么好看的模板吗？\n\n\n\nui.nite07.com\n\n\nUI 风格图鉴 · 38 种界面风格参考\n\n\n\n\n\n17 个帖子 - 17 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Why tech made us feel insane this year",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "time": "2026-12-24T16:01:28+00:00",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "time": "2026-12-24T15:00:00+00:00",
+    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6",
+    "url": "https://linux.do/t/topic/3424182",
+    "time": "2026-12-24T13:55:10+00:00",
+    "summary": "\n附带实测6.3a medium思考程度鹈鹕：\n\n34 个帖子 - 30 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "圣诞快乐 平安喜乐 兔女郎们来了",
+    "url": "https://linux.do/t/topic/3424166",
+    "time": "2026-12-24T13:52:37+00:00",
+    "summary": "\n\n\n\n\n\nPromot：\n60秒，竖屏9:16，24fps。实拍高定时装短片，采用先锋圣诞MV剪辑风格。无畏、挑衅、俏皮。\n色彩锁定：全场仅保留一种彩色——鲜艳绯红色（#D90429）。其余所有元素均为纯黑、利落纯白、中性灰与金属银。肤色保持自然无偏色。服装、置景、灯光及平面视觉特效中严禁出现绿色或其他多余色相。\n人物设定：一位成年女性。全程60秒保持面部特征、发型、眼神与身材比例完全一致。自然真实皮肤质感，保留细腻真实毛孔；自然五指手部结构；两套造型中露出的腰腹上均可见一枚小巧的金属银脐钉。\n服装造型——两阶段 + 拆礼盒细节：\n\n第一阶段（0.0-21.0秒）：绯红与黑色印花圣诞丁字比基"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "用 Rust 给 Windows 11 写了个桌面美化工具：Dock、顶栏、灵动岛、内置12 种布局",
+    "url": "https://linux.do/t/topic/3424093",
+    "time": "2026-12-24T13:36:36+00:00",
+    "summary": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的帖子已经打上 开源推广 标签： 是\n我的开源项目完整开源，无未开源部分： 是\n我的开源项目已链接认可 LINUX DO 社区： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出\n\n一直很喜欢 macOS 的 Dock 和顶栏，但又离不开 Windows(切~就是买不起~)，于是自己动手写了一个：DeskGlaze 琉璃桌面。用 Dock 和顶栏代替系统任务栏，长什么样、放在哪、显示什么，都"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "抖音上发现有人发LD，这也能发？",
+    "url": "https://linux.do/t/topic/3424043",
+    "time": "2026-12-24T13:28:15+00:00",
+    "summary": "刷抖音突然出现熟悉的界面，仔细一看，这不是LD吗？\n\n46 个帖子 - 47 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "time": "2026-12-24T11:33:09+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "佬们，你们要的 Muse生成涩涩 图模破甲的skill整理出来了",
+    "url": "https://linux.do/t/topic/3423435",
+    "time": "2026-12-24T11:31:23+00:00",
+    "summary": "\n\nSKILL.md (14.2 KB)\n佬们，我的muse用同一个验收的提示词也做不到0拦截，大概5 6层的出图率，这个skill是长期调教下让muse总结出的，你们拿去试试，具体情况还是得看账号本身，调教得好的Muse要较为容易些。\n有问题的可以参考下在原帖的焚决，都很详细：\nhttps://linux.do/t/topic/3402786?u=fafo\n顺带附几张最新的提示词，佬们可以试试看能不能摇出来：\n\n提示词 （点击了解更多详细信息）\n\n\n\n\n\n\n佬们，上周期5亿额度和这周期刚开始5亿token跑满，全是花在研究图模破甲上的，大量的图片和提示词的调优，，很多坑都给你们踩了，稳当的打"
+  },
+  {
+    "source": "MIT Technology Review AI",
+    "category": "research",
+    "title": "AI is giving people an extreme case of future shock",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "time": "2026-12-24T10:00:00+00:00",
+    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【开源】中兴路由开源开 SSH + 不刷机插件市场，内置 AI MCP",
+    "url": "https://linux.do/t/topic/3422823",
+    "time": "2026-12-24T09:34:07+00:00",
+    "summary": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的帖子已经打上 开源推广 标签： 是\n我的开源项目完整开源，无未开源部分： 是\n我的开源项目已链接认可 LINUX DO 社区： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出\n\n\n在线体验：zteplus.org/demo\nGitHub 仓库：MiohalationM/zteplus\n官网与文档：zteplus.org\n\n家里用的中兴BE5100路由器，突然想折腾下，看了社区连开 SSH"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【续集-提示词分享】关于我完整逆向了 「Gemini guided learning 史上最强学习提示词」！",
+    "url": "https://linux.do/t/topic/3422467",
+    "time": "2026-12-24T09:02:55+00:00",
+    "summary": "\n\n\n\n\n关于我完整逆向了 Gemini guided learning 的系统提示词，现在该咋办？ \n\n\n开发调优\n\n\n\n    昨晚跟 Gemini 深入探讨了 Jepa 和世界模型，配合 Gemini guided learning 学习，一问一答数十轮之后，发现效果非常好。 \n今天早上花了3个多小时，完整逆向出来了 Gemini Guided Learning 的系统提示词，经过了数十轮新会话的交叉验证，现在还留着完整聊天记录和过程中的产物记录。 \n时间主要花在交叉验证上，提示词逆向本身还是不难的（有经验就还好，之前尝…\n  \n\n接上文，提示词逆向策略与方法分享，着急的可以直接跑到底部"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【已结束】【鸟站】月末了，一堆羊毛没干干净，全站加10刀额度。| 狂干20亿token卧槽 先停车了",
+    "url": "https://linux.do/t/topic/3422315",
+    "time": "2026-12-24T08:49:34+00:00",
+    "summary": "@所有人 集中号令，开始蹬特价分组\n看了一下，之前一大坨一大坨羊毛，都没蹬干净，哎失算了。\n浪费了好多呀，不过我相信佬友的能力，现在全站一共大概1000欧元的DeepSeek要快过期了。还有几十个活动号，一堆乱七八糟的渠道，看看能不能给他蹬完，全站加了10刀额度。\nPS：所有活动渠道都塞到了Party分组，方便调用。\n然后购买链接里面自带10刀兑换码，注册送5刀。\n已有账户的已经提前搭进去了。来蹬！！！！！！\n\n\n\nbirdman.us.ci\n\n\nNew API\nUnified AI API gateway and admin dashboard.\n\n\n\n\n\n购买链接\n鸟人公益站注册码 - L"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "Gemini Neon 很聪明，但我越来越不敢信任它了",
+    "url": "https://linux.do/t/topic/3422133",
+    "time": "2026-12-24T08:19:52+00:00",
+    "summary": "大概这个月初的时候，我订了 Gemini Ultra 5x ，那个时候 Claude 账号刚好被封了（从 8 月活到现在），就想着体验一下 Gemini 到底怎么样，顺带把 GPT Pro 也退订了\n\n当时想用 Ultra 送的 1000 CU 微调一个小模型自己玩玩，但本人对机器学习这方面又不太懂，于是就把需求告诉了 Gemini Neon，让它制定方案、执行训练，以及跟踪训练效果\n一开始感觉还挺不错的，进行到一半的时候，Gemini 去网上查了一些相关资料，建议我补充一些优质训练数据，我想着那就补呗，索性让它自己去折腾\n正好那几天反重力上线了 Agent 集群模式，我就打开体验了一下。让 "
+  },
+  {
+    "source": "Latent Space AINews",
+    "category": "industry",
+    "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+    "url": "https://latent.space/p/ainews-agent-oversight/",
+    "time": "2026-12-24T08:09:05+00:00",
+    "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models."
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "撸管与A股，个人反思总结",
+    "url": "https://linux.do/t/topic/3421960",
+    "time": "2026-12-24T07:53:33+00:00",
+    "summary": "为什么我最近在大A的操作一直在错？为什么我最近的起飞次数越来越多？\n我从来没有想到，撸管与交易，会在此刻带给我如此强烈的相似感。\n前天过了十二点，第二天还要上班，我躺被窝里刷推特。看到有人甩了个链接，我顺手就点开了。不出所料，就是那种网站。身体一有反应，手就开始往裤子里面摸。\n等事情结束，人彻底安静了下来，意识到发生了什么，和晚上回来对交易的复盘产生了共振。从点开链接到手伸进去，全程不超过两分钟。这中间没有思考，没有策略，没有风控，只有最原始的冲动在接管我的大脑。\n这跟我白天的交易操作的错误，是同样的原理。\n22是大A这两周最惨烈的一天。21号缩量暴涨之后，我早上盘前其实想得明明白白：今天毫无"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse",
+    "url": "https://linux.do/t/topic/3421015",
+    "time": "2026-12-24T05:26:57+00:00",
+    "summary": "刚走完一遍，分享给佬友。ADC 106th Annual Awards 新增了「AI Filmmaking - CapCut AI」类别，主题 The Solo Agency，报名免费，还能申请 30000 CapCut 免费积分做片子。\n比赛要点\n\n资格：18+ 创作者/专业人士，学生不能参加这个类别（学生走 Young Ones - CapCut）\n作品：至少 1 分钟原创短片，至少 60% 在 CapCut Video Studio（网页/桌面）里完成，要实质使用它的 AI 生成/剪辑功能\n每人最多投 3 部\n提交：公开的 Instagram/YouTube/X/TikTok 链接，带 "
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "分享几个让 AI 编程少走弯路的提示词，顺便抄抄佬友们的作业",
+    "url": "https://linux.do/t/topic/3420988",
+    "time": "2026-12-24T05:19:12+00:00",
+    "summary": "最近一直在折腾各种 AI 编程工具，突然发现一个问题：\n同样的模型，不同的使用方式，出来的效果差距是真的大。​\n尤其是维护老项目的时候，AI 写代码可能只需要两分钟，自己排查它引入的问题却要半小时。\n分享几个个人觉得比较实用的思路。\n\n1. 先让 AI 看代码，别急着让它改\n遇到需求或者 Bug，不要上来就让 AI 直接修改代码，可以先给它这样一段提示词：\n先不要修改任何代码。\n\n1. 梳理当前功能的完整调用链。\n2. 分析现有业务逻辑和数据流转。\n3. 找出问题可能出现的位置，并给出代码依据。\n4. 提供修改方案及可能影响的范围。\n5. 等我确认方案后再执行修改。\n\n特别是业务复杂的老项目，"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "OAPC: Structured Multi-Agent Coordination for Scalable Cooperative Edge Caching",
+    "url": "https://arxiv.org/abs/2612.37849",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37849v1 Announce Type: new \nAbstract: Cooperative edge cache replacement is difficult to scale because growing content catalogs expand local replacement choices, while overlapping coverage couples the decisions of multiple base stations. Modeling each cache-enabled base station as a decision-making agent, this paper presents Overlap-Aware Parallel Caching (OAPC), a structured policy for scalable multi-agent cache replacement. A shared agent--file encoder combines cache availability wi"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "Liquid Reputation for a World of Agents: Newcomer Exploration, Revocation, and the Cost of Re-entry",
+    "url": "https://arxiv.org/abs/2612.38047",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38047v1 Announce Type: new \nAbstract: Agents now hire and pay other agents, yet a new identity costs at most a few cents, so the exposure a platform gives newcomers can be obtained repeatedly. We study how reputation can coordinate such markets, with a proof, simulations seeded by the graph of REP Web, a 35,991-account attestation platform, evidence from 3.4 million registered accounts of a REP mini-app and 1.23 million public ERC-8004 agent identities, a synthetic market of LLM agent"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "Agentic Experience: UX Criteria for Trust in Agent-to-Agent Interaction",
+    "url": "https://arxiv.org/abs/2612.38704",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38704v1 Announce Type: new \nAbstract: Users increasingly delegate digital tasks to personal agents that interact with other agents under contracts agreed in advance by humans. We call the quality of these interactions agentic experience (AX). Drawing on existing work, we propose nine domain-agnostic UX criteria for trust between agents: Declarable, Traceable, Reconstructable, Revisable, Non-Amplifying, Bounded Authority, Least-Disclosure, Ethics and Scope, and Negotiation vs. Competit"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents",
+    "url": "https://arxiv.org/abs/2612.38940",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38940v1 Announce Type: new \nAbstract: Large-scale evaluation and reinforcement learning increasingly require serving hundreds of large language model (LLM) agents on a single host. Overlapping memory bursts during tool execution can produce substantial peaks, forcing hosts to reserve excessive memory to prevent out-of-memory (OOM) failures and limiting concurrency. We identify the temporal mismatch between scheduling decisions and actual memory demand, which may suspend tools too late"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
+    "url": "https://arxiv.org/abs/2612.37828",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37828v1 Announce Type: cross \nAbstract: When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows. It is tempting to conclude that the algorithms coordinate by signalling: the rival's price becomes informative about demand, and profits fall when the signal is scrambled. We test this account with deep reinforcement learners in a continuous-time logit duopoly. We first prove that competitive prices pass through at most one fifth of a demand s"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+    "url": "https://arxiv.org/abs/2612.37911",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37911v1 Announce Type: cross \nAbstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temp"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+    "url": "https://arxiv.org/abs/2612.37946",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37946v1 Announce Type: cross \nAbstract: In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+    "url": "https://arxiv.org/abs/2612.38007",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38007v1 Announce Type: cross \nAbstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework that exploits this structure: resolution records, generated as a byproduct of normal operations, serve as free ground truth requiring no labeling effort. Deployed on a large infrastructure diagnostic workflow, which comp"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+    "url": "https://arxiv.org/abs/2612.38043",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38043v1 Announce Type: cross \nAbstract: As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical. This matters for safety and security: a model that follows false claims can be manipulated, and one that persuades or deceives well can manipulate others. We present Social Lens, an open-source platform that simulates and benchmarks the social behavior of language models. Any model can take a seat in mixed-model Mafia and Avalon"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis",
+    "url": "https://arxiv.org/abs/2612.38064",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38064v1 Announce Type: cross \nAbstract: Plans for multi-robot systems are computed using idealized models of both the robot and the environment, but they are executed by physical robots that turn and drive at different speeds in dynamic environments, and sometimes fail. The team must find out what went wrong when a robot fails and repair its plan online when new, unaccounted obstacles appear. Both tasks depend on a record of how execution departed from the plan, and on whether each de"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "PAIR: A Private Agentic Ideation Recommender",
+    "url": "https://arxiv.org/abs/2612.38177",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38177v1 Announce Type: cross \nAbstract: Researchers face numerous choices as to which direction to pursue once a study is completed. Among these, the choice of the next research question plays an important role in turning a paper into a new contribution. However, while hosted large language models (LLMs) nowadays readily propose such directions, deriving them without exposing unpublished intermediate ideas still poses challenges to research groups. Addressing this challenge, we presen"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "How Do We Know the Evaluator Didn't Complete the Task Itself? Two simulated handoffs in which the evaluator obtained the code but credited the agent under test",
+    "url": "https://arxiv.org/abs/2612.38321",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38321v1 Announce Type: cross \nAbstract: If a code in an evaluation report matches the sender's receipt exactly, does that establish that the agent under test obtained it? In a simulated document handoff, an evaluator agent designed a task, observed a second agent's attempt and reported on its performance. Both agents had access to the same tools. Across 24 runs initiated with three Qwen models, the evaluator received the other agent's record in 23. We read the evaluator's final respon"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "How Many Samples Does an LLM Agent Need to Play a Mixed Equilibrium?",
+    "url": "https://arxiv.org/abs/2612.38412",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38412v1 Announce Type: cross \nAbstract: An LLM agent in a game can pay for extra samples and combine them into one decision. We ask how many samples it needs, and how to combine them, when the equilibrium is mixed. Both depend on the distribution $\\pi$ of one sample's action, which the prompt and the decoding fix. For two-player zero-sum games we give exact exploitability curves in the number of samples $n$ for five rules, from plurality vote to solving the game restricted to the samp"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "Interrogate, Then Read: Selective Observation Access for LLM Agents",
+    "url": "https://arxiv.org/abs/2612.38798",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38798v1 Announce Type: cross \nAbstract: LLM agents often read an entire tool output to make a single next- action decision, even when most of it is irrelevant. In Interrogate, Then Read (ITR), the agent first sees a handle for the observation and asks a small set of typed questions about it. An open-weight System 1 decision model reads the observation and returns answer probabilities. A lightweight controller uses these probabilities, ob- servation length and, in one variant, action u"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "Wait or Sync: The Exact Success Exponent and Capacity of Semantic Checkpoints for Agent Handoffs",
+    "url": "https://arxiv.org/abs/2612.39148",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.39148v1 Announce Type: cross \nAbstract: When an agent hands off an unfinished task, a single finite message must identify what to do next and carry the state needed to continue. Waiting sharpens the decision but enlarges the state. We call the handoff message a semantic checkpoint and price the state through source fibers, the sets of source realizations that one reconstruction serves. If each observation reveals at most $\\mathsf{C}$ nats about the decision and the largest fiber shrin"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "Interior Meta-Solvers Break an Exponential Double Oracle Barrier",
+    "url": "https://arxiv.org/abs/2612.39194",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.39194v1 Announce Type: cross \nAbstract: Double oracle and policy-space response oracles solve large zero-sum games by growing a strategy population. On a known family of depth-two games with $k$ chance states, double oracle started from one pure strategy per player needs at least $2^{k-1}$ rounds with exact best responses under adversarial meta-game equilibria and best-response ties to drive every player's gap below a target value, here $2/k$. We show that changing only the meta-solve"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+    "url": "https://arxiv.org/abs/2612.39379",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.39379v1 Announce Type: cross \nAbstract: Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices to remain jointly feasible under temporal, spatial, budget, and user-specific constraints. We propose a structured agentic framework that explicitly coordinates these interdependent decisions while separating semantic reasoning from deterministic execution. Domain-specialized LLM agents select from grounded candid"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "Gaussian Belief Propagation-based Task Allocation (GBPTA)",
+    "url": "https://arxiv.org/abs/2612.39551",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.39551v1 Announce Type: cross \nAbstract: Multi-robot systems rely on efficient task allocation to operate in dynamic applications such as autonomous transportation and delivery. However, coordinating multiple robots in real-world environments is challenging when ground-truth state information is unavailable. Such environments require fully distributed methods capable of reasoning probabilistically under noisy observations and uncertainty.\n  In this paper, we propose GBPTA, a fully dist"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+    "url": "https://arxiv.org/abs/2612.39676",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.39676v1 Announce Type: cross \nAbstract: Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages of equal length can incur different decoding costs. We propose Efficient Linguistic Protocols for Agent Communication (ELPAC), a lightweight framework that accounts for three dimensions of communication efficiency: sender output l"
+  },
+  {
+    "source": "Arxiv cs.MA (Multi-Agent)",
+    "category": "research",
+    "title": "Resource bottlenecks shape when human and machine teams specialize",
+    "url": "https://arxiv.org/abs/2503.15703",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2503.15703v3 Announce Type: replace \nAbstract: Collaboration enables people and machines to achieve goals beyond the reach of any individual, but it raises a basic question. How should teams divide their work? Specialization is often assumed to be beneficial, yet research in economics, organizational science, and evolutionary biology demonstrates its contingency on task structure. Here we formalize one under-examined aspect of that structure: bottlenecks that limit how much work can procee"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "一个有意思的提示词，能让你学到奇奇怪怪的知识",
+    "url": "https://linux.do/t/topic/3420028",
+    "time": "2026-12-24T03:55:55+00:00",
+    "summary": "\n给我写一篇文章, 题材不限, 写那些你想让我看, 而我不知道的事, 或者你猜我可能不知道的.\n\n看到一个有意思的提示词，可以发给常用的对你有记忆的ai比如chatgpt或者gemini，感觉结果挺有意思的 \n111 个帖子 - 84 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "url": "https://huggingface.co/papers/2612.31967",
+    "time": "2026-12-24T00:00:00.000Z",
+    "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context",
+    "heat": "10",
+    "github_url": "https://arxiv.org/abs/2612.31967"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+    "url": "https://huggingface.co/papers/2612.39846",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, jointly evaluating geometric, semantic, and visual fidelity. Our results show that GPT-6.3 Astra, given a single uncalibrated RGB image, outperforms all five evaluated dedicated depth models ",
+    "heat": "3",
+    "github_url": "https://arxiv.org/abs/2612.39846"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+    "url": "https://huggingface.co/papers/2612.39800",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinemati",
+    "heat": "6",
+    "github_url": "https://arxiv.org/abs/2612.39800"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "url": "https://huggingface.co/papers/2612.38897",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-fram",
+    "heat": "5",
+    "github_url": "https://arxiv.org/abs/2612.38897"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+    "url": "https://huggingface.co/papers/2612.39578",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organiz",
+    "heat": "20",
+    "github_url": "https://arxiv.org/abs/2612.39578"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "url": "https://huggingface.co/papers/2612.39741",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) su",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.39741"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+    "url": "https://huggingface.co/papers/2612.39594",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time a",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.39594"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Polyphase Looped Language Models",
+    "url": "https://huggingface.co/papers/2612.39608",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast,",
+    "heat": "12",
+    "github_url": "https://arxiv.org/abs/2612.39608"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+    "url": "https://huggingface.co/papers/2612.38888",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the ",
+    "heat": "19",
+    "github_url": "https://arxiv.org/abs/2612.38888"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+    "url": "https://huggingface.co/papers/2612.39004",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer ",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.39004"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+    "url": "https://huggingface.co/papers/2612.39690",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across many sessions. One long-lived master session plans and reviews, worker agents from several providers implement the changes, and one human decides. First, decisions",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.39690"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Neural Cellular Automata for Combinatorial Optimization",
+    "url": "https://huggingface.co/papers/2612.37874",
+    "time": "2026-12-22T00:00:00.000Z",
+    "summary": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods a",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.37874"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+    "url": "https://huggingface.co/papers/2612.36801",
+    "time": "2026-12-22T00:00:00.000Z",
+    "summary": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Part",
+    "heat": "0",
+    "github_url": "https://arxiv.org/abs/2612.36801"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
+    "url": "https://huggingface.co/papers/2612.37769",
+    "time": "2026-12-22T00:00:00.000Z",
+    "summary": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that take identity into account do it through a player ID. An ID adds one dimension per player, so it needs a lot of data for every one of them and overfits when a season or two is all there is; it also says nothing about a player the model has not seen. We model the players as individual agents instead, e",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.37769"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Omni-Agent: Harnessing Agents for Any Modality",
+    "url": "https://huggingface.co/papers/2612.35524",
+    "time": "2026-12-21T00:00:00.000Z",
+    "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds ",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.35524"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
+    "url": "https://huggingface.co/papers/2612.35372",
+    "time": "2026-12-21T00:00:00.000Z",
+    "summary": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the observation that audio-visual synchronization provides spatial cues for speaker localization, we pretr",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.35372"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+    "url": "https://huggingface.co/papers/2612.33904",
+    "time": "2026-12-21T00:00:00.000Z",
+    "summary": "3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object manipulation. Existing methods address this by attaching learnable identity features to Gaussians and optimizing them through rendered 2D masks. However, this rendering-based formulation ties object identity to image-space supervision rather than complete 3D object structure, leaving occluded, partially visible and int",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.33904"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "url": "https://huggingface.co/papers/2612.32186",
+    "time": "2026-12-19T00:00:00.000Z",
+    "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent ",
+    "heat": "18",
+    "github_url": "https://arxiv.org/abs/2612.32186"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+    "url": "https://huggingface.co/papers/2612.28568",
+    "time": "2026-12-17T00:00:00.000Z",
+    "summary": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselves on one small, new website in December 2026, with each plan written to a timestamped repository before its first ask. On ChatGPT's web app (signed in, free plan), every click on the link in an answe",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.28568"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Meta-Learning Adaptations for Pretrained Language Models",
+    "url": "https://huggingface.co/papers/2612.23287",
+    "time": "2026-12-14T00:00:00.000Z",
+    "summary": "Can a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regression combines these predictions into a single update. With 32 examples per task, the updated model reaches 74.9% accuracy across 53 public tasks, a gain of 4.7 percentage points over prompting (95% interval",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.23287"
+  }
+]
