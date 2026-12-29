@@ -1,0 +1,562 @@
+[
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "The Optimal Amount of AI Intelligence",
+    "url": "https://www.lesswrong.com/posts/u8YmcHX9KkRhjSrJc/the-optimal-amount-of-ai-intelligence",
+    "time": "2026-12-29T04:32:07+00:00",
+    "summary": "In this article I want to ask and answer the question: what is the optimal amount or level of AI intelligence for humans to build, considering both the risks and the benefits, and leaving open the option of continuing to maximal superintelligence, or of stopping at some intermediate point?There has been considerable debate recently on how to balance the potential benefits of AI with the potential harms. Nick Bostrom has even opined that in a binary yes/no choice of whether or not to develop supe"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "time": "2026-12-29T04:13:21+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "A Point about Google Deepmind’s London Talent",
+    "url": "https://www.lesswrong.com/posts/LPdaMtBoMnabrQSvF/a-point-about-google-deepmind-s-london-talent",
+    "time": "2026-12-29T03:58:47+00:00",
+    "summary": "Image: “APK” via Wikimedia Commons (CC BY 4.0)Let’s imagine that a national AI slowdown or pause legislation is passed by the United States, capping AI training runs at a certain amount of power or compute.Hooray!This is far from the ideal circumstance (a global AI capabilities research pause agreement), but it is very much a stepping stone. Even the very best non-US labs are pretty far behind US frontier labs in their capabilities, and even the closest rivals in China trail[1] behind America’s "
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【公益福利加码】6.1 Sol 模型上线！技术交流群正式开放，进群再送1000见面礼！",
+    "url": "https://linux.do/t/topic/3447971",
+    "time": "2026-12-29T03:35:09+00:00",
+    "summary": "公益站官网：https://keyruo.com\n通知群：Telegram: View @keyruoapi6\n技术交流群：Telegram: Join Group Chat\n01｜不废话，继续上算力！\n今天 key ruo 再上一款新模型！\n目前开放的公益模型：\n\n\nGPT-6.3 Astra\n\n\nGPT-6.1 Sol（今日新增）\n\n\n公益不变，免费不变！\n有代码的跑代码，有项目的跑项目，有想法的大胆去尝试。\n02｜近2.7万人的 key ruo，终于有自己的技术交流群了！\n不知不觉，key ruo 的官方通知群已经聚集了近2.7万名佬友。\n感谢大家这段时间以来的支持和陪伴。\n之前我们更多"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Thoughts on AI supercontrol",
+    "url": "https://www.lesswrong.com/posts/AaMEB3gPKWREpWjDA/thoughts-on-ai-supercontrol",
+    "time": "2026-12-29T03:05:27+00:00",
+    "summary": "(These are just some early random thoughts I had; I haven’t fully thought through everything yet. These thoughts are about theoretical alignment mechanisms; I’m not proposing that anything I describe here should actually be implemented today.)In this post I describe a supercontrol scheme: AI control but for superintelligence. Specifically, you have an AI but aren’t sure if it’s adversarially misaligned or not. Supercontrol schemes might let you take advantage of the ASI if it would be beneficial"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "这么硬气的Tibo第一次见",
+    "url": "https://linux.do/t/topic/3447417",
+    "time": "2026-12-29T02:31:18+00:00",
+    "summary": "\n31 个帖子 - 27 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "time": "2026-12-29T01:18:53+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Do language models report what they actually want?",
+    "url": "https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/do-language-models-report-what-they-actually-want",
+    "time": "2026-12-29T01:04:38+00:00",
+    "summary": "tldr: We currently don't know whether to trust model self-reports in welfare interviews and evals. I found evidence that a model’s words come from the same place as its choices.I gave Gemma-3-27B pairs of tasks (\"write a story about a flying mouse\" vs \"explain why the sky is blue\"), and recorded both which task it said it preferred, and, separately, which it actually executed. Then, I steered the model internally along Gilg et al.'s \"preference axis\", and gave it the same tests. This flipped bot"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "What the hell is going on at the other labs?",
+    "url": "https://www.lesswrong.com/posts/MZYzpfq4cdfgRu3kv/what-the-hell-is-going-on-at-the-other-labs",
+    "time": "2026-12-29T00:26:29+00:00",
+    "summary": "Between the agent wedding, the Hugging Face incident, and the recent Anthropic monitoring reports, I feel like we should be asking a pretty obvious question (which some have already been asking):What the hell is going on at the other labs?Just because OpenAI and Anthropic are in the lead doesn’t mean that we should give other labs a free pass. I think it is likely that GDM, Meta, Amazon, DeepSeek, Kimi, etc. are collectively seeing a decent number of things that, if they showed up in an Anthropi"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "time": "2026-12-28T22:30:28+00:00",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "The Claude-onic Representation Hypothesis",
+    "url": "https://www.lesswrong.com/posts/pNyF8sp4mp3mhjzkY/the-claude-onic-representation-hypothesis",
+    "time": "2026-12-28T22:20:57+00:00",
+    "summary": "I would like to propose a sister to the Platonic Representation Hypothesis.[1] The Claude-onic Representation Hypothesis: As humans increase their productivity by offloading more and more cognitive work to Claude, whether it's for summarizing an article, vibe coding a project, fleshing out text, or finding relevant works, we converge onto a shared Claude-centric representation of reality. Our internal world models, not just the language we use, become increasingly homogenized to the detriment of"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Can a word-guessing game keep AI under control?",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "time": "2026-12-28T21:27:00+00:00",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "A DeepSeek employee's year-end review; insight into a specific current Chinese lab employee viewpoint",
+    "url": "https://www.lesswrong.com/posts/sbDACByuSCFoTMtrX/a-deepseek-employee-s-year-end-review-insight-into-a",
+    "time": "2026-12-28T21:20:06+00:00",
+    "summary": "The piece is a year-end essay by an engineer at DeepSeek who signs himself *intlsy*. It was published on the WeChat Official Account 「intlsy 的狗窝」 (\"intlsy's Doghouse\") on 27 December 2026, under the original title 《我的 2026 年终总结 —— 在这广袤的原野上，在这时代的浪涛中》. Original (Chinese) →The translation stays as close to the author's voice as English allows. Links have been added throughout; the footnotes are the translator's.Time really does fly. In the blink of an eye, 2026 has reached its final days.I have a h"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "time": "2026-12-28T20:36:56+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "time": "2026-12-28T20:33:01+00:00",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "The Mind of a DeepSeek Engineer",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "time": "2026-12-28T19:51:59+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "My takeaways from the METR embedded assessments of Anthropic",
+    "url": "https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic",
+    "time": "2026-12-28T19:08:34+00:00",
+    "summary": "RSI is clearly underway at Anthropic, in most reasonable senses of the term. This is a crazy and terrifying fact about the world. It’s pretty clear that AI progress is going more than twice as fast at Anthropic as it would without AI uplift, and the real speedup might be much higher.\n[1]\n\nThe number of agents working at once is not in itself especially surprising for me.\n[2]\n But I am surprised by how unanchored the agents are to specific researchers, and about how much oversight and visibility "
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Thoughts on Anthropic's Waiting Period Pilot",
+    "url": "https://www.lesswrong.com/posts/SfbnhnmG9vehmAT6C/thoughts-on-anthropic-s-waiting-period-pilot",
+    "time": "2026-12-28T19:06:29+00:00",
+    "summary": "Deployment lags (aka waiting periods) are a good pacing mechanism, and I’m quite glad that Anthropic is practicing them. However, their initial pilot deployment lag falls short of an ideal deployment lag in a few ways (that should potentially be addressed in future iterations of a pilot):Anthropic’s pilot doesn’t mention how to prevent models from contributing to AI R&D while they are being trained, e.g., discovering compute multipliers (CMs) during training and then having an agent that is moni"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Prior-dependent Updates",
+    "url": "https://www.lesswrong.com/posts/nAsL7bYqAnWGAs823/prior-dependent-updates",
+    "time": "2026-12-28T18:58:18+00:00",
+    "summary": "Imagine a situation where Person A has performed some questionable but ambiguous action. For example, lets say they showed up later than promised to a planned event, but they apologized for being late. Person B and Person C are trying to decide how to update on Person A's character based on this.Person B has a prior belief from previous interactions that Person A is a generally good person. They reason that the most likely explanation is that Person A's lateness is an innocent accident. In fact,"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "（创业自述）给做了3个月的 Personal Agent 按了暂停键，我退了一步做了个会议场景的小插件",
+    "url": "https://linux.do/t/topic/3446208",
+    "time": "2026-12-28T18:41:45+00:00",
+    "summary": "写在前面\n26年3月份做 Spice 的时候在这里和各位佬友相识，6月份拿到了第一笔头部机构投资，3个月和团队做了一款软硬结合的 Personal Agent，前两天刚刚结束内测，用户粘性很高但基数不足，中间的问题出在哪。\n最近几个月，大家应该也都在社区刷到不少关于 “personal agent” 讨论的帖子，PA 到底是不是伪需求，普通人到底需要PA吗。我有想法做一个通用个人智能大概是年初做 Spice 的时候，那个时候突然跳出整个学术圈子和一些其他行业的朋友聊天，在我看来AI的发展很快，但对于他们来说其实离的很远，他们对AI的理解就是问豆包问题和豆包打打电话这样，AI只是这个小圈子里人的"
+  },
+  {
+    "source": "AWS ML Blog",
+    "category": "industry",
+    "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+    "time": "2026-12-28T18:05:17+00:00",
+    "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity."
+  },
+  {
+    "source": "AWS ML Blog",
+    "category": "industry",
+    "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+    "time": "2026-12-28T17:08:11+00:00",
+    "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session."
+  },
+  {
+    "source": "AWS ML Blog",
+    "category": "industry",
+    "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+    "time": "2026-12-28T16:30:45+00:00",
+    "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback."
+  },
+  {
+    "source": "Google AI Blog",
+    "category": "announcements",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "time": "2026-12-28T16:00:00+00:00",
+    "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
+  },
+  {
+    "source": "GitHub Copilot",
+    "category": "tools",
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "time": "2026-12-28T16:00:00+00:00",
+    "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…\nThe post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog."
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【1API 公益站】每人一个 -> 云 Magpie 或 CPA",
+    "url": "https://linux.do/t/topic/3445834",
+    "time": "2026-12-28T15:32:10+00:00",
+    "summary": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的项目是免费使用的，无收费（变相收费、赞助）部分： 是\n我的帖子已经打上 公益推广 标签： 是\n我的项目属于个人项目，与公司或商业机构无关： 是\n我的项目不存在QQ、TG等群组引流： 是\n我的项目不存在非运营必要的网站引流： 是\n我的项目不存在为他人推广、AFF： 是\n我的项目无关联的商业项目： 是\n我的站点存在登录，并已接入 LINUX DO Connect： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n以下为项目介绍正文内容，AI生成、润色内"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "谷歌学生认证终于过了",
+    "url": "https://linux.do/t/topic/3445826",
+    "time": "2026-12-28T15:29:36+00:00",
+    "summary": "折腾了有一个周了，费了将近3个号了 。\n终于薅到谷歌的羊毛了，手搓认证的日区。\n这里就不发图了，别给我再冲下来。\n简单说一下手搓的教程吧，最近我看坛上过基本都是bot的。\n1.ip很重要\n•一定要和你的学校与资料对上，卡权重不算太很高，我这边国内的卡。\n•ip不对,直接给你秒拒。\n2.印章问题\n•日本的章都是篆字章，所以不要让ai做，自己去网上找原图用手P，然后再过一边软件。\n•一般需要3个章，学长印，校印，经理/财务印。学长印和校印很像，把最后改改就行。注意，有一些名字数超过9字的大学会把“之印”合并，注意区分。\n•手盖的章，一般盖在字上。电子章一般盖在旁边，边缘通常很细。\n3.冷门大学\n•"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "大睡理论为什么是错的？消费者可以等，创造者不能等",
+    "url": "https://linux.do/t/topic/3445433",
+    "time": "2026-12-28T13:56:53+00:00",
+    "summary": "最近有一种这样的理论，叫大睡理论\n意思是现在的工具没必要学，等它们白热化发展到一定程度，你再去学就够了。像睡觉一样，睡一觉起来再学，比现在学更好。\n（补充一下，这里只针对我认为的大睡理论，就是不学习不竞争 等态度。，可能存在稻草人谬误）\n为什么它是错误的？因为它让我想起了一件事。\n这件事情是我爸的故事，大概在 十几年前吧，大概 2010 年左右，他和别人一起投资了一个房地产项目，别人主导的，他只是作为某些资源出资方提供了一点关系。当时主导方口头答应了，做成了之后会给他留个位置，所以他也就不去附近看了，一直等着。\n结果人家做完了，把他一脚踢开了。什么也没有得到。\n那么这和大睡理论有什么关系呢？关"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "x上的中文ai圈是我见过最不要脸的圈子，劝解各位发帖还是注意点",
+    "url": "https://linux.do/t/topic/3445426",
+    "time": "2026-12-28T13:53:11+00:00",
+    "summary": "L站的社区氛围很好，在这里能看到并学习到各位佬友分享的一些焚诀和一些羊毛福利，但是我希望大家平时分享前还是要注意点，可能你前脚刚分享的帖子，转角就被X上的一些中文圈子里的人抄袭+洗稿+冒充\n来源于我今天的真实经历，可以看我上个帖子申请gpt-ada收到回信了\n刚发不到一个小时就被抄袭冒充到x上，现在我看已经10w浏览量了，X这个平台也很逆天，我在下方留言结果被收进垃圾信息，发帖举报一点用没有，只能眼睁睁看着被抄，很无力\n\n而且我最没想到的是发现还有其他人依然还在持续的洗稿\n简直是垃圾堆\n\n\n53 个帖子 - 49 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "科研谨慎使用neon模型，这是个会自我进行学术造假的模型",
+    "url": "https://linux.do/t/topic/3445260",
+    "time": "2026-12-28T13:12:37+00:00",
+    "summary": "高校老师一名，手里一个GPT Pro 200，三个 Google AI Pro，一个Claude Pro 账号。上周末圣诞节，GPT天天重置，于是我一直再用 GPT Persistent 做一些科研相关工作，主要涉及一些数值方法开发。GPT 一直开 Persistent 推进工作，于是用 AGY neon xhigh模型做已计算案例的数据分析。\n结果就是，neon疯狂吹捧结果，“表现极亮眼”，“已修复跑通并打出全场第一”，“正式收官”，把你哄成胎盘。当然，如果neon只是一个谄媚的下属，问题也不大。但今早又让GPT复核，竟然发现，neon xhigh 这家伙还数据造假。如下图。\n\n当然，目前还"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "GPT Plus&Pro 白送250credit",
+    "url": "https://linux.do/t/topic/3445213",
+    "time": "2026-12-28T13:00:04+00:00",
+    "summary": "\nAdobe的活动，在PC端打开链接安装插件并登录Adobe账户（实测手机不行）\n无需有adobe产品，新号也能领\nhttps://chatgpt.com/plugins/plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c\n\n随便给插件发一个请求即可\n比如：@Adobe 帮我把这张图裁剪成正方形\n\n看见佬友补充：要plus或pro，美国节点\n28 个帖子 - 21 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "time": "2026-12-28T12:36:17+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "免费自建节点订阅：把这段口令发给 Muse，它直接给你搭好",
+    "url": "https://linux.do/t/topic/3444425",
+    "time": "2026-12-28T10:02:57+00:00",
+    "summary": "口令（直接复制）\n帮我自建一套我自己的 WARP 配置并生成链接，直接干活不要只给教程。\n\n注意：你运行在云空间，测不到我本地速度，不要测速、不要扫网段，速度我自己在客户端看。\n\n1. 用 wgcf（ViRb3/wgcf）注册我自己的免费 WARP 账号，生成我自己的 WireGuard 配置，私钥只进我自己的订阅。\n\n2. 入口用这三个公开的 WARP 入口地址做 WARP-1/2/3：162.159.192.214、162.159.192.184、162.159.192.227，端口2408，mtu 1280，remote-dns-resolve true，dns 用 1.1.1.1 和 "
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "2027春晚前瞻 哈哈哈",
+    "url": "https://linux.do/t/topic/3444210",
+    "time": "2026-12-28T09:32:01+00:00",
+    "summary": "\n\n\n\n\n\n28 个帖子 - 28 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "Anthropic 员工称特定情况应允许 Claude 杀人",
+    "url": "https://linux.do/t/topic/3443933",
+    "time": "2026-12-28T08:52:28+00:00",
+    "summary": "Anthropic员工迈克尔·格拉奇克在 X 平台回应数学教授丹尼尔·利特对 Claude 宪法条款的担忧，称某些情况下应允许 Claude 杀人，理由与允许军队和警察持枪相同，并认为这应通过民主程序决定。他注明个人言论不代表雇主Anthropic公司立场，随后删除了该帖文。\n\n来源：Anthropic 员工发表争议言论：特定情况应允许 Claude 杀人 - IT之家\n61 个帖子 - 57 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "大家有没有什么特殊的习惯",
+    "url": "https://linux.do/t/topic/3443932",
+    "time": "2026-12-28T08:52:16+00:00",
+    "summary": "我比较胖，平时吃的比较多，最近几年打喷嚏，咳嗽的时候有时候会咳出 扁桃体结石。\n外观通体黄白，有一定硬度，形状不规律，多为块状。\n然后我喜欢把它碾碎然后闻，那味道非常酸爽。就是非常浓烈的口臭味道，但是不碾碎的话味道不大。吃下去也没什么味道倒是。\n\n抛砖引玉 \n63 个帖子 - 58 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "Muse很强大，一步一步指导我申请到了甲骨文免费服务器",
+    "url": "https://linux.do/t/topic/3443894",
+    "time": "2026-12-28T08:46:48+00:00",
+    "summary": "按照muse的指导，自己填写真实信息，注册到了账号，一次扣卡过，开到1c主机，现在脚本升级中，开了payg\n部署服务也可以一步步指导完成。\n\n真的很强大，小白也能很顺利完成。现在脚本在帮我刷4c24G\n\n94 个帖子 - 41 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "如果，我是说如果",
+    "url": "https://linux.do/t/topic/3443800",
+    "time": "2026-12-28T08:34:33+00:00",
+    "summary": "如果给GPT6.3A和Opus5.6无限Token和一台超算和完整互联网权限，他们能不能把生化病毒研究出来？\n等会，为什么有两个身穿制服的人敲我门，制服上还有雨伞标志\n23 个帖子 - 22 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "[已无名额] Muse 邀请码兑换买多了，给佬们用了 [已无名额]",
+    "url": "https://linux.do/t/topic/3443441",
+    "time": "2026-12-28T07:49:20+00:00",
+    "summary": "前几天刚注册了Muse账号，一直琢磨着怎么兑换30B。后来在L站有大佬给冰炭分享的TG机器人，兴冲冲就去买码了。\n结果太激动忘记看自己账号的兑换次数上限，一不小心买多了……放着也是吃灰，干脆分享出来。造福大家喵\n有还没兑换的佬友可以在帖子下面留言，冰炭免费兑换喵！ 每个人最多五次喵 先到先得，弄完为止\n310 个帖子 - 292 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "AI对于学生的影响这么快就显示出来了？",
+    "url": "https://linux.do/t/topic/3443083",
+    "time": "2026-12-28T07:03:19+00:00",
+    "summary": "\n我还以为起码还要一段时间，这么快连新闻都播报了？穷学生只能用免费模型，有钱的学生能用好模型，做作业和毕设直接拉开好几条街的差距。\n银行以后是不是要针对学生开始发放“模型贷款”了？\n93 个帖子 - 61 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "Willow Notetaker for iOS",
+    "url": "https://www.producthunt.com/products/willow-voice",
+    "time": "2026-12-28T06:49:33+00:00",
+    "summary": "\n            Meeting notes you can take with you\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "Product Hunt",
+    "category": "tools",
+    "title": "ZigZag",
+    "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+    "time": "2026-12-28T06:19:57+00:00",
+    "summary": "\n            Modern tools for machine embroidery\n          \n\nDiscussion\n            |\n            Link\n"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "咕咕嘎嘎没有5小时限制了",
+    "url": "https://linux.do/t/topic/3442569",
+    "time": "2026-12-28T05:43:32+00:00",
+    "summary": "\n咕咕嘎嘎好像没有5小时限制了，有没有佬友像我这样的 \n慢讯：原来是我的会员到期了，谢谢各位佬友提醒。\n\n还有一个好消息，我又获得一个LD徽章 \n\n66 个帖子 - 58 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【赶快来蹬】大肥鱼1214和glm5.3和5.4/超高速200t/s 寻找工作怎么搞？",
+    "url": "https://linux.do/t/topic/3442533",
+    "time": "2026-12-28T05:36:03+00:00",
+    "summary": "工作没了还得找。不过我干的工作范围有点大。都活了这么久，第一次想到投简历。\n领域是it网络部署维护，区块链智能合约开发，脑电接口模型。其他的都有点黑。\n新的密钥在 87楼\n地址是 https://api.wanai8.com/v1\n212 个帖子 - 62 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "为笔记本安装霍尼韦尔7950",
+    "url": "https://linux.do/t/topic/3442481",
+    "time": "2026-12-28T05:26:54+00:00",
+    "summary": "电脑好卡 w\n查了一下是 CPU 温度太高导致锁功耗了 w\n遂和 ai 讨论后决定购买霍尼韦尔7950安装 w\n\n霍尼韦尔 7950 是什么：\n一种高导热耐用的导热材料\n为什么要更换：\n因为泵出效应，硅脂会逐渐流失，导致散热性能下降\n为什么散热会影响性能：\n因为cpu温度超过阈值时系统会强制降低功耗导致单核性能下降\n\n拆机过程\n\n断电\n拧开背板螺丝\n断开电池连接并按电源键放电\n拧松散热片的螺丝并撕开连接散热片和风扇的贴纸\n清理灰尘\n掀开散热片，仔细擦拭\n\n\n裁剪合适大小的霍尼韦尔并粘贴\n\n原样装回\n\nover\n\n在安装后用 mc 测试，帧率提升了 30% 左右\n39 个帖子 - 25 位参与者"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Code2World2Action: Code-Guided World Action Models",
+    "url": "https://huggingface.co/papers/2612.42338",
+    "time": "2026-12-25T00:00:00.000Z",
+    "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Co",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.42338"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+    "url": "https://huggingface.co/papers/2612.41890",
+    "time": "2026-12-25T00:00:00.000Z",
+    "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization,",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.41890"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "url": "https://huggingface.co/papers/2612.42213",
+    "time": "2026-12-25T00:00:00.000Z",
+    "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraA",
+    "heat": "11",
+    "github_url": "https://arxiv.org/abs/2612.42213"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+    "url": "https://huggingface.co/papers/2612.40160",
+    "time": "2026-12-24T00:00:00.000Z",
+    "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in region",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.40160"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+    "url": "https://huggingface.co/papers/2612.40950",
+    "time": "2026-12-24T00:00:00.000Z",
+    "summary": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring thi",
+    "heat": "0",
+    "github_url": "https://arxiv.org/abs/2612.40950"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+    "url": "https://huggingface.co/papers/2612.40707",
+    "time": "2026-12-24T00:00:00.000Z",
+    "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reus",
+    "heat": "3",
+    "github_url": "https://arxiv.org/abs/2612.40707"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Motion World Models for Robot Control",
+    "url": "https://huggingface.co/papers/2612.41448",
+    "time": "2026-12-24T00:00:00.000Z",
+    "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geome",
+    "heat": "3",
+    "github_url": "https://arxiv.org/abs/2612.41448"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+    "url": "https://huggingface.co/papers/2612.40750",
+    "time": "2026-12-24T00:00:00.000Z",
+    "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backb",
+    "heat": "3",
+    "github_url": "https://arxiv.org/abs/2612.40750"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+    "url": "https://huggingface.co/papers/2612.41334",
+    "time": "2026-12-24T00:00:00.000Z",
+    "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised ",
+    "heat": "15",
+    "github_url": "https://arxiv.org/abs/2612.41334"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+    "url": "https://huggingface.co/papers/2612.40423",
+    "time": "2026-12-24T00:00:00.000Z",
+    "summary": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing. Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them. JunctionAgent makes the agent review its model junction by junction and gives it junction evidence for the review: a training-free to",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.40423"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+    "url": "https://huggingface.co/papers/2612.40471",
+    "time": "2026-12-24T00:00:00.000Z",
+    "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges t",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.40471"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+    "url": "https://huggingface.co/papers/2612.38874",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.38874"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+    "url": "https://huggingface.co/papers/2612.38166",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.38166"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+    "url": "https://huggingface.co/papers/2612.37610",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction.",
+    "heat": "30",
+    "github_url": "https://arxiv.org/abs/2612.37610"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+    "url": "https://huggingface.co/papers/2612.27445",
+    "time": "2026-12-22T00:00:00.000Z",
+    "summary": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary ",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.27445"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "url": "https://huggingface.co/papers/2612.37545",
+    "time": "2026-12-22T00:00:00.000Z",
+    "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, an",
+    "heat": "14",
+    "github_url": "https://arxiv.org/abs/2612.37545"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+    "url": "https://huggingface.co/papers/2612.37753",
+    "time": "2026-12-22T00:00:00.000Z",
+    "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 ",
+    "heat": "8",
+    "github_url": "https://arxiv.org/abs/2612.37753"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+    "url": "https://huggingface.co/papers/2612.27098",
+    "time": "2026-12-21T00:00:00.000Z",
+    "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact ",
+    "heat": "14",
+    "github_url": "https://arxiv.org/abs/2612.27098"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+    "url": "https://huggingface.co/papers/2612.32646",
+    "time": "2026-12-19T00:00:00.000Z",
+    "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memor",
+    "heat": "8",
+    "github_url": "https://arxiv.org/abs/2612.32646"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+    "url": "https://huggingface.co/papers/2612.27322",
+    "time": "2026-12-16T16:47:52.000Z",
+    "summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token. Mi",
+    "heat": "6",
+    "github_url": "https://arxiv.org/abs/2612.27322"
+  }
+]
